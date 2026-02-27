@@ -1,0 +1,5001 @@
+id_cliente,nome,data_venda,valor,cidade
+1,Helena,2024-12-12,-390.44,Curitiba
+2,Helena,2024-09-27,,Curitiba
+3,Fernanda,30/07/2024,35.34,Belo Horizonte
+4,Daniel,12/06/2024,359.05,Curitiba
+5,Bruno,15/05/2024,,Rio de Janeiro
+6,Ana,25/04/2024,-144.81,São Paulo
+7,Helena,2024-08-15,-80.16,Salvador
+8,Helena,2024-09-17,-331.54,Belo Horizonte
+9,Carla,2024/02/18,871.08,São Paulo
+10,Daniel,06/09/2024,-470.08,Rio de Janeiro
+11,Helena,19/02/2024,19.04,
+12,Fernanda,2024-08-27,262.21,Curitiba
+13,Carla,27/01/2024,229.17,Salvador
+14,Carla,2024-02-21,934.72,
+15,Helena,2024-03-23,-363.08,Belo Horizonte
+16,Gabriel,2024-05-01,-359.95,Curitiba
+17,Carla,,,Rio de Janeiro
+18,Ana,2024/02/25,465.06,Belo Horizonte
+19,Ana,2024/07/21,,
+20,Fernanda,,-293.95,Curitiba
+21,Ana,2024/05/07,,São Paulo
+22,Helena,2024/06/25,-337.82,Belo Horizonte
+23,Eduardo,2024-04-12,659.82,Curitiba
+24,Bruno,2024/07/28,,Salvador
+25,Bruno,20/02/2024,625.21,Salvador
+26,Carla,2024-10-05,851.1,
+27,Bruno,04/12/2024,,Curitiba
+28,Eduardo,11/04/2024,-230.55,
+29,Ana,15/12/2024,,Salvador
+30,Eduardo,08/10/2024,490.16,Salvador
+31,Gabriel,22/06/2024,-173.64,
+32,Fernanda,,241.5,Rio de Janeiro
+33,Gabriel,2024-03-16,-13.16,
+34,Helena,29/09/2024,-210.25,Rio de Janeiro
+35,Helena,2024/07/19,-307.71,Salvador
+36,Ana,,-467.1,São Paulo
+37,Eduardo,,,Curitiba
+38,Helena,07/11/2024,,Rio de Janeiro
+39,Fernanda,2024-12-07,454.13,Rio de Janeiro
+40,Bruno,20/04/2024,554.34,
+41,Daniel,,586.87,São Paulo
+42,Helena,03/08/2024,-483.03,Salvador
+43,Daniel,2024/04/04,-441.04,
+44,Helena,23/11/2024,977.75,
+45,Helena,2024/04/14,841.55,Salvador
+46,Gabriel,2024-05-20,,São Paulo
+47,Fernanda,2024-10-24,,Salvador
+48,Daniel,2024/05/06,548.26,Rio de Janeiro
+49,Eduardo,2024-07-22,753.56,Salvador
+50,Carla,22/12/2024,,São Paulo
+51,Fernanda,2024-04-17,654.95,Belo Horizonte
+52,Carla,15/01/2024,723.65,Curitiba
+53,Fernanda,,,Salvador
+54,Carla,,458.06,São Paulo
+55,Daniel,2024/09/20,851.64,Curitiba
+56,Fernanda,05/02/2024,,Curitiba
+57,Helena,2024/01/25,,Salvador
+58,Ana,2024/07/14,-226.11,Salvador
+59,Ana,,220.97,Belo Horizonte
+60,Daniel,2024-04-04,636.5,Curitiba
+61,Eduardo,24/08/2024,,São Paulo
+62,Fernanda,2024/10/24,-401.3,Belo Horizonte
+63,Ana,21/05/2024,,São Paulo
+64,Eduardo,,-233.15,Curitiba
+65,Daniel,2024-09-25,567.39,Salvador
+66,Fernanda,2024/05/27,482.0,Belo Horizonte
+67,Fernanda,2024-02-21,,
+68,Gabriel,07/01/2024,,Rio de Janeiro
+69,Helena,2024/12/27,289.34,Curitiba
+70,Gabriel,2024/10/23,,Curitiba
+71,Eduardo,2024/10/06,,Salvador
+72,Daniel,,923.6,Rio de Janeiro
+73,Bruno,2024-03-23,-305.74,São Paulo
+74,Eduardo,,-410.17,Salvador
+75,Ana,,,Belo Horizonte
+76,Bruno,06/01/2024,-15.4,Curitiba
+77,Daniel,2024/11/23,,Curitiba
+78,Daniel,2024/11/17,-20.83,São Paulo
+79,Daniel,15/07/2024,538.39,Salvador
+80,Eduardo,,100.39,São Paulo
+81,Ana,,113.47,Rio de Janeiro
+82,Carla,2024/08/06,,Salvador
+83,Ana,2024/01/03,,São Paulo
+84,Fernanda,,810.56,Curitiba
+85,Carla,2024/12/05,520.4,Rio de Janeiro
+86,Carla,,-433.65,Salvador
+87,Helena,2024-06-02,595.47,São Paulo
+88,Eduardo,16/06/2024,,Belo Horizonte
+89,Fernanda,,-432.58,Rio de Janeiro
+90,Fernanda,2024-03-09,,Curitiba
+91,Ana,2024/01/27,-209.98,Curitiba
+92,Eduardo,03/07/2024,,Rio de Janeiro
+93,Daniel,2024-11-29,-15.65,Rio de Janeiro
+94,Helena,,-430.41,
+95,Daniel,2024/07/03,-253.09,Curitiba
+96,Daniel,2024-06-09,-195.27,Belo Horizonte
+97,Carla,,,Curitiba
+98,Ana,,,
+99,Helena,,-180.76,Salvador
+100,Carla,2024-02-27,-25.85,Curitiba
+101,Ana,2024/06/15,197.31,Rio de Janeiro
+102,Ana,2024/01/20,,Belo Horizonte
+103,Bruno,2024/02/05,174.11,Belo Horizonte
+104,Carla,2024/03/15,,São Paulo
+105,Gabriel,,,
+106,Daniel,2024/11/20,645.1,Curitiba
+107,Carla,2024/03/12,,Curitiba
+108,Daniel,,718.98,São Paulo
+109,Ana,04/12/2024,507.7,Rio de Janeiro
+110,Eduardo,2024-06-28,-314.94,Salvador
+111,Carla,,,São Paulo
+112,Bruno,03/12/2024,899.92,São Paulo
+113,Bruno,2024/07/02,,Rio de Janeiro
+114,Helena,18/06/2024,-455.24,São Paulo
+115,Eduardo,2024-12-05,241.19,São Paulo
+116,Daniel,,296.38,
+117,Bruno,22/03/2024,,Rio de Janeiro
+118,Eduardo,,-424.86,Salvador
+119,Eduardo,,938.34,Salvador
+120,Fernanda,2024-10-23,780.53,São Paulo
+121,Carla,,,São Paulo
+122,Helena,,-80.8,Curitiba
+123,Fernanda,17/08/2024,,São Paulo
+124,Gabriel,2024/11/29,-20.61,Rio de Janeiro
+125,Carla,2024-09-25,,Salvador
+126,Daniel,24/08/2024,-337.41,Curitiba
+127,Helena,2024/07/14,,
+128,Fernanda,12/01/2024,569.84,Curitiba
+129,Ana,24/08/2024,-24.94,Belo Horizonte
+130,Gabriel,2024-04-05,-454.91,São Paulo
+131,Bruno,,,Curitiba
+132,Carla,22/06/2024,,Salvador
+133,Daniel,2024-10-03,,Salvador
+134,Carla,2024/10/02,-220.1,Salvador
+135,Bruno,2024/08/14,-287.33,Belo Horizonte
+136,Daniel,,-304.27,São Paulo
+137,Eduardo,2024/01/23,-250.07,Belo Horizonte
+138,Carla,2024/07/25,695.89,Rio de Janeiro
+139,Carla,24/08/2024,-473.07,Salvador
+140,Daniel,2024-01-12,292.59,Curitiba
+141,Gabriel,,,Salvador
+142,Eduardo,2024/11/07,528.27,Salvador
+143,Daniel,2024-08-07,-228.49,Rio de Janeiro
+144,Carla,2024/01/07,-459.22,Salvador
+145,Carla,2024-01-14,913.24,Curitiba
+146,Eduardo,11/07/2024,-250.82,Belo Horizonte
+147,Bruno,23/12/2024,-33.98,São Paulo
+148,Daniel,2024-10-04,878.01,São Paulo
+149,Daniel,2024/06/03,305.09,Salvador
+150,Ana,2024/05/05,,Curitiba
+151,Daniel,2024/05/22,129.54,Salvador
+152,Daniel,2024-08-17,-320.93,Salvador
+153,Bruno,2024/02/06,288.7,São Paulo
+154,Eduardo,03/01/2024,128.45,Salvador
+155,Fernanda,12/11/2024,,Curitiba
+156,Fernanda,,160.44,Curitiba
+157,Bruno,,,Belo Horizonte
+158,Helena,2024/10/19,-409.99,São Paulo
+159,Fernanda,2024/07/12,,Curitiba
+160,Helena,28/11/2024,65.51,Belo Horizonte
+161,Carla,11/02/2024,550.44,Belo Horizonte
+162,Daniel,10/07/2024,-321.34,
+163,Fernanda,,577.42,Rio de Janeiro
+164,Gabriel,,-18.56,Belo Horizonte
+165,Fernanda,2024/06/25,,
+166,Bruno,2024-09-07,,São Paulo
+167,Bruno,2024/09/21,,Belo Horizonte
+168,Gabriel,,,
+169,Fernanda,,,Belo Horizonte
+170,Bruno,2024/03/26,,São Paulo
+171,Fernanda,2024/07/29,-62.59,Salvador
+172,Ana,,-38.21,Salvador
+173,Ana,,,São Paulo
+174,Ana,2024-07-09,743.73,
+175,Carla,2024/05/25,129.3,
+176,Eduardo,2024-08-20,674.92,
+177,Daniel,2024/12/19,-232.99,Salvador
+178,Bruno,15/11/2024,595.88,Belo Horizonte
+179,Bruno,2024-10-11,,Curitiba
+180,Helena,04/02/2024,551.26,Belo Horizonte
+181,Fernanda,2024-01-25,,São Paulo
+182,Bruno,,-16.01,Rio de Janeiro
+183,Gabriel,08/05/2024,-65.8,Belo Horizonte
+184,Gabriel,2024-12-08,-177.43,Curitiba
+185,Daniel,2024-06-12,,Rio de Janeiro
+186,Ana,,-457.29,Rio de Janeiro
+187,Helena,,-279.48,Rio de Janeiro
+188,Daniel,,119.2,Belo Horizonte
+189,Fernanda,2024/07/02,,Rio de Janeiro
+190,Eduardo,,-66.34,Salvador
+191,Carla,,226.94,Curitiba
+192,Ana,05/10/2024,,São Paulo
+193,Ana,2024-10-02,-344.65,Curitiba
+194,Bruno,2024-04-30,942.36,Curitiba
+195,Daniel,,918.94,São Paulo
+196,Gabriel,06/07/2024,-124.31,Belo Horizonte
+197,Gabriel,07/11/2024,-379.26,
+198,Ana,03/11/2024,-315.57,Belo Horizonte
+199,Ana,19/03/2024,411.3,Rio de Janeiro
+200,Eduardo,13/08/2024,-327.28,Rio de Janeiro
+201,Daniel,31/10/2024,-106.4,
+202,Fernanda,22/07/2024,-184.83,São Paulo
+203,Daniel,2024-06-09,,Curitiba
+204,Daniel,10/02/2024,,Rio de Janeiro
+205,Ana,2024/06/24,951.06,Salvador
+206,Carla,2024/08/14,,
+207,Carla,2024/03/09,-351.21,Salvador
+208,Eduardo,2024-06-21,,Rio de Janeiro
+209,Gabriel,2024/02/24,606.28,Rio de Janeiro
+210,Daniel,28/11/2024,,
+211,Eduardo,2024/11/08,-120.59,Rio de Janeiro
+212,Helena,,,
+213,Helena,19/12/2024,601.74,Curitiba
+214,Helena,27/12/2024,-345.66,São Paulo
+215,Ana,03/08/2024,,Rio de Janeiro
+216,Eduardo,2024/04/02,302.21,Curitiba
+217,Daniel,2024/06/23,428.18,Rio de Janeiro
+218,Fernanda,2024/03/25,-415.94,
+219,Helena,2024/01/17,-237.42,Curitiba
+220,Daniel,2024-01-31,,Curitiba
+221,Helena,2024-04-12,,Belo Horizonte
+222,Helena,,-430.5,Belo Horizonte
+223,Fernanda,23/05/2024,379.89,Rio de Janeiro
+224,Gabriel,,,Belo Horizonte
+225,Carla,03/10/2024,661.91,Curitiba
+226,Fernanda,2024/05/06,999.35,Curitiba
+227,Helena,07/10/2024,-489.38,São Paulo
+228,Carla,2024-10-28,-426.53,Rio de Janeiro
+229,Ana,,-288.83,São Paulo
+230,Helena,24/01/2024,,Salvador
+231,Daniel,2024/10/31,,Salvador
+232,Ana,,-368.38,Salvador
+233,Bruno,,242.99,Curitiba
+234,Ana,2024/06/06,,Curitiba
+235,Bruno,2024-04-30,,
+236,Ana,,-146.66,
+237,Helena,,-439.52,Belo Horizonte
+238,Fernanda,2024-10-15,-409.73,São Paulo
+239,Gabriel,,,Rio de Janeiro
+240,Eduardo,,-74.91,Belo Horizonte
+241,Gabriel,14/01/2024,-167.06,Rio de Janeiro
+242,Bruno,2024/10/07,,
+243,Daniel,2024/06/03,,Curitiba
+244,Fernanda,,-86.09,Rio de Janeiro
+245,Daniel,21/02/2024,-403.56,Rio de Janeiro
+246,Ana,,,Curitiba
+247,Helena,,,Rio de Janeiro
+248,Ana,2024/01/13,,Curitiba
+249,Daniel,,-466.13,Salvador
+250,Daniel,2024/01/22,659.53,Curitiba
+251,Carla,,,
+252,Carla,26/09/2024,-442.62,São Paulo
+253,Gabriel,,,Rio de Janeiro
+254,Bruno,2024/03/16,227.07,Salvador
+255,Carla,25/09/2024,703.94,Salvador
+256,Fernanda,2024/06/06,,Belo Horizonte
+257,Ana,12/09/2024,,Belo Horizonte
+258,Eduardo,2024-05-30,581.81,Belo Horizonte
+259,Gabriel,03/11/2024,365.38,Salvador
+260,Gabriel,,163.02,Rio de Janeiro
+261,Fernanda,,-54.85,
+262,Helena,,-181.19,Belo Horizonte
+263,Eduardo,,,
+264,Fernanda,14/10/2024,,
+265,Bruno,26/04/2024,863.08,São Paulo
+266,Ana,12/10/2024,-102.38,São Paulo
+267,Bruno,2024/12/27,-105.89,
+268,Eduardo,06/03/2024,-331.35,Salvador
+269,Eduardo,2024/12/06,,São Paulo
+270,Daniel,30/06/2024,,Salvador
+271,Carla,2024/03/19,,Belo Horizonte
+272,Helena,,-248.81,São Paulo
+273,Eduardo,,653.29,Belo Horizonte
+274,Gabriel,,,Salvador
+275,Eduardo,2024-10-06,-262.26,Rio de Janeiro
+276,Carla,27/12/2024,569.74,Belo Horizonte
+277,Ana,2024/11/27,,Salvador
+278,Daniel,2024/07/06,-173.49,Belo Horizonte
+279,Carla,2024-03-03,406.54,
+280,Fernanda,,-66.15,Belo Horizonte
+281,Gabriel,2024-10-31,,
+282,Helena,,146.24,São Paulo
+283,Gabriel,2024-10-26,,
+284,Eduardo,05/12/2024,,Curitiba
+285,Helena,2024/02/25,-216.01,Curitiba
+286,Eduardo,2024-03-02,,Belo Horizonte
+287,Carla,,,Belo Horizonte
+288,Ana,2024-11-24,-91.76,Curitiba
+289,Helena,15/06/2024,-24.05,São Paulo
+290,Eduardo,2024/11/15,-387.52,Belo Horizonte
+291,Eduardo,2024-05-28,-433.67,Salvador
+292,Carla,2024/03/04,413.99,Curitiba
+293,Ana,15/06/2024,-319.34,São Paulo
+294,Fernanda,2024-03-14,80.19,
+295,Daniel,2024-10-16,173.6,
+296,Ana,2024-07-31,-184.76,Salvador
+297,Bruno,,827.48,Belo Horizonte
+298,Daniel,17/07/2024,,Curitiba
+299,Ana,,,São Paulo
+300,Bruno,07/01/2024,-29.03,
+301,Eduardo,2024/05/17,,Belo Horizonte
+302,Helena,,-294.86,Rio de Janeiro
+303,Carla,2024-04-14,,Curitiba
+304,Fernanda,,,Rio de Janeiro
+305,Eduardo,2024-02-21,350.73,Curitiba
+306,Daniel,,-161.17,
+307,Gabriel,2024-03-07,502.6,
+308,Eduardo,,-308.56,Rio de Janeiro
+309,Ana,2024/07/18,-182.36,Belo Horizonte
+310,Gabriel,,-425.24,Belo Horizonte
+311,Bruno,2024/08/25,,Belo Horizonte
+312,Gabriel,2024-03-01,437.33,Curitiba
+313,Bruno,2024-05-11,-192.86,São Paulo
+314,Gabriel,24/01/2024,341.89,Curitiba
+315,Daniel,2024/07/30,-158.37,Curitiba
+316,Bruno,2024/03/08,-495.49,Rio de Janeiro
+317,Fernanda,,,
+318,Ana,,,
+319,Gabriel,2024-05-21,-474.73,
+320,Gabriel,2024-04-01,-231.36,Rio de Janeiro
+321,Helena,2024/12/15,,Rio de Janeiro
+322,Eduardo,,,Curitiba
+323,Bruno,2024-03-20,670.64,São Paulo
+324,Bruno,,-486.69,
+325,Helena,2024/01/26,139.16,Rio de Janeiro
+326,Bruno,05/05/2024,-263.51,São Paulo
+327,Helena,2024/08/13,-191.49,Belo Horizonte
+328,Daniel,18/12/2024,-458.34,Curitiba
+329,Daniel,2024-02-28,104.56,Rio de Janeiro
+330,Daniel,2024/07/03,-121.4,
+331,Bruno,2024/08/28,504.07,São Paulo
+332,Bruno,06/04/2024,,São Paulo
+333,Bruno,02/09/2024,610.24,Belo Horizonte
+334,Gabriel,2024/12/02,-487.42,Belo Horizonte
+335,Helena,,-158.61,Rio de Janeiro
+336,Ana,2024-10-29,,Curitiba
+337,Gabriel,,473.38,Curitiba
+338,Fernanda,06/08/2024,-422.21,Rio de Janeiro
+339,Carla,10/10/2024,-471.21,São Paulo
+340,Bruno,2024-06-09,-28.08,Salvador
+341,Ana,2024-04-06,378.4,Salvador
+342,Ana,10/12/2024,,
+343,Helena,2024-11-29,,Rio de Janeiro
+344,Fernanda,16/05/2024,-224.24,Belo Horizonte
+345,Carla,,,Rio de Janeiro
+346,Carla,2024-04-15,,Rio de Janeiro
+347,Carla,2024-08-13,,Rio de Janeiro
+348,Gabriel,24/12/2024,89.29,Curitiba
+349,Bruno,,,
+350,Ana,2024-02-17,-272.3,Belo Horizonte
+351,Helena,,695.14,Curitiba
+352,Gabriel,2024-05-04,502.69,Rio de Janeiro
+353,Gabriel,2024-04-06,,São Paulo
+354,Carla,05/05/2024,89.51,São Paulo
+355,Daniel,,825.01,
+356,Daniel,2024-06-27,423.55,Salvador
+357,Ana,30/05/2024,-212.1,Belo Horizonte
+358,Carla,,-23.25,São Paulo
+359,Eduardo,2024/02/27,527.7,Belo Horizonte
+360,Daniel,2024-08-01,-118.66,Rio de Janeiro
+361,Gabriel,07/04/2024,429.97,Curitiba
+362,Ana,2024/11/19,-114.47,São Paulo
+363,Carla,2024-09-22,667.26,Belo Horizonte
+364,Fernanda,2024/07/30,922.49,Salvador
+365,Ana,26/12/2024,,Salvador
+366,Bruno,2024-03-13,,Belo Horizonte
+367,Carla,2024/05/11,-417.3,
+368,Eduardo,2024-10-31,,São Paulo
+369,Eduardo,,804.18,Salvador
+370,Eduardo,2024-07-30,-176.57,São Paulo
+371,Fernanda,2024/10/22,,Belo Horizonte
+372,Ana,2024-05-20,,Curitiba
+373,Gabriel,2024/08/05,,Rio de Janeiro
+374,Eduardo,,557.73,
+375,Gabriel,2024-12-23,370.18,Rio de Janeiro
+376,Helena,,-15.63,Curitiba
+377,Fernanda,2024-03-26,-198.33,
+378,Helena,2024/04/13,,
+379,Ana,02/06/2024,-50.07,Belo Horizonte
+380,Ana,2024/09/15,-74.4,Curitiba
+381,Fernanda,16/07/2024,957.18,Salvador
+382,Helena,2024-02-19,346.84,Rio de Janeiro
+383,Helena,2024-09-11,,São Paulo
+384,Daniel,2024/09/04,,São Paulo
+385,Ana,,-321.93,Belo Horizonte
+386,Fernanda,01/10/2024,188.63,São Paulo
+387,Fernanda,2024-09-17,-133.12,Curitiba
+388,Helena,,-154.66,Belo Horizonte
+389,Gabriel,,,
+390,Bruno,2024/01/01,,Salvador
+391,Fernanda,2024-10-24,-356.3,Rio de Janeiro
+392,Helena,2024-09-19,,São Paulo
+393,Gabriel,2024-06-14,888.62,São Paulo
+394,Fernanda,,,Salvador
+395,Gabriel,,,Salvador
+396,Daniel,,959.2,Rio de Janeiro
+397,Fernanda,,,Belo Horizonte
+398,Daniel,2024/03/16,627.77,Curitiba
+399,Daniel,17/02/2024,,Rio de Janeiro
+400,Ana,18/09/2024,657.29,Salvador
+401,Ana,,558.21,Belo Horizonte
+402,Eduardo,2024/02/23,,São Paulo
+403,Eduardo,31/03/2024,363.29,São Paulo
+404,Eduardo,,,
+405,Daniel,2024/11/02,791.96,São Paulo
+406,Gabriel,2024/11/01,,Curitiba
+407,Daniel,,244.68,Rio de Janeiro
+408,Daniel,2024-06-11,635.68,Curitiba
+409,Eduardo,,-319.4,Belo Horizonte
+410,Bruno,2024-07-09,-386.35,Curitiba
+411,Eduardo,2024/02/28,357.24,
+412,Helena,25/05/2024,779.65,Salvador
+413,Fernanda,2024/04/25,-97.36,
+414,Carla,2024/10/23,-131.28,São Paulo
+415,Gabriel,08/02/2024,857.77,Salvador
+416,Gabriel,,,São Paulo
+417,Helena,09/06/2024,311.0,
+418,Gabriel,2024/09/28,285.56,Salvador
+419,Helena,2024-06-01,-118.03,Rio de Janeiro
+420,Fernanda,,696.67,Salvador
+421,Gabriel,2024-11-13,,São Paulo
+422,Eduardo,2024-03-23,-25.83,Rio de Janeiro
+423,Bruno,21/01/2024,,Rio de Janeiro
+424,Gabriel,2024-12-03,200.71,Curitiba
+425,Fernanda,2024/05/11,821.72,Curitiba
+426,Ana,28/11/2024,877.13,São Paulo
+427,Gabriel,04/05/2024,,Rio de Janeiro
+428,Bruno,09/04/2024,55.65,
+429,Ana,2024/11/29,,
+430,Gabriel,2024/09/13,-220.06,Curitiba
+431,Ana,,949.74,São Paulo
+432,Ana,2024/03/05,-456.05,Salvador
+433,Bruno,,-72.51,Salvador
+434,Ana,,-195.02,São Paulo
+435,Carla,2024-07-20,-48.36,Curitiba
+436,Carla,,481.44,Rio de Janeiro
+437,Gabriel,,-122.62,São Paulo
+438,Eduardo,,289.1,Rio de Janeiro
+439,Eduardo,,45.93,
+440,Ana,,-56.6,Rio de Janeiro
+441,Daniel,2024/03/02,,Curitiba
+442,Ana,2024-02-10,,Curitiba
+443,Bruno,2024-03-11,223.35,
+444,Fernanda,,-79.5,Curitiba
+445,Gabriel,08/01/2024,-198.39,São Paulo
+446,Fernanda,,,Salvador
+447,Carla,2024-08-16,206.9,Curitiba
+448,Carla,11/08/2024,-434.87,
+449,Daniel,,-454.86,Rio de Janeiro
+450,Carla,29/09/2024,-361.36,São Paulo
+451,Gabriel,2024-06-30,-366.34,
+452,Fernanda,2024-09-16,,Salvador
+453,Carla,2024/09/08,-316.88,Salvador
+454,Ana,,738.15,São Paulo
+455,Helena,,,Curitiba
+456,Carla,,-88.76,São Paulo
+457,Fernanda,2024-11-09,-433.93,Rio de Janeiro
+458,Ana,2024-06-24,,Belo Horizonte
+459,Fernanda,,-293.45,Rio de Janeiro
+460,Eduardo,2024/11/02,-426.52,Curitiba
+461,Bruno,,796.01,
+462,Fernanda,20/01/2024,-405.44,Salvador
+463,Helena,2024/08/18,,Rio de Janeiro
+464,Fernanda,01/12/2024,-355.76,Salvador
+465,Helena,,-178.03,Curitiba
+466,Fernanda,2024/12/11,-54.23,
+467,Daniel,29/05/2024,455.3,São Paulo
+468,Helena,,682.21,Curitiba
+469,Carla,,-319.86,
+470,Ana,,,Belo Horizonte
+471,Helena,2024/09/24,,São Paulo
+472,Helena,2024-09-22,-21.5,Salvador
+473,Gabriel,2024/04/06,361.28,Belo Horizonte
+474,Helena,2024-01-13,527.98,Curitiba
+475,Carla,2024-03-04,-116.32,Salvador
+476,Helena,2024/04/29,511.89,Curitiba
+477,Helena,2024/08/09,-222.16,Curitiba
+478,Helena,2024/01/23,-190.15,Belo Horizonte
+479,Eduardo,2024/11/28,915.92,Curitiba
+480,Bruno,2024-05-21,787.23,Curitiba
+481,Eduardo,2024-03-06,-478.24,Belo Horizonte
+482,Fernanda,2024-04-15,-389.84,
+483,Ana,,486.98,Curitiba
+484,Helena,,-260.55,Rio de Janeiro
+485,Carla,2024/08/07,326.91,Rio de Janeiro
+486,Carla,,,
+487,Daniel,,,Rio de Janeiro
+488,Bruno,,,Salvador
+489,Carla,05/03/2024,606.25,Salvador
+490,Carla,2024-10-08,,São Paulo
+491,Carla,,-314.27,Salvador
+492,Fernanda,2024/01/12,-324.12,Belo Horizonte
+493,Eduardo,2024/06/03,,Belo Horizonte
+494,Gabriel,,,São Paulo
+495,Eduardo,,,Curitiba
+496,Daniel,04/04/2024,-181.48,Rio de Janeiro
+497,Gabriel,26/10/2024,,Salvador
+498,Daniel,,,Salvador
+499,Gabriel,03/03/2024,318.85,
+500,Daniel,2024/02/27,992.71,Rio de Janeiro
+501,Helena,,,Curitiba
+502,Carla,06/07/2024,624.52,Salvador
+503,Bruno,2024/04/12,66.34,São Paulo
+504,Bruno,04/09/2024,,Curitiba
+505,Gabriel,2024-07-02,-324.06,Belo Horizonte
+506,Helena,2024/01/20,326.23,Belo Horizonte
+507,Ana,2024/11/14,,
+508,Ana,,128.46,São Paulo
+509,Gabriel,2024/12/16,362.64,
+510,Bruno,01/05/2024,432.25,Rio de Janeiro
+511,Ana,2024/09/11,,São Paulo
+512,Gabriel,2024/05/04,,Rio de Janeiro
+513,Gabriel,,,Salvador
+514,Daniel,,,São Paulo
+515,Carla,28/05/2024,231.71,
+516,Ana,2024-12-24,-334.04,Salvador
+517,Bruno,30/08/2024,,Rio de Janeiro
+518,Carla,,,Rio de Janeiro
+519,Fernanda,09/06/2024,-278.65,Salvador
+520,Gabriel,,-338.86,Belo Horizonte
+521,Bruno,2024-02-19,108.83,Belo Horizonte
+522,Ana,2024/03/27,607.65,Belo Horizonte
+523,Eduardo,,,São Paulo
+524,Daniel,08/10/2024,-251.75,Belo Horizonte
+525,Helena,,226.17,Curitiba
+526,Fernanda,2024-02-05,-55.11,Rio de Janeiro
+527,Daniel,2024-09-01,,São Paulo
+528,Carla,2024-11-16,698.03,Rio de Janeiro
+529,Gabriel,2024-11-04,,Belo Horizonte
+530,Carla,2024-02-14,,São Paulo
+531,Ana,,,Salvador
+532,Gabriel,2024-12-10,,São Paulo
+533,Ana,2024-04-20,301.78,Belo Horizonte
+534,Daniel,,-197.54,Salvador
+535,Bruno,2024-05-26,20.7,
+536,Bruno,13/05/2024,-219.56,Curitiba
+537,Eduardo,05/07/2024,709.61,Salvador
+538,Eduardo,2024/05/04,668.94,São Paulo
+539,Gabriel,2024/10/17,,Rio de Janeiro
+540,Bruno,2024/07/27,,São Paulo
+541,Helena,2024-05-02,,Rio de Janeiro
+542,Daniel,16/04/2024,,Salvador
+543,Helena,01/10/2024,-364.73,São Paulo
+544,Helena,2024/02/11,97.06,Curitiba
+545,Eduardo,29/06/2024,389.71,Rio de Janeiro
+546,Bruno,2024/10/27,-41.25,Rio de Janeiro
+547,Fernanda,2024-04-22,51.58,Belo Horizonte
+548,Fernanda,17/05/2024,,
+549,Bruno,02/11/2024,,Salvador
+550,Gabriel,,990.28,Rio de Janeiro
+551,Fernanda,,,
+552,Gabriel,26/06/2024,-115.48,Salvador
+553,Ana,2024/11/08,-302.37,Rio de Janeiro
+554,Fernanda,2024/08/02,,Curitiba
+555,Eduardo,2024-03-09,-310.41,Curitiba
+556,Helena,2024/02/18,-151.46,Rio de Janeiro
+557,Fernanda,08/11/2024,-142.86,
+558,Eduardo,2024/07/04,,São Paulo
+559,Helena,2024-03-05,,Salvador
+560,Daniel,,980.19,São Paulo
+561,Bruno,2024/10/21,-386.15,Curitiba
+562,Ana,,-210.61,Belo Horizonte
+563,Bruno,2024/09/02,550.91,
+564,Carla,12/01/2024,-330.15,Belo Horizonte
+565,Gabriel,,-287.79,São Paulo
+566,Daniel,2024/08/23,-477.96,Salvador
+567,Gabriel,,783.26,Belo Horizonte
+568,Ana,2024/08/04,554.94,
+569,Fernanda,,,São Paulo
+570,Bruno,2024-06-30,,Rio de Janeiro
+571,Bruno,2024-08-04,-243.47,São Paulo
+572,Daniel,25/09/2024,,Rio de Janeiro
+573,Carla,14/07/2024,-217.68,
+574,Carla,11/06/2024,,
+575,Gabriel,2024-04-16,221.81,Rio de Janeiro
+576,Fernanda,26/03/2024,-236.49,São Paulo
+577,Gabriel,,,São Paulo
+578,Eduardo,29/10/2024,-241.91,Rio de Janeiro
+579,Eduardo,27/02/2024,624.7,
+580,Bruno,25/02/2024,314.16,Curitiba
+581,Eduardo,20/06/2024,,Rio de Janeiro
+582,Bruno,,-427.72,Salvador
+583,Daniel,2024/04/23,-348.24,
+584,Gabriel,2024/12/11,-409.28,Salvador
+585,Gabriel,20/11/2024,,Rio de Janeiro
+586,Fernanda,2024/07/30,,Salvador
+587,Ana,2024-06-01,532.62,Belo Horizonte
+588,Daniel,09/07/2024,,São Paulo
+589,Helena,2024/11/18,895.93,
+590,Bruno,,,Curitiba
+591,Ana,17/11/2024,,Belo Horizonte
+592,Gabriel,,-301.56,Rio de Janeiro
+593,Gabriel,2024-05-21,,
+594,Eduardo,20/02/2024,-213.33,São Paulo
+595,Fernanda,26/06/2024,263.48,
+596,Eduardo,09/08/2024,-167.47,
+597,Ana,2024-08-18,-378.33,Rio de Janeiro
+598,Fernanda,,43.38,Rio de Janeiro
+599,Helena,2024-12-03,,Salvador
+600,Eduardo,2024-05-14,61.02,Curitiba
+601,Ana,2024/05/06,-216.21,Curitiba
+602,Carla,2024-08-17,502.27,Belo Horizonte
+603,Daniel,2024/11/18,-245.5,Curitiba
+604,Carla,,714.4,
+605,Eduardo,18/01/2024,,Rio de Janeiro
+606,Gabriel,2024-06-23,-262.09,Salvador
+607,Gabriel,2024/08/12,,Salvador
+608,Daniel,2024/12/29,,
+609,Gabriel,2024/05/26,-474.5,Rio de Janeiro
+610,Fernanda,30/11/2024,,
+611,Ana,,-321.14,
+612,Daniel,2024-06-29,-406.15,Salvador
+613,Ana,2024-04-18,,Belo Horizonte
+614,Daniel,2024/08/07,,Curitiba
+615,Daniel,2024/11/17,758.69,Rio de Janeiro
+616,Ana,2024/06/09,,Curitiba
+617,Bruno,15/10/2024,,São Paulo
+618,Fernanda,2024-10-29,767.71,
+619,Helena,2024-10-22,,
+620,Daniel,2024/12/31,-176.0,Salvador
+621,Bruno,2024-04-09,,Curitiba
+622,Gabriel,2024/05/03,223.61,São Paulo
+623,Daniel,2024/09/14,-492.16,Curitiba
+624,Gabriel,2024/09/27,435.77,
+625,Helena,2024-07-09,,Salvador
+626,Bruno,2024-12-05,-166.96,
+627,Carla,13/07/2024,716.94,Rio de Janeiro
+628,Gabriel,2024-09-24,230.29,Salvador
+629,Gabriel,2024-08-31,-116.24,Belo Horizonte
+630,Carla,,-340.79,São Paulo
+631,Carla,2024/09/01,,Salvador
+632,Ana,12/09/2024,,
+633,Ana,2024/11/04,,Curitiba
+634,Fernanda,15/06/2024,,Curitiba
+635,Eduardo,15/06/2024,,Salvador
+636,Ana,20/11/2024,,Belo Horizonte
+637,Eduardo,2024/07/24,51.45,Belo Horizonte
+638,Daniel,2024-01-09,,Curitiba
+639,Helena,2024/03/14,-162.14,Salvador
+640,Carla,01/12/2024,,Salvador
+641,Bruno,2024/05/30,470.5,Curitiba
+642,Helena,11/07/2024,,Salvador
+643,Carla,14/07/2024,-268.2,Rio de Janeiro
+644,Daniel,2024-03-09,,Rio de Janeiro
+645,Daniel,2024-01-01,,Belo Horizonte
+646,Eduardo,2024-09-11,889.67,
+647,Gabriel,2024-11-29,-393.01,Belo Horizonte
+648,Daniel,,,Rio de Janeiro
+649,Fernanda,2024/06/28,-292.78,Belo Horizonte
+650,Eduardo,2024-11-03,-71.58,São Paulo
+651,Helena,2024-03-25,199.42,Salvador
+652,Helena,2024/04/06,,Curitiba
+653,Daniel,2024-01-27,54.3,
+654,Daniel,2024/11/22,,
+655,Carla,2024/06/17,-282.38,Salvador
+656,Helena,01/07/2024,,Belo Horizonte
+657,Fernanda,2024-08-20,,São Paulo
+658,Gabriel,19/10/2024,-279.86,Rio de Janeiro
+659,Carla,,-488.1,Salvador
+660,Helena,07/12/2024,-417.66,Belo Horizonte
+661,Helena,2024/12/05,-32.43,Belo Horizonte
+662,Daniel,,,Belo Horizonte
+663,Ana,,-104.16,
+664,Eduardo,,,São Paulo
+665,Fernanda,,-69.09,São Paulo
+666,Ana,2024/11/24,,Curitiba
+667,Carla,2024/12/12,,Belo Horizonte
+668,Bruno,09/10/2024,832.8,São Paulo
+669,Eduardo,2024/12/23,,Salvador
+670,Fernanda,,-68.54,São Paulo
+671,Eduardo,29/01/2024,,Salvador
+672,Helena,,,Rio de Janeiro
+673,Fernanda,2024/01/21,-144.77,Rio de Janeiro
+674,Daniel,25/09/2024,,São Paulo
+675,Helena,26/03/2024,,
+676,Carla,2024-01-25,-174.21,São Paulo
+677,Carla,2024/05/16,-311.59,Salvador
+678,Gabriel,,,Belo Horizonte
+679,Daniel,2024-02-17,-119.19,Belo Horizonte
+680,Bruno,2024-09-25,965.32,Rio de Janeiro
+681,Daniel,2024/04/10,-49.86,
+682,Carla,2024/05/08,733.49,
+683,Gabriel,,,São Paulo
+684,Ana,2024/03/24,-351.81,Rio de Janeiro
+685,Gabriel,19/09/2024,754.62,Salvador
+686,Carla,06/02/2024,,
+687,Fernanda,2024-10-19,439.61,Salvador
+688,Bruno,2024-11-06,-36.59,Curitiba
+689,Bruno,,595.01,Rio de Janeiro
+690,Daniel,23/05/2024,671.8,Rio de Janeiro
+691,Daniel,,-94.34,Curitiba
+692,Eduardo,2024/11/03,,Salvador
+693,Gabriel,06/04/2024,,Curitiba
+694,Ana,2024/08/18,-31.08,Curitiba
+695,Daniel,08/06/2024,460.94,Belo Horizonte
+696,Bruno,2024-10-03,,Curitiba
+697,Carla,2024/05/17,959.29,Salvador
+698,Eduardo,02/01/2024,,Salvador
+699,Ana,2024/11/08,-446.25,Belo Horizonte
+700,Gabriel,2024-10-03,,Rio de Janeiro
+701,Ana,2024/07/09,337.92,Rio de Janeiro
+702,Bruno,2024-07-23,107.57,Curitiba
+703,Bruno,,,Salvador
+704,Ana,04/12/2024,-285.69,
+705,Gabriel,,,Rio de Janeiro
+706,Bruno,19/11/2024,-400.94,
+707,Bruno,09/08/2024,927.94,Curitiba
+708,Helena,01/11/2024,-180.86,Salvador
+709,Helena,,750.36,Salvador
+710,Carla,2024-12-17,679.61,São Paulo
+711,Daniel,07/12/2024,740.33,Salvador
+712,Gabriel,,-30.66,Salvador
+713,Daniel,2024/07/07,180.52,Salvador
+714,Helena,14/09/2024,-417.1,
+715,Helena,2024/05/30,-387.22,São Paulo
+716,Carla,,-350.62,Rio de Janeiro
+717,Daniel,2024-03-05,,Belo Horizonte
+718,Carla,2024/12/19,-117.31,Belo Horizonte
+719,Gabriel,2024-08-14,-497.55,
+720,Helena,2024-04-17,783.92,
+721,Carla,,-441.92,Belo Horizonte
+722,Eduardo,,-328.56,Curitiba
+723,Eduardo,2024-07-28,,
+724,Carla,2024/11/19,975.73,São Paulo
+725,Gabriel,,916.65,Belo Horizonte
+726,Gabriel,2024/04/21,170.91,São Paulo
+727,Eduardo,26/02/2024,,Belo Horizonte
+728,Fernanda,,-439.67,Rio de Janeiro
+729,Daniel,2024-06-07,,
+730,Ana,28/08/2024,66.22,Rio de Janeiro
+731,Eduardo,14/02/2024,,São Paulo
+732,Bruno,2024-08-08,-166.4,Salvador
+733,Carla,2024/02/18,,Belo Horizonte
+734,Daniel,2024/10/28,729.18,Curitiba
+735,Bruno,2024-04-15,-483.4,
+736,Carla,2024-02-23,,Curitiba
+737,Daniel,2024/05/03,,Curitiba
+738,Helena,2024-06-20,,Curitiba
+739,Ana,,914.95,Belo Horizonte
+740,Fernanda,2024/12/07,,Rio de Janeiro
+741,Helena,,,
+742,Eduardo,09/02/2024,69.32,Rio de Janeiro
+743,Carla,25/05/2024,-292.19,Rio de Janeiro
+744,Carla,2024-07-19,,Curitiba
+745,Gabriel,2024/08/22,-204.87,Salvador
+746,Fernanda,,731.68,Rio de Janeiro
+747,Ana,2024-09-19,734.67,São Paulo
+748,Carla,,213.5,Curitiba
+749,Helena,,-338.92,Salvador
+750,Bruno,2024-01-09,-374.02,Salvador
+751,Eduardo,2024-04-05,-229.27,Salvador
+752,Bruno,04/02/2024,-407.5,Curitiba
+753,Bruno,2024-02-05,-99.64,
+754,Eduardo,,648.96,Curitiba
+755,Gabriel,2024-01-10,,Rio de Janeiro
+756,Daniel,2024-04-14,,Salvador
+757,Bruno,,,Curitiba
+758,Carla,2024/06/18,,Belo Horizonte
+759,Carla,26/01/2024,-311.69,Rio de Janeiro
+760,Eduardo,2024/08/16,-98.75,Rio de Janeiro
+761,Helena,2024-05-24,-46.88,Belo Horizonte
+762,Gabriel,,,Rio de Janeiro
+763,Carla,2024/10/25,-249.11,Salvador
+764,Daniel,,28.23,São Paulo
+765,Helena,2024-02-11,,São Paulo
+766,Bruno,2024-05-15,382.8,Salvador
+767,Eduardo,05/09/2024,41.14,
+768,Ana,11/11/2024,,Rio de Janeiro
+769,Ana,2024/09/02,,Belo Horizonte
+770,Helena,2024-08-19,974.91,Belo Horizonte
+771,Fernanda,27/09/2024,,
+772,Ana,2024-11-17,124.2,São Paulo
+773,Ana,2024/06/07,285.92,
+774,Carla,,-86.49,Rio de Janeiro
+775,Eduardo,2024/02/13,,Belo Horizonte
+776,Fernanda,,643.58,
+777,Eduardo,,-49.66,Rio de Janeiro
+778,Fernanda,2024-04-26,-163.86,Rio de Janeiro
+779,Fernanda,2024/01/11,,
+780,Helena,,793.32,Belo Horizonte
+781,Gabriel,,-415.3,Rio de Janeiro
+782,Daniel,2024/09/25,-141.52,
+783,Gabriel,,237.05,Curitiba
+784,Helena,,-361.42,
+785,Fernanda,2024/02/09,,
+786,Eduardo,2024/03/06,580.36,Salvador
+787,Helena,2024/01/22,747.37,Curitiba
+788,Eduardo,2024-02-19,706.34,São Paulo
+789,Bruno,2024/12/15,,Belo Horizonte
+790,Gabriel,2024/05/14,998.78,
+791,Eduardo,,,Belo Horizonte
+792,Daniel,24/09/2024,-368.79,Curitiba
+793,Eduardo,2024/11/04,790.9,Curitiba
+794,Fernanda,02/07/2024,-412.95,Rio de Janeiro
+795,Fernanda,02/07/2024,991.22,
+796,Ana,,983.59,Salvador
+797,Helena,,,Belo Horizonte
+798,Ana,,-124.38,Rio de Janeiro
+799,Fernanda,,-492.52,Belo Horizonte
+800,Helena,,-228.99,Rio de Janeiro
+801,Fernanda,01/09/2024,,São Paulo
+802,Fernanda,2024/03/02,-328.25,São Paulo
+803,Helena,,,Belo Horizonte
+804,Helena,19/06/2024,-315.97,São Paulo
+805,Helena,2024-03-08,-58.45,Curitiba
+806,Gabriel,,-270.65,Belo Horizonte
+807,Carla,,339.11,Belo Horizonte
+808,Fernanda,2024/03/13,-202.82,Belo Horizonte
+809,Carla,30/07/2024,,Salvador
+810,Daniel,2024-11-08,-373.28,Rio de Janeiro
+811,Daniel,07/04/2024,437.33,Salvador
+812,Bruno,2024/11/14,-243.74,Rio de Janeiro
+813,Daniel,16/05/2024,,São Paulo
+814,Fernanda,2024-07-21,-291.66,Salvador
+815,Bruno,2024/01/28,719.47,Curitiba
+816,Carla,,23.84,Curitiba
+817,Bruno,17/02/2024,-230.54,Curitiba
+818,Daniel,,181.81,Belo Horizonte
+819,Carla,2024/09/11,234.39,São Paulo
+820,Ana,06/03/2024,68.38,Rio de Janeiro
+821,Bruno,2024/06/20,-68.8,Salvador
+822,Gabriel,2024-07-29,,Curitiba
+823,Ana,2024/11/02,485.94,Rio de Janeiro
+824,Carla,,,
+825,Fernanda,11/01/2024,832.54,Curitiba
+826,Ana,2024/08/26,,São Paulo
+827,Carla,02/11/2024,,Rio de Janeiro
+828,Ana,24/10/2024,-375.01,Curitiba
+829,Helena,2024-05-25,,
+830,Carla,2024-06-25,-376.69,Curitiba
+831,Bruno,2024-10-02,-490.11,Salvador
+832,Eduardo,,928.99,Curitiba
+833,Helena,17/06/2024,-408.66,Rio de Janeiro
+834,Helena,2024-05-28,,Rio de Janeiro
+835,Eduardo,2024/04/30,402.07,São Paulo
+836,Helena,,257.54,Belo Horizonte
+837,Carla,,155.98,Curitiba
+838,Helena,2024/10/12,,Rio de Janeiro
+839,Eduardo,2024-11-20,-449.9,
+840,Helena,11/10/2024,784.95,Curitiba
+841,Daniel,,759.1,
+842,Daniel,,-321.63,São Paulo
+843,Daniel,02/02/2024,-212.85,Rio de Janeiro
+844,Daniel,05/06/2024,,
+845,Gabriel,2024/10/20,,Salvador
+846,Carla,03/07/2024,897.85,Rio de Janeiro
+847,Helena,2024/08/14,,São Paulo
+848,Carla,2024/07/05,,Rio de Janeiro
+849,Daniel,2024/08/12,,Belo Horizonte
+850,Gabriel,2024-01-02,,Belo Horizonte
+851,Carla,2024-04-02,558.64,Rio de Janeiro
+852,Eduardo,,,São Paulo
+853,Helena,,-143.59,Salvador
+854,Ana,2024/06/23,-241.46,Salvador
+855,Fernanda,20/05/2024,,
+856,Carla,2024-11-30,,São Paulo
+857,Eduardo,2024-04-30,,Salvador
+858,Carla,04/03/2024,830.83,São Paulo
+859,Daniel,2024/09/03,694.95,Belo Horizonte
+860,Helena,2024-01-01,406.93,Belo Horizonte
+861,Bruno,2024-09-26,,São Paulo
+862,Gabriel,2024-02-26,962.35,
+863,Eduardo,2024/09/07,-149.44,São Paulo
+864,Gabriel,2024-02-10,,Curitiba
+865,Helena,,,
+866,Fernanda,17/10/2024,152.62,Rio de Janeiro
+867,Bruno,2024/08/27,-87.78,
+868,Eduardo,,,
+869,Ana,2024-08-20,-22.91,Rio de Janeiro
+870,Daniel,2024/01/31,641.76,São Paulo
+871,Ana,24/08/2024,,São Paulo
+872,Carla,2024-01-11,45.42,Belo Horizonte
+873,Helena,2024-05-12,906.31,Rio de Janeiro
+874,Fernanda,2024/05/15,-25.96,São Paulo
+875,Gabriel,2024-05-01,-253.12,Salvador
+876,Helena,,962.95,São Paulo
+877,Daniel,25/02/2024,-36.64,Belo Horizonte
+878,Gabriel,,700.75,
+879,Helena,2024/05/05,-467.69,São Paulo
+880,Helena,2024/08/07,,Belo Horizonte
+881,Daniel,13/10/2024,,Rio de Janeiro
+882,Fernanda,19/07/2024,410.65,Belo Horizonte
+883,Carla,01/03/2024,-423.24,Rio de Janeiro
+884,Carla,2024/08/17,-357.53,Rio de Janeiro
+885,Carla,30/10/2024,193.08,São Paulo
+886,Carla,31/08/2024,,
+887,Bruno,2024/08/28,237.61,Salvador
+888,Eduardo,13/03/2024,-156.85,Salvador
+889,Gabriel,2024-05-09,465.1,
+890,Helena,2024/04/06,452.1,São Paulo
+891,Carla,25/09/2024,,Salvador
+892,Gabriel,21/04/2024,,Belo Horizonte
+893,Bruno,,-484.65,
+894,Eduardo,15/09/2024,539.64,São Paulo
+895,Gabriel,,-35.34,Curitiba
+896,Ana,2024-06-04,289.74,Rio de Janeiro
+897,Daniel,,437.66,Salvador
+898,Eduardo,,-28.28,São Paulo
+899,Carla,18/08/2024,,Belo Horizonte
+900,Bruno,,,Belo Horizonte
+901,Helena,2024-08-13,570.65,
+902,Helena,,,Curitiba
+903,Fernanda,17/08/2024,,
+904,Eduardo,03/11/2024,-266.49,Salvador
+905,Eduardo,2024-12-08,-154.77,Belo Horizonte
+906,Fernanda,,,São Paulo
+907,Eduardo,2024-03-11,612.29,
+908,Daniel,2024/02/25,-130.39,Belo Horizonte
+909,Fernanda,2024-08-11,-200.54,Rio de Janeiro
+910,Bruno,,591.05,Rio de Janeiro
+911,Carla,2024-02-21,645.07,Belo Horizonte
+912,Daniel,06/01/2024,546.17,Belo Horizonte
+913,Eduardo,10/01/2024,-274.28,Salvador
+914,Gabriel,04/05/2024,348.61,Rio de Janeiro
+915,Eduardo,12/01/2024,,Salvador
+916,Eduardo,2024-09-29,-472.26,Curitiba
+917,Carla,02/10/2024,273.94,São Paulo
+918,Eduardo,03/05/2024,406.81,
+919,Bruno,2024/06/11,,Salvador
+920,Carla,13/07/2024,,São Paulo
+921,Gabriel,,-333.64,Belo Horizonte
+922,Daniel,21/05/2024,-39.96,Curitiba
+923,Fernanda,2024/09/26,,Rio de Janeiro
+924,Bruno,2024/12/23,,Rio de Janeiro
+925,Eduardo,,330.86,Curitiba
+926,Helena,2024-06-02,-140.94,Belo Horizonte
+927,Helena,2024/11/04,-381.88,São Paulo
+928,Carla,,638.42,Belo Horizonte
+929,Fernanda,2024-08-09,626.29,São Paulo
+930,Carla,2024-03-12,-406.51,São Paulo
+931,Helena,2024-10-04,714.03,São Paulo
+932,Helena,2024/11/05,-275.64,Salvador
+933,Daniel,2024/11/08,-183.39,
+934,Gabriel,,171.74,Salvador
+935,Ana,2024/08/09,290.88,Curitiba
+936,Daniel,2024/12/29,747.68,Belo Horizonte
+937,Carla,2024/05/11,549.19,
+938,Eduardo,20/04/2024,-317.83,
+939,Daniel,2024/01/05,,Rio de Janeiro
+940,Gabriel,,-482.13,Rio de Janeiro
+941,Bruno,2024-01-17,251.35,Belo Horizonte
+942,Daniel,2024-12-04,-240.23,Salvador
+943,Ana,16/07/2024,-88.65,
+944,Daniel,2024/02/07,148.69,Belo Horizonte
+945,Ana,2024-04-19,-405.8,São Paulo
+946,Bruno,2024/09/28,-70.68,Salvador
+947,Fernanda,,926.82,
+948,Fernanda,2024-03-04,739.02,Salvador
+949,Helena,2024/06/21,-426.94,
+950,Carla,19/08/2024,-186.31,Curitiba
+951,Fernanda,2024/06/04,,Rio de Janeiro
+952,Bruno,23/11/2024,920.71,São Paulo
+953,Helena,2024-11-04,-278.01,São Paulo
+954,Carla,15/08/2024,-82.1,Curitiba
+955,Bruno,,,Salvador
+956,Bruno,2024-03-30,-104.2,Curitiba
+957,Eduardo,2024/02/03,,Salvador
+958,Fernanda,2024-05-27,618.04,São Paulo
+959,Helena,2024/10/04,918.57,Belo Horizonte
+960,Helena,2024-10-29,656.11,
+961,Daniel,2024-10-30,-328.38,Belo Horizonte
+962,Fernanda,23/10/2024,,Curitiba
+963,Bruno,2024-10-01,,Rio de Janeiro
+964,Carla,2024/05/17,-335.06,São Paulo
+965,Bruno,05/04/2024,,Belo Horizonte
+966,Gabriel,2024/06/13,-344.39,
+967,Ana,2024-06-22,,Belo Horizonte
+968,Carla,,782.97,Salvador
+969,Daniel,2024/02/15,263.34,Belo Horizonte
+970,Fernanda,,,
+971,Eduardo,2024-09-13,,
+972,Gabriel,19/11/2024,,São Paulo
+973,Bruno,04/02/2024,,Belo Horizonte
+974,Eduardo,2024/11/21,-129.61,São Paulo
+975,Fernanda,2024/08/24,-327.26,Belo Horizonte
+976,Ana,,-315.94,Rio de Janeiro
+977,Bruno,,909.19,São Paulo
+978,Eduardo,2024/12/13,-238.58,
+979,Daniel,,,Rio de Janeiro
+980,Helena,2024/06/24,-221.16,Salvador
+981,Ana,14/02/2024,-197.7,Rio de Janeiro
+982,Eduardo,,,Curitiba
+983,Ana,,-311.22,Belo Horizonte
+984,Helena,,-203.68,Belo Horizonte
+985,Carla,23/05/2024,-419.82,São Paulo
+986,Bruno,2024-12-25,,Salvador
+987,Carla,2024-01-19,,Curitiba
+988,Helena,2024/09/06,547.14,Rio de Janeiro
+989,Fernanda,2024/02/07,,Belo Horizonte
+990,Eduardo,,-347.24,Salvador
+991,Ana,,-53.47,São Paulo
+992,Daniel,2024/10/29,-139.99,
+993,Fernanda,2024/04/30,,Rio de Janeiro
+994,Daniel,,-431.3,Curitiba
+995,Eduardo,04/03/2024,-85.3,Salvador
+996,Helena,2024/04/23,-472.61,São Paulo
+997,Bruno,04/05/2024,-141.09,Belo Horizonte
+998,Ana,2024-02-18,288.7,Rio de Janeiro
+999,Carla,15/05/2024,,Curitiba
+1000,Ana,15/11/2024,,Belo Horizonte
+1001,Helena,2024-05-15,,
+1002,Fernanda,2024/03/30,,Belo Horizonte
+1003,Carla,2024-08-14,726.89,Belo Horizonte
+1004,Eduardo,23/04/2024,,Belo Horizonte
+1005,Helena,24/10/2024,-380.28,São Paulo
+1006,Helena,24/04/2024,-72.99,
+1007,Eduardo,,893.98,
+1008,Gabriel,2024-07-06,-204.93,São Paulo
+1009,Gabriel,2024/02/18,322.0,Curitiba
+1010,Eduardo,2024/05/06,295.39,Rio de Janeiro
+1011,Bruno,2024-07-23,-56.7,Rio de Janeiro
+1012,Daniel,02/04/2024,,Curitiba
+1013,Carla,,,Rio de Janeiro
+1014,Ana,2024/07/23,-158.32,São Paulo
+1015,Helena,,,
+1016,Ana,23/11/2024,,Salvador
+1017,Bruno,2024/08/08,-469.99,Rio de Janeiro
+1018,Fernanda,2024/05/05,-89.27,Curitiba
+1019,Ana,03/10/2024,34.79,São Paulo
+1020,Daniel,2024-04-10,,Curitiba
+1021,Fernanda,,,São Paulo
+1022,Eduardo,,,São Paulo
+1023,Daniel,07/08/2024,-367.19,Curitiba
+1024,Carla,2024-01-14,-142.72,
+1025,Ana,2024-05-12,37.01,Belo Horizonte
+1026,Carla,,-103.5,Salvador
+1027,Helena,,237.23,Rio de Janeiro
+1028,Ana,,-434.2,Rio de Janeiro
+1029,Helena,07/06/2024,-14.63,São Paulo
+1030,Eduardo,2024-12-11,16.58,São Paulo
+1031,Gabriel,2024/12/31,504.69,Belo Horizonte
+1032,Carla,2024-12-10,,Belo Horizonte
+1033,Carla,05/02/2024,-159.7,São Paulo
+1034,Eduardo,2024/09/10,,Rio de Janeiro
+1035,Daniel,2024-07-13,16.96,Curitiba
+1036,Gabriel,2024/10/23,70.02,Belo Horizonte
+1037,Gabriel,2024-08-16,-131.75,Belo Horizonte
+1038,Fernanda,,,
+1039,Ana,,,Salvador
+1040,Fernanda,27/08/2024,387.0,Rio de Janeiro
+1041,Daniel,2024-12-09,-438.53,Belo Horizonte
+1042,Helena,2024/02/27,-467.04,Curitiba
+1043,Ana,2024/07/11,,Salvador
+1044,Bruno,2024-05-03,,São Paulo
+1045,Bruno,2024-05-02,,Curitiba
+1046,Fernanda,2024-01-05,,
+1047,Carla,2024/06/18,-207.32,Belo Horizonte
+1048,Daniel,2024/12/17,874.63,Belo Horizonte
+1049,Daniel,2024-11-10,184.23,Curitiba
+1050,Ana,11/06/2024,-236.44,São Paulo
+1051,Helena,2024-01-18,-212.16,
+1052,Carla,2024-06-16,329.26,Rio de Janeiro
+1053,Gabriel,,-301.03,
+1054,Daniel,2024-01-15,-129.46,Curitiba
+1055,Helena,2024-08-02,-417.86,São Paulo
+1056,Gabriel,,,Rio de Janeiro
+1057,Bruno,11/08/2024,833.22,Curitiba
+1058,Helena,06/04/2024,,Belo Horizonte
+1059,Fernanda,2024-12-01,58.69,
+1060,Eduardo,2024-06-25,118.51,Belo Horizonte
+1061,Gabriel,05/06/2024,-332.71,Salvador
+1062,Carla,2024/11/29,445.05,Rio de Janeiro
+1063,Daniel,2024/05/07,-410.68,Salvador
+1064,Helena,2024/05/28,812.17,Belo Horizonte
+1065,Helena,2024-10-13,64.92,Curitiba
+1066,Carla,24/11/2024,491.45,Belo Horizonte
+1067,Gabriel,20/10/2024,,São Paulo
+1068,Carla,31/03/2024,159.55,
+1069,Ana,2024/07/07,985.25,Curitiba
+1070,Bruno,15/07/2024,,Curitiba
+1071,Daniel,2024/06/11,710.35,
+1072,Fernanda,2024/10/27,-40.69,Salvador
+1073,Fernanda,2024-08-18,,Belo Horizonte
+1074,Eduardo,2024-05-23,865.0,
+1075,Carla,2024-06-04,,Rio de Janeiro
+1076,Daniel,2024/11/07,,São Paulo
+1077,Carla,2024-12-06,-77.43,São Paulo
+1078,Carla,2024-04-06,-261.15,São Paulo
+1079,Bruno,16/03/2024,-423.54,Salvador
+1080,Gabriel,2024-08-18,-253.8,São Paulo
+1081,Bruno,2024/09/03,264.23,Salvador
+1082,Carla,2024-09-01,,Belo Horizonte
+1083,Helena,,510.63,São Paulo
+1084,Eduardo,29/07/2024,202.21,Salvador
+1085,Bruno,,,São Paulo
+1086,Ana,,,Salvador
+1087,Bruno,2024-09-20,,Salvador
+1088,Carla,2024/09/21,,Rio de Janeiro
+1089,Daniel,17/08/2024,,São Paulo
+1090,Eduardo,2024/08/01,699.79,
+1091,Eduardo,2024-10-27,,Belo Horizonte
+1092,Helena,2024-01-27,-32.99,
+1093,Helena,,,São Paulo
+1094,Bruno,19/09/2024,,Belo Horizonte
+1095,Bruno,2024/05/21,-411.81,São Paulo
+1096,Daniel,2024-01-18,-450.15,Rio de Janeiro
+1097,Gabriel,2024/09/04,575.94,
+1098,Eduardo,,997.78,Rio de Janeiro
+1099,Daniel,2024-01-28,203.36,Belo Horizonte
+1100,Eduardo,,,
+1101,Fernanda,2024/08/13,429.7,Rio de Janeiro
+1102,Helena,10/03/2024,262.3,Salvador
+1103,Helena,2024/07/23,,São Paulo
+1104,Gabriel,,943.11,São Paulo
+1105,Eduardo,,-468.36,
+1106,Bruno,2024/05/10,-47.45,Salvador
+1107,Gabriel,2024/10/01,,
+1108,Daniel,25/03/2024,774.69,
+1109,Eduardo,2024-08-24,,Salvador
+1110,Daniel,2024/04/13,,Curitiba
+1111,Helena,2024-02-02,310.58,Curitiba
+1112,Ana,03/11/2024,,Salvador
+1113,Carla,13/09/2024,,São Paulo
+1114,Fernanda,14/07/2024,-445.69,São Paulo
+1115,Bruno,2024-05-26,79.19,
+1116,Eduardo,2024-02-24,223.69,Salvador
+1117,Gabriel,,-117.24,
+1118,Carla,2024-08-26,-408.68,Salvador
+1119,Carla,17/02/2024,342.38,Curitiba
+1120,Helena,2024/06/26,402.37,
+1121,Carla,27/09/2024,531.04,Rio de Janeiro
+1122,Eduardo,2024/01/19,,Curitiba
+1123,Eduardo,2024/09/19,792.59,Rio de Janeiro
+1124,Ana,,-329.2,Belo Horizonte
+1125,Ana,,331.96,Rio de Janeiro
+1126,Helena,,103.44,Rio de Janeiro
+1127,Bruno,2024-02-19,-331.67,Salvador
+1128,Carla,,,Salvador
+1129,Carla,2024-11-27,,Belo Horizonte
+1130,Eduardo,,,Salvador
+1131,Gabriel,2024-06-08,,São Paulo
+1132,Daniel,2024/07/06,-189.89,
+1133,Carla,2024-05-21,,Salvador
+1134,Fernanda,26/03/2024,,Rio de Janeiro
+1135,Eduardo,2024-04-08,-75.05,Salvador
+1136,Bruno,23/10/2024,646.75,
+1137,Eduardo,2024-07-06,,Belo Horizonte
+1138,Carla,,,Belo Horizonte
+1139,Gabriel,2024-10-29,167.94,São Paulo
+1140,Eduardo,2024-11-18,63.52,Belo Horizonte
+1141,Helena,2024-10-20,-200.03,
+1142,Ana,2024-09-25,-273.16,Rio de Janeiro
+1143,Fernanda,2024/01/24,-189.32,Rio de Janeiro
+1144,Bruno,,-106.17,Salvador
+1145,Fernanda,2024-11-14,-82.08,Belo Horizonte
+1146,Helena,22/01/2024,,São Paulo
+1147,Ana,,,Curitiba
+1148,Eduardo,2024/11/02,,Belo Horizonte
+1149,Bruno,2024-04-05,480.96,Rio de Janeiro
+1150,Helena,2024-07-27,,São Paulo
+1151,Carla,2024-08-01,,Salvador
+1152,Gabriel,2024-08-26,609.66,Belo Horizonte
+1153,Carla,,781.94,Curitiba
+1154,Gabriel,,349.7,Rio de Janeiro
+1155,Fernanda,2024/04/02,106.52,Rio de Janeiro
+1156,Fernanda,,-77.43,
+1157,Daniel,21/03/2024,291.97,Belo Horizonte
+1158,Eduardo,05/11/2024,905.58,São Paulo
+1159,Fernanda,2024-05-24,-109.29,Belo Horizonte
+1160,Daniel,,-223.4,Salvador
+1161,Fernanda,2024-11-10,,Rio de Janeiro
+1162,Daniel,2024/04/07,-50.05,
+1163,Eduardo,2024-03-14,,Belo Horizonte
+1164,Daniel,,-492.7,São Paulo
+1165,Ana,,-323.91,Curitiba
+1166,Fernanda,,684.26,Belo Horizonte
+1167,Helena,,,
+1168,Carla,,,Rio de Janeiro
+1169,Ana,2024/05/05,750.47,Belo Horizonte
+1170,Gabriel,24/11/2024,,Belo Horizonte
+1171,Gabriel,,-403.33,Belo Horizonte
+1172,Ana,2024-12-06,-227.77,
+1173,Ana,,225.07,Salvador
+1174,Bruno,2024-04-24,704.99,Curitiba
+1175,Bruno,2024/10/19,65.56,Salvador
+1176,Gabriel,,-485.64,São Paulo
+1177,Helena,2024/08/25,341.02,Rio de Janeiro
+1178,Fernanda,10/04/2024,509.52,Rio de Janeiro
+1179,Helena,2024/08/01,-420.07,Curitiba
+1180,Gabriel,,,Salvador
+1181,Helena,19/11/2024,-129.06,Rio de Janeiro
+1182,Carla,2024/06/29,437.28,Belo Horizonte
+1183,Fernanda,2024/07/03,,Belo Horizonte
+1184,Eduardo,2024/12/20,,
+1185,Helena,2024/09/17,,Rio de Janeiro
+1186,Ana,2024-02-19,-62.89,São Paulo
+1187,Gabriel,23/05/2024,502.16,Belo Horizonte
+1188,Daniel,29/01/2024,241.11,Salvador
+1189,Helena,,-372.54,
+1190,Gabriel,,,São Paulo
+1191,Fernanda,2024/12/26,,São Paulo
+1192,Helena,2024/10/31,388.41,Curitiba
+1193,Gabriel,2024-10-03,661.47,Salvador
+1194,Daniel,2024/07/09,781.83,
+1195,Helena,2024-01-14,,Salvador
+1196,Fernanda,2024/08/06,175.64,
+1197,Carla,08/09/2024,,Salvador
+1198,Carla,,502.73,São Paulo
+1199,Ana,17/08/2024,213.11,Rio de Janeiro
+1200,Ana,27/11/2024,,Rio de Janeiro
+1201,Gabriel,,-455.5,
+1202,Helena,2024/11/20,913.81,São Paulo
+1203,Carla,23/06/2024,,Rio de Janeiro
+1204,Carla,2024-07-13,136.05,
+1205,Gabriel,2024-06-16,878.86,Salvador
+1206,Helena,09/07/2024,,Curitiba
+1207,Bruno,,,Curitiba
+1208,Carla,2024-07-14,,São Paulo
+1209,Helena,27/08/2024,-388.94,Salvador
+1210,Helena,2024/01/03,,São Paulo
+1211,Gabriel,2024-04-13,869.52,Salvador
+1212,Gabriel,,628.92,Salvador
+1213,Daniel,2024/12/26,-99.44,Rio de Janeiro
+1214,Fernanda,2024/03/21,,São Paulo
+1215,Daniel,05/12/2024,477.02,Rio de Janeiro
+1216,Helena,2024/09/12,-125.78,
+1217,Daniel,2024-01-18,-153.76,São Paulo
+1218,Fernanda,2024-02-27,-78.33,Salvador
+1219,Fernanda,,-170.03,Belo Horizonte
+1220,Carla,14/06/2024,-272.9,Curitiba
+1221,Eduardo,,,Belo Horizonte
+1222,Helena,2024-09-05,128.03,
+1223,Carla,16/02/2024,374.38,São Paulo
+1224,Gabriel,24/07/2024,,Belo Horizonte
+1225,Eduardo,,677.93,
+1226,Helena,2024-08-02,,Rio de Janeiro
+1227,Gabriel,2024/02/21,455.99,Salvador
+1228,Carla,14/10/2024,-345.65,Curitiba
+1229,Carla,29/10/2024,-490.39,São Paulo
+1230,Fernanda,2024-06-29,,
+1231,Helena,,469.03,São Paulo
+1232,Daniel,2024-05-11,-429.94,Belo Horizonte
+1233,Fernanda,,,São Paulo
+1234,Bruno,22/11/2024,-337.35,São Paulo
+1235,Carla,20/02/2024,677.56,São Paulo
+1236,Ana,,,Curitiba
+1237,Daniel,2024/03/14,-365.46,Belo Horizonte
+1238,Bruno,,-334.04,Rio de Janeiro
+1239,Ana,2024/09/04,,Belo Horizonte
+1240,Fernanda,2024/01/02,731.81,Curitiba
+1241,Ana,2024-08-26,980.83,Rio de Janeiro
+1242,Carla,,948.19,Salvador
+1243,Helena,2024-10-05,-405.56,Rio de Janeiro
+1244,Daniel,,-215.82,Rio de Janeiro
+1245,Daniel,2024-02-02,-439.74,
+1246,Fernanda,2024-12-05,,Salvador
+1247,Gabriel,,56.43,Salvador
+1248,Eduardo,,605.69,Curitiba
+1249,Fernanda,2024/08/01,720.51,Salvador
+1250,Daniel,2024/01/27,,Rio de Janeiro
+1251,Helena,2024-10-18,994.81,Belo Horizonte
+1252,Carla,,,Rio de Janeiro
+1253,Daniel,2024/02/12,608.13,Salvador
+1254,Ana,,,Belo Horizonte
+1255,Fernanda,,,Salvador
+1256,Daniel,,,Salvador
+1257,Carla,2024-10-17,-118.47,Curitiba
+1258,Eduardo,,830.72,Belo Horizonte
+1259,Eduardo,,,São Paulo
+1260,Gabriel,,-96.86,Curitiba
+1261,Daniel,2024/06/22,,São Paulo
+1262,Eduardo,2024-02-14,,Salvador
+1263,Gabriel,24/11/2024,-208.37,Curitiba
+1264,Helena,,,
+1265,Eduardo,21/04/2024,-169.97,Salvador
+1266,Eduardo,2024/09/02,,Curitiba
+1267,Carla,19/05/2024,-416.15,Belo Horizonte
+1268,Gabriel,24/01/2024,913.12,São Paulo
+1269,Daniel,2024-06-02,-17.32,Rio de Janeiro
+1270,Eduardo,21/01/2024,,
+1271,Ana,2024-02-26,798.09,
+1272,Helena,2024/12/22,-259.88,São Paulo
+1273,Ana,,795.45,Curitiba
+1274,Daniel,2024/03/12,-383.3,Curitiba
+1275,Bruno,2024-12-09,540.33,Curitiba
+1276,Eduardo,,539.39,Rio de Janeiro
+1277,Carla,07/11/2024,,Rio de Janeiro
+1278,Daniel,,975.78,
+1279,Fernanda,,-474.35,
+1280,Eduardo,07/07/2024,,Salvador
+1281,Eduardo,26/07/2024,-256.38,São Paulo
+1282,Daniel,,,Rio de Janeiro
+1283,Bruno,,990.65,Salvador
+1284,Helena,2024-03-20,360.82,
+1285,Gabriel,,953.55,Rio de Janeiro
+1286,Carla,2024/06/20,,São Paulo
+1287,Ana,,-96.87,Rio de Janeiro
+1288,Eduardo,2024/03/19,-53.5,Belo Horizonte
+1289,Eduardo,,-55.05,São Paulo
+1290,Fernanda,2024/12/23,-410.5,Rio de Janeiro
+1291,Carla,2024/09/12,848.83,Rio de Janeiro
+1292,Gabriel,06/10/2024,,
+1293,Ana,,-230.58,Rio de Janeiro
+1294,Eduardo,,,
+1295,Helena,2024-08-19,,Salvador
+1296,Ana,,774.75,Belo Horizonte
+1297,Helena,,-140.64,
+1298,Carla,2024/05/30,,Belo Horizonte
+1299,Carla,2024/03/28,502.79,Belo Horizonte
+1300,Helena,,-244.12,Belo Horizonte
+1301,Carla,2024/09/15,,Rio de Janeiro
+1302,Ana,,,São Paulo
+1303,Carla,25/05/2024,782.8,Belo Horizonte
+1304,Carla,22/01/2024,786.68,Belo Horizonte
+1305,Gabriel,26/02/2024,,São Paulo
+1306,Carla,2024-11-15,-358.67,Curitiba
+1307,Fernanda,2024/07/29,-385.47,Rio de Janeiro
+1308,Bruno,2024-07-16,243.17,
+1309,Eduardo,2024/03/17,-49.15,Rio de Janeiro
+1310,Carla,2024/10/23,,Belo Horizonte
+1311,Bruno,2024/11/21,-479.61,Rio de Janeiro
+1312,Fernanda,,780.08,São Paulo
+1313,Ana,,-273.69,Curitiba
+1314,Eduardo,2024/05/28,-371.66,
+1315,Gabriel,24/07/2024,,São Paulo
+1316,Helena,2024/10/26,,
+1317,Fernanda,2024-12-07,-458.16,Belo Horizonte
+1318,Fernanda,,,Rio de Janeiro
+1319,Fernanda,,-348.04,Curitiba
+1320,Daniel,2024-11-23,-390.29,São Paulo
+1321,Carla,2024-04-11,904.06,
+1322,Carla,,,Salvador
+1323,Ana,2024/12/12,783.65,Salvador
+1324,Carla,29/04/2024,-228.22,Rio de Janeiro
+1325,Eduardo,,656.87,Belo Horizonte
+1326,Ana,08/07/2024,,Belo Horizonte
+1327,Fernanda,09/04/2024,,Salvador
+1328,Ana,03/01/2024,-128.24,Belo Horizonte
+1329,Fernanda,,686.54,Curitiba
+1330,Ana,2024-08-20,45.38,Belo Horizonte
+1331,Fernanda,28/05/2024,628.83,Belo Horizonte
+1332,Helena,,,Rio de Janeiro
+1333,Eduardo,2024-06-19,208.79,Curitiba
+1334,Helena,2024/11/03,519.65,Salvador
+1335,Gabriel,,,
+1336,Helena,2024/03/18,,Rio de Janeiro
+1337,Fernanda,,,Rio de Janeiro
+1338,Eduardo,,135.21,Rio de Janeiro
+1339,Daniel,2024/08/29,-132.04,Rio de Janeiro
+1340,Fernanda,2024/08/25,,São Paulo
+1341,Fernanda,2024-09-28,200.25,
+1342,Gabriel,07/03/2024,,
+1343,Fernanda,2024/08/26,-108.51,São Paulo
+1344,Carla,,,Belo Horizonte
+1345,Bruno,2024-10-17,-469.02,
+1346,Carla,15/10/2024,,São Paulo
+1347,Fernanda,02/02/2024,348.46,Rio de Janeiro
+1348,Eduardo,2024-04-07,-118.29,Salvador
+1349,Gabriel,24/01/2024,-24.29,Belo Horizonte
+1350,Ana,,,Belo Horizonte
+1351,Eduardo,2024/12/07,,
+1352,Eduardo,2024/03/06,539.98,São Paulo
+1353,Bruno,,39.08,Rio de Janeiro
+1354,Carla,2024/02/05,,Curitiba
+1355,Ana,2024-08-24,306.72,Curitiba
+1356,Gabriel,,,Belo Horizonte
+1357,Bruno,,72.07,Salvador
+1358,Eduardo,,304.96,Salvador
+1359,Ana,03/02/2024,-488.9,Belo Horizonte
+1360,Carla,,-117.8,Belo Horizonte
+1361,Helena,2024/06/14,,Salvador
+1362,Fernanda,2024-06-13,696.08,
+1363,Fernanda,,930.39,São Paulo
+1364,Carla,,-382.87,Salvador
+1365,Fernanda,2024-02-10,-63.31,Rio de Janeiro
+1366,Bruno,2024-03-25,,Salvador
+1367,Bruno,13/06/2024,778.92,
+1368,Bruno,,443.82,Rio de Janeiro
+1369,Helena,,660.68,Rio de Janeiro
+1370,Ana,,,
+1371,Gabriel,24/02/2024,-172.17,Rio de Janeiro
+1372,Ana,,-369.3,São Paulo
+1373,Daniel,26/02/2024,719.75,São Paulo
+1374,Daniel,2024/10/04,902.88,Belo Horizonte
+1375,Carla,24/03/2024,-225.28,Belo Horizonte
+1376,Eduardo,21/01/2024,-489.31,Curitiba
+1377,Eduardo,2024-08-22,-206.46,São Paulo
+1378,Fernanda,2024/08/17,-385.51,
+1379,Helena,,650.81,Belo Horizonte
+1380,Bruno,2024-07-03,,Rio de Janeiro
+1381,Fernanda,,307.51,Rio de Janeiro
+1382,Fernanda,16/09/2024,-103.48,Belo Horizonte
+1383,Eduardo,2024-01-31,-402.57,
+1384,Helena,,-352.01,Curitiba
+1385,Fernanda,2024-09-26,-143.4,
+1386,Eduardo,2024-06-05,325.87,Belo Horizonte
+1387,Eduardo,,969.29,
+1388,Helena,2024-04-12,630.52,Belo Horizonte
+1389,Bruno,2024-10-23,,Rio de Janeiro
+1390,Daniel,2024/08/18,,
+1391,Fernanda,2024/06/29,-456.27,São Paulo
+1392,Gabriel,2024-11-04,223.94,Rio de Janeiro
+1393,Ana,18/09/2024,-78.72,Belo Horizonte
+1394,Bruno,2024/01/25,-371.66,Salvador
+1395,Ana,2024/04/27,-83.4,São Paulo
+1396,Eduardo,2024-10-11,672.4,Curitiba
+1397,Fernanda,10/12/2024,,
+1398,Bruno,2024/03/30,-335.12,Curitiba
+1399,Fernanda,,,Rio de Janeiro
+1400,Eduardo,,,São Paulo
+1401,Carla,2024-10-11,735.87,São Paulo
+1402,Fernanda,,931.46,Belo Horizonte
+1403,Gabriel,,,Curitiba
+1404,Helena,22/12/2024,-115.74,Rio de Janeiro
+1405,Daniel,2024-04-07,-81.05,Curitiba
+1406,Gabriel,2024/02/27,-105.81,
+1407,Carla,2024-04-01,-261.75,Belo Horizonte
+1408,Carla,2024-07-30,,Rio de Janeiro
+1409,Fernanda,2024/07/08,632.27,
+1410,Ana,,881.97,São Paulo
+1411,Fernanda,22/05/2024,,Salvador
+1412,Fernanda,16/02/2024,-69.06,Salvador
+1413,Gabriel,13/07/2024,-69.05,Belo Horizonte
+1414,Carla,2024-12-13,-445.13,Rio de Janeiro
+1415,Ana,,386.17,Belo Horizonte
+1416,Eduardo,2024-08-05,,
+1417,Ana,,928.75,
+1418,Carla,2024-06-19,720.67,
+1419,Ana,11/06/2024,871.93,Belo Horizonte
+1420,Bruno,,-372.52,Rio de Janeiro
+1421,Ana,2024-06-14,,Salvador
+1422,Helena,,-419.61,Curitiba
+1423,Gabriel,09/10/2024,-296.32,São Paulo
+1424,Carla,27/06/2024,-252.84,São Paulo
+1425,Bruno,2024-02-03,965.5,
+1426,Helena,2024/05/10,,Salvador
+1427,Helena,2024/05/22,-164.68,
+1428,Bruno,,,Curitiba
+1429,Eduardo,2024/11/27,-341.18,Rio de Janeiro
+1430,Ana,2024/04/03,-56.7,Rio de Janeiro
+1431,Bruno,2024/07/17,,Salvador
+1432,Carla,2024/01/23,-267.24,São Paulo
+1433,Daniel,2024/11/04,-374.47,São Paulo
+1434,Bruno,2024-03-29,-324.24,Curitiba
+1435,Bruno,2024-09-10,-65.93,São Paulo
+1436,Daniel,2024-07-25,-411.46,
+1437,Carla,2024-01-15,445.51,Rio de Janeiro
+1438,Carla,23/11/2024,,Salvador
+1439,Carla,26/03/2024,54.59,Belo Horizonte
+1440,Eduardo,2024/06/26,322.39,Curitiba
+1441,Gabriel,2024/07/07,,Curitiba
+1442,Gabriel,2024-04-30,569.15,Rio de Janeiro
+1443,Eduardo,,240.87,Curitiba
+1444,Fernanda,19/03/2024,-198.71,
+1445,Gabriel,2024/04/30,,Belo Horizonte
+1446,Carla,2024-06-08,,Belo Horizonte
+1447,Eduardo,2024-11-24,833.95,Rio de Janeiro
+1448,Helena,2024/09/22,-209.8,
+1449,Carla,,,Curitiba
+1450,Fernanda,2024/07/21,142.85,Rio de Janeiro
+1451,Eduardo,2024/07/03,-142.15,Rio de Janeiro
+1452,Gabriel,02/01/2024,-335.83,
+1453,Ana,2024/10/19,,Rio de Janeiro
+1454,Daniel,23/05/2024,,Curitiba
+1455,Carla,2024-08-04,,Curitiba
+1456,Helena,20/09/2024,-49.75,Rio de Janeiro
+1457,Ana,2024/09/08,274.01,São Paulo
+1458,Fernanda,2024-12-05,47.64,Curitiba
+1459,Daniel,31/07/2024,,Rio de Janeiro
+1460,Carla,,741.01,
+1461,Helena,,688.03,Belo Horizonte
+1462,Daniel,2024-08-16,-365.54,São Paulo
+1463,Daniel,2024-11-12,-496.78,Belo Horizonte
+1464,Daniel,2024-11-24,,Belo Horizonte
+1465,Helena,2024-08-10,,São Paulo
+1466,Eduardo,2024/08/31,,
+1467,Fernanda,,744.37,Curitiba
+1468,Eduardo,,97.43,
+1469,Helena,,275.24,Belo Horizonte
+1470,Helena,09/03/2024,,Salvador
+1471,Bruno,2024-02-06,,Curitiba
+1472,Fernanda,2024-09-30,,Belo Horizonte
+1473,Gabriel,,,Belo Horizonte
+1474,Daniel,,522.89,São Paulo
+1475,Carla,2024-10-18,866.06,Curitiba
+1476,Ana,2024-10-24,,Belo Horizonte
+1477,Gabriel,2024-10-18,-317.1,Salvador
+1478,Helena,2024/03/18,-146.82,Salvador
+1479,Daniel,2024-08-10,-45.79,Curitiba
+1480,Helena,,-85.41,Salvador
+1481,Ana,2024/06/18,-451.29,Rio de Janeiro
+1482,Daniel,2024-02-13,,Belo Horizonte
+1483,Daniel,,14.26,Salvador
+1484,Daniel,26/06/2024,-324.99,Curitiba
+1485,Bruno,,,Rio de Janeiro
+1486,Ana,2024-06-27,,São Paulo
+1487,Helena,23/04/2024,-130.16,São Paulo
+1488,Daniel,2024/07/05,564.68,Curitiba
+1489,Eduardo,29/09/2024,,Rio de Janeiro
+1490,Fernanda,2024/09/26,,São Paulo
+1491,Bruno,28/09/2024,-205.94,São Paulo
+1492,Fernanda,2024-12-09,-299.82,Rio de Janeiro
+1493,Fernanda,2024-02-29,-490.32,São Paulo
+1494,Bruno,2024/08/14,,Belo Horizonte
+1495,Gabriel,2024/11/16,,Salvador
+1496,Eduardo,2024/04/18,,Belo Horizonte
+1497,Eduardo,23/07/2024,,São Paulo
+1498,Carla,,-97.49,Curitiba
+1499,Gabriel,2024/10/15,-179.37,
+1500,Daniel,,239.91,
+1501,Bruno,2024/10/26,418.99,Curitiba
+1502,Bruno,,-98.63,Curitiba
+1503,Daniel,2024-09-10,-441.68,Salvador
+1504,Carla,,,Belo Horizonte
+1505,Daniel,06/07/2024,,Curitiba
+1506,Daniel,04/11/2024,-327.74,Salvador
+1507,Fernanda,31/03/2024,,Rio de Janeiro
+1508,Gabriel,2024/03/27,,Rio de Janeiro
+1509,Gabriel,2024-08-07,,
+1510,Fernanda,2024-05-29,434.92,Rio de Janeiro
+1511,Carla,2024/10/07,-294.98,Belo Horizonte
+1512,Daniel,2024/07/21,,Curitiba
+1513,Eduardo,2024/09/06,657.21,Curitiba
+1514,Daniel,,-204.48,São Paulo
+1515,Daniel,,-138.21,Belo Horizonte
+1516,Bruno,2024-07-02,311.66,Rio de Janeiro
+1517,Helena,2024-02-12,387.0,São Paulo
+1518,Bruno,2024-04-27,-472.16,Belo Horizonte
+1519,Gabriel,2024-03-22,,Curitiba
+1520,Ana,2024-12-30,810.63,Belo Horizonte
+1521,Carla,17/04/2024,95.85,Belo Horizonte
+1522,Fernanda,2024-01-24,457.07,Belo Horizonte
+1523,Eduardo,09/10/2024,464.93,Salvador
+1524,Daniel,2024-01-23,,São Paulo
+1525,Fernanda,2024/10/26,,São Paulo
+1526,Ana,,866.04,Rio de Janeiro
+1527,Gabriel,2024/08/25,,Curitiba
+1528,Helena,15/10/2024,,Curitiba
+1529,Bruno,,550.58,Curitiba
+1530,Fernanda,,,
+1531,Helena,,-32.52,Curitiba
+1532,Daniel,2024-10-28,121.69,Rio de Janeiro
+1533,Ana,2024/07/12,,Curitiba
+1534,Bruno,2024/06/03,,Salvador
+1535,Carla,,454.51,Curitiba
+1536,Ana,,67.69,
+1537,Gabriel,,403.75,Belo Horizonte
+1538,Gabriel,,,Curitiba
+1539,Bruno,04/09/2024,,Salvador
+1540,Eduardo,26/11/2024,-300.17,São Paulo
+1541,Helena,,-347.95,Rio de Janeiro
+1542,Ana,10/12/2024,233.14,Belo Horizonte
+1543,Bruno,2024-10-17,-171.47,
+1544,Ana,2024/03/19,-250.7,São Paulo
+1545,Gabriel,13/01/2024,973.31,
+1546,Eduardo,2024-08-20,537.2,Belo Horizonte
+1547,Bruno,2024-09-06,415.36,Belo Horizonte
+1548,Daniel,2024-12-30,500.85,Rio de Janeiro
+1549,Gabriel,2024/11/02,790.36,
+1550,Carla,2024-05-09,174.5,São Paulo
+1551,Helena,,,Rio de Janeiro
+1552,Carla,11/05/2024,43.55,
+1553,Daniel,,-110.61,
+1554,Eduardo,06/07/2024,-410.08,
+1555,Eduardo,,216.18,Salvador
+1556,Helena,,,Curitiba
+1557,Eduardo,,454.76,São Paulo
+1558,Bruno,28/03/2024,924.92,Rio de Janeiro
+1559,Ana,2024/09/03,-10.31,
+1560,Eduardo,2024/10/11,436.06,Belo Horizonte
+1561,Carla,25/11/2024,544.14,
+1562,Bruno,2024/08/26,830.0,Salvador
+1563,Ana,2024/02/27,-156.7,Rio de Janeiro
+1564,Daniel,04/07/2024,568.45,Rio de Janeiro
+1565,Helena,2024-04-26,,Salvador
+1566,Ana,2024-07-03,-254.23,Belo Horizonte
+1567,Fernanda,2024/09/06,793.51,Rio de Janeiro
+1568,Helena,2024-02-20,-74.16,Salvador
+1569,Fernanda,09/08/2024,,
+1570,Gabriel,18/01/2024,74.67,
+1571,Carla,25/04/2024,,Belo Horizonte
+1572,Daniel,26/09/2024,-326.08,Rio de Janeiro
+1573,Fernanda,05/10/2024,426.98,Curitiba
+1574,Carla,2024/02/27,115.62,Salvador
+1575,Daniel,,-383.78,Curitiba
+1576,Gabriel,,372.9,
+1577,Fernanda,2024/01/16,-392.0,São Paulo
+1578,Ana,2024-09-25,,Rio de Janeiro
+1579,Daniel,2024/04/04,-273.31,Rio de Janeiro
+1580,Daniel,2024/03/09,-259.55,Curitiba
+1581,Carla,,,Salvador
+1582,Carla,2024/07/15,-153.15,São Paulo
+1583,Fernanda,15/09/2024,473.84,Rio de Janeiro
+1584,Helena,29/09/2024,511.15,Salvador
+1585,Helena,,,Salvador
+1586,Daniel,2024/08/07,676.0,Belo Horizonte
+1587,Helena,22/02/2024,99.13,Belo Horizonte
+1588,Helena,2024/02/21,217.45,Curitiba
+1589,Bruno,04/01/2024,972.01,
+1590,Gabriel,2024/12/09,,Belo Horizonte
+1591,Bruno,2024/03/13,-350.95,Belo Horizonte
+1592,Daniel,2024-02-18,,Rio de Janeiro
+1593,Daniel,2024-09-24,306.44,Rio de Janeiro
+1594,Daniel,16/07/2024,,São Paulo
+1595,Eduardo,,921.8,Rio de Janeiro
+1596,Carla,29/06/2024,,São Paulo
+1597,Eduardo,2024/10/20,-431.39,Belo Horizonte
+1598,Bruno,,,Curitiba
+1599,Bruno,,-37.21,Salvador
+1600,Helena,2024-04-11,-293.99,Curitiba
+1601,Fernanda,2024-12-28,,Belo Horizonte
+1602,Helena,20/04/2024,-316.01,Curitiba
+1603,Carla,2024/02/03,,São Paulo
+1604,Ana,,,São Paulo
+1605,Bruno,2024/02/07,418.37,Curitiba
+1606,Eduardo,2024-04-28,,São Paulo
+1607,Bruno,,,Rio de Janeiro
+1608,Ana,31/12/2024,-359.7,Salvador
+1609,Helena,12/03/2024,,
+1610,Fernanda,2024/07/14,257.6,Belo Horizonte
+1611,Carla,20/05/2024,219.27,
+1612,Eduardo,31/05/2024,936.99,Salvador
+1613,Gabriel,2024-03-19,-123.87,São Paulo
+1614,Carla,,-303.94,Curitiba
+1615,Fernanda,,,
+1616,Eduardo,10/09/2024,279.72,Rio de Janeiro
+1617,Fernanda,,-278.13,São Paulo
+1618,Daniel,28/03/2024,155.12,Rio de Janeiro
+1619,Daniel,2024-04-20,,Rio de Janeiro
+1620,Eduardo,,-272.39,Belo Horizonte
+1621,Ana,18/04/2024,,Salvador
+1622,Helena,,-104.42,Curitiba
+1623,Bruno,2024-04-01,-115.0,Rio de Janeiro
+1624,Bruno,,-102.84,Rio de Janeiro
+1625,Ana,,-251.91,Curitiba
+1626,Daniel,27/08/2024,-482.66,
+1627,Daniel,18/04/2024,,Rio de Janeiro
+1628,Daniel,28/02/2024,852.62,Curitiba
+1629,Daniel,2024-09-09,379.93,São Paulo
+1630,Eduardo,2024-02-02,-369.05,São Paulo
+1631,Eduardo,2024/01/20,727.67,
+1632,Carla,,,
+1633,Bruno,2024-03-29,-41.19,Curitiba
+1634,Fernanda,,,Rio de Janeiro
+1635,Ana,09/09/2024,-288.46,Salvador
+1636,Bruno,17/04/2024,972.06,Belo Horizonte
+1637,Gabriel,2024/05/14,825.51,
+1638,Fernanda,2024/05/26,,Belo Horizonte
+1639,Eduardo,,872.23,Rio de Janeiro
+1640,Fernanda,,31.97,São Paulo
+1641,Fernanda,2024/04/14,280.67,Curitiba
+1642,Gabriel,,,Salvador
+1643,Ana,21/05/2024,826.53,Salvador
+1644,Bruno,2024/10/29,384.86,
+1645,Bruno,19/02/2024,33.64,São Paulo
+1646,Gabriel,,-395.13,São Paulo
+1647,Carla,19/07/2024,498.66,Belo Horizonte
+1648,Bruno,,-336.67,
+1649,Daniel,2024/10/02,-353.64,São Paulo
+1650,Fernanda,22/12/2024,-245.34,Belo Horizonte
+1651,Carla,,230.69,Salvador
+1652,Gabriel,2024/04/05,,São Paulo
+1653,Bruno,20/01/2024,,Salvador
+1654,Ana,2024-12-16,-275.36,
+1655,Carla,,-390.59,São Paulo
+1656,Gabriel,,,Salvador
+1657,Ana,,861.2,Curitiba
+1658,Fernanda,17/09/2024,,Rio de Janeiro
+1659,Fernanda,2024/06/07,351.68,Curitiba
+1660,Carla,2024/03/18,,São Paulo
+1661,Fernanda,2024-07-17,,
+1662,Daniel,,,Belo Horizonte
+1663,Daniel,2024/07/04,38.91,
+1664,Bruno,2024/12/16,-333.12,Salvador
+1665,Eduardo,2024/03/25,-407.64,
+1666,Gabriel,2024-08-21,-368.17,Curitiba
+1667,Bruno,,,São Paulo
+1668,Eduardo,,-104.18,
+1669,Ana,2024/05/30,,
+1670,Eduardo,04/11/2024,,Rio de Janeiro
+1671,Daniel,06/06/2024,15.68,Salvador
+1672,Ana,,841.35,São Paulo
+1673,Bruno,,,Rio de Janeiro
+1674,Gabriel,2024/09/11,-419.16,São Paulo
+1675,Bruno,2024-09-18,-308.34,Salvador
+1676,Ana,2024/07/08,,Belo Horizonte
+1677,Gabriel,25/09/2024,,
+1678,Eduardo,29/08/2024,,
+1679,Fernanda,,248.76,
+1680,Gabriel,,-464.22,Curitiba
+1681,Bruno,21/10/2024,839.01,Curitiba
+1682,Fernanda,2024/10/29,-489.6,Rio de Janeiro
+1683,Bruno,2024-01-25,-402.09,Belo Horizonte
+1684,Bruno,2024-11-01,-39.79,Rio de Janeiro
+1685,Fernanda,,,Curitiba
+1686,Carla,2024-06-27,200.87,Rio de Janeiro
+1687,Bruno,2024-05-13,,
+1688,Eduardo,2024/07/11,302.02,São Paulo
+1689,Eduardo,2024/10/27,,Salvador
+1690,Bruno,2024-07-27,,Curitiba
+1691,Eduardo,2024-09-12,-11.09,Belo Horizonte
+1692,Fernanda,22/09/2024,520.49,Salvador
+1693,Helena,2024-05-18,-202.98,Belo Horizonte
+1694,Gabriel,20/10/2024,,Belo Horizonte
+1695,Gabriel,,282.44,Salvador
+1696,Helena,05/04/2024,-206.71,Salvador
+1697,Ana,,662.09,Curitiba
+1698,Ana,2024/10/20,,
+1699,Fernanda,08/09/2024,,Belo Horizonte
+1700,Eduardo,10/08/2024,506.61,Curitiba
+1701,Eduardo,,-381.63,Curitiba
+1702,Bruno,2024-09-25,427.95,Curitiba
+1703,Helena,15/12/2024,-423.24,Curitiba
+1704,Carla,2024-08-30,441.37,
+1705,Bruno,2024/02/09,,São Paulo
+1706,Daniel,,-306.07,São Paulo
+1707,Helena,2024-10-20,,Salvador
+1708,Ana,2024-04-25,882.93,Salvador
+1709,Fernanda,24/06/2024,,São Paulo
+1710,Carla,2024/01/18,-163.42,Belo Horizonte
+1711,Bruno,2024-03-07,178.68,Curitiba
+1712,Fernanda,06/02/2024,,Belo Horizonte
+1713,Fernanda,,524.1,Rio de Janeiro
+1714,Fernanda,2024/01/19,606.71,Salvador
+1715,Fernanda,2024/01/14,-271.44,Belo Horizonte
+1716,Helena,2024-06-24,,Salvador
+1717,Eduardo,,442.52,São Paulo
+1718,Helena,08/05/2024,-188.78,Belo Horizonte
+1719,Gabriel,02/07/2024,-355.12,Curitiba
+1720,Fernanda,16/12/2024,484.11,Salvador
+1721,Fernanda,16/04/2024,,São Paulo
+1722,Helena,2024/02/04,-347.59,São Paulo
+1723,Helena,,-118.55,Belo Horizonte
+1724,Daniel,,,Rio de Janeiro
+1725,Helena,,182.85,São Paulo
+1726,Bruno,,-341.25,Salvador
+1727,Daniel,2024-05-02,730.14,Belo Horizonte
+1728,Ana,2024/06/01,-494.5,
+1729,Eduardo,,823.53,Salvador
+1730,Gabriel,2024/11/20,-87.28,Salvador
+1731,Carla,2024-09-14,-17.48,Belo Horizonte
+1732,Helena,2024-11-29,-110.69,Rio de Janeiro
+1733,Carla,2024/09/21,,Curitiba
+1734,Gabriel,2024-10-27,,Belo Horizonte
+1735,Bruno,,,Curitiba
+1736,Ana,2024-05-12,,São Paulo
+1737,Eduardo,2024-05-16,911.83,Rio de Janeiro
+1738,Fernanda,2024-09-16,159.51,
+1739,Bruno,19/12/2024,,Rio de Janeiro
+1740,Ana,2024/09/08,702.03,São Paulo
+1741,Daniel,06/08/2024,203.97,Belo Horizonte
+1742,Ana,11/01/2024,915.38,Salvador
+1743,Eduardo,2024/10/13,,
+1744,Bruno,2024/10/11,,
+1745,Fernanda,2024-12-02,-149.31,São Paulo
+1746,Fernanda,10/03/2024,82.88,Salvador
+1747,Fernanda,2024/12/31,,Salvador
+1748,Ana,,529.75,
+1749,Bruno,,-140.0,Salvador
+1750,Eduardo,16/10/2024,-164.11,Belo Horizonte
+1751,Eduardo,2024/05/08,,
+1752,Ana,10/02/2024,-360.03,Rio de Janeiro
+1753,Helena,,-258.62,Rio de Janeiro
+1754,Carla,2024/12/22,863.39,Salvador
+1755,Eduardo,,-137.32,Curitiba
+1756,Daniel,2024-09-06,,Belo Horizonte
+1757,Gabriel,,-439.93,Belo Horizonte
+1758,Daniel,,-446.4,
+1759,Gabriel,2024-09-07,,Salvador
+1760,Helena,2024-08-08,279.4,Rio de Janeiro
+1761,Gabriel,2024/07/16,162.29,
+1762,Ana,2024-01-29,,São Paulo
+1763,Bruno,11/07/2024,,Rio de Janeiro
+1764,Ana,2024-08-29,,São Paulo
+1765,Bruno,2024/11/01,,São Paulo
+1766,Gabriel,2024-12-26,128.09,Salvador
+1767,Gabriel,,26.2,Rio de Janeiro
+1768,Gabriel,2024-09-27,-161.83,Belo Horizonte
+1769,Gabriel,2024-12-19,224.27,São Paulo
+1770,Eduardo,,,Rio de Janeiro
+1771,Gabriel,2024-09-28,204.32,Curitiba
+1772,Helena,2024-06-24,-95.81,Rio de Janeiro
+1773,Bruno,2024-01-24,-45.27,Belo Horizonte
+1774,Ana,2024-04-26,424.35,São Paulo
+1775,Gabriel,2024/08/23,-51.54,São Paulo
+1776,Eduardo,24/04/2024,82.68,Belo Horizonte
+1777,Daniel,,-46.94,Belo Horizonte
+1778,Fernanda,27/04/2024,,Rio de Janeiro
+1779,Eduardo,2024-08-12,272.14,Salvador
+1780,Gabriel,2024/12/26,,
+1781,Ana,14/02/2024,503.85,Belo Horizonte
+1782,Fernanda,25/07/2024,,Belo Horizonte
+1783,Bruno,14/02/2024,,
+1784,Eduardo,2024/06/18,,Salvador
+1785,Helena,,766.1,Salvador
+1786,Eduardo,2024/01/21,,Salvador
+1787,Carla,2024/01/08,,Rio de Janeiro
+1788,Bruno,2024/01/25,,São Paulo
+1789,Fernanda,,215.58,
+1790,Daniel,2024/10/19,-483.54,Curitiba
+1791,Gabriel,2024/11/03,-345.88,Rio de Janeiro
+1792,Eduardo,,,Salvador
+1793,Carla,,256.82,Rio de Janeiro
+1794,Gabriel,2024/03/28,,
+1795,Ana,,741.73,Belo Horizonte
+1796,Ana,21/04/2024,,Curitiba
+1797,Helena,2024/10/26,,Belo Horizonte
+1798,Gabriel,2024/02/16,-471.49,Salvador
+1799,Fernanda,2024/02/04,,Salvador
+1800,Bruno,,580.36,Belo Horizonte
+1801,Bruno,2024-07-01,398.93,Belo Horizonte
+1802,Gabriel,2024/10/03,957.04,Belo Horizonte
+1803,Fernanda,2024-01-28,341.69,
+1804,Eduardo,2024-09-16,501.35,São Paulo
+1805,Bruno,2024/08/06,,Curitiba
+1806,Eduardo,2024-03-01,-217.2,Salvador
+1807,Gabriel,2024-03-26,,Salvador
+1808,Ana,2024/05/10,-193.46,Rio de Janeiro
+1809,Carla,2024-01-29,,Salvador
+1810,Fernanda,2024/11/29,,São Paulo
+1811,Helena,08/03/2024,,São Paulo
+1812,Carla,2024-03-02,,Curitiba
+1813,Carla,16/03/2024,691.23,
+1814,Bruno,25/02/2024,-201.75,Salvador
+1815,Carla,2024/04/28,643.85,Curitiba
+1816,Helena,,-282.89,Salvador
+1817,Helena,29/10/2024,-319.33,São Paulo
+1818,Eduardo,07/06/2024,,Belo Horizonte
+1819,Carla,16/03/2024,-78.87,São Paulo
+1820,Bruno,2024-09-05,-47.17,Belo Horizonte
+1821,Bruno,2024-08-11,-424.76,São Paulo
+1822,Daniel,2024/03/03,235.74,Salvador
+1823,Bruno,2024/03/19,,
+1824,Eduardo,2024/02/20,135.29,Salvador
+1825,Bruno,2024/04/04,,Belo Horizonte
+1826,Daniel,12/11/2024,,Curitiba
+1827,Ana,,-362.21,Rio de Janeiro
+1828,Daniel,2024-09-15,-61.11,São Paulo
+1829,Gabriel,2024/07/31,,Curitiba
+1830,Fernanda,2024-02-11,,
+1831,Bruno,30/11/2024,,
+1832,Ana,2024-05-19,,
+1833,Daniel,,-259.87,São Paulo
+1834,Helena,,-330.42,Salvador
+1835,Bruno,,-106.02,Curitiba
+1836,Fernanda,,,São Paulo
+1837,Eduardo,24/02/2024,471.02,
+1838,Carla,2024-06-29,861.86,
+1839,Daniel,2024-01-26,263.06,Salvador
+1840,Fernanda,2024/06/03,43.36,Salvador
+1841,Eduardo,,,Salvador
+1842,Gabriel,27/03/2024,-10.09,São Paulo
+1843,Gabriel,2024-05-21,-115.32,
+1844,Ana,2024/04/26,-492.46,
+1845,Ana,03/02/2024,-176.11,São Paulo
+1846,Eduardo,,29.71,São Paulo
+1847,Bruno,,325.85,Curitiba
+1848,Eduardo,2024/04/09,-271.54,
+1849,Ana,,679.9,Rio de Janeiro
+1850,Bruno,23/12/2024,-483.14,Curitiba
+1851,Daniel,,-41.17,Rio de Janeiro
+1852,Bruno,27/11/2024,,São Paulo
+1853,Eduardo,2024/01/14,-295.52,São Paulo
+1854,Daniel,05/10/2024,,Rio de Janeiro
+1855,Eduardo,,543.68,Curitiba
+1856,Eduardo,30/07/2024,,Rio de Janeiro
+1857,Helena,11/07/2024,-398.27,
+1858,Ana,19/06/2024,-457.68,Rio de Janeiro
+1859,Bruno,28/01/2024,,Curitiba
+1860,Bruno,,-424.1,Curitiba
+1861,Eduardo,2024/11/23,,São Paulo
+1862,Eduardo,2024/04/18,384.04,São Paulo
+1863,Bruno,2024-12-17,,Belo Horizonte
+1864,Helena,,,Rio de Janeiro
+1865,Bruno,,346.61,Rio de Janeiro
+1866,Eduardo,2024-07-24,,Salvador
+1867,Carla,2024-12-08,,Salvador
+1868,Gabriel,,713.93,Curitiba
+1869,Helena,03/09/2024,,Rio de Janeiro
+1870,Bruno,,,São Paulo
+1871,Carla,,157.43,Salvador
+1872,Ana,,591.58,Belo Horizonte
+1873,Ana,2024/08/08,,Belo Horizonte
+1874,Ana,27/04/2024,,Salvador
+1875,Carla,2024/10/20,,Salvador
+1876,Daniel,16/05/2024,-253.44,Belo Horizonte
+1877,Gabriel,2024-03-21,,Curitiba
+1878,Helena,2024/02/25,859.65,
+1879,Eduardo,2024-01-04,-34.78,São Paulo
+1880,Carla,,-46.84,Salvador
+1881,Helena,2024/07/04,665.64,Belo Horizonte
+1882,Bruno,2024/11/03,,São Paulo
+1883,Ana,05/11/2024,-31.95,Belo Horizonte
+1884,Daniel,,,
+1885,Daniel,2024/02/22,,São Paulo
+1886,Gabriel,,-169.66,Curitiba
+1887,Fernanda,,,Belo Horizonte
+1888,Helena,,176.63,Salvador
+1889,Daniel,2024-08-06,-48.62,São Paulo
+1890,Fernanda,04/01/2024,,Rio de Janeiro
+1891,Gabriel,2024/12/27,-146.79,Salvador
+1892,Fernanda,,-97.63,
+1893,Gabriel,2024-07-29,-76.01,
+1894,Bruno,2024-07-29,,
+1895,Daniel,2024/01/12,,
+1896,Carla,2024/10/03,,Curitiba
+1897,Helena,2024/08/02,414.89,Salvador
+1898,Ana,2024/10/21,,Salvador
+1899,Carla,,-441.09,São Paulo
+1900,Bruno,2024/07/05,66.02,São Paulo
+1901,Daniel,2024/09/22,-127.64,Rio de Janeiro
+1902,Daniel,2024/11/18,270.19,Salvador
+1903,Ana,2024-12-07,-245.66,
+1904,Helena,2024/03/16,-313.27,São Paulo
+1905,Daniel,,,Belo Horizonte
+1906,Bruno,2024/04/22,328.88,Rio de Janeiro
+1907,Helena,2024-09-06,-112.43,São Paulo
+1908,Bruno,2024/01/02,346.41,
+1909,Daniel,28/08/2024,-178.45,São Paulo
+1910,Fernanda,2024-02-24,414.17,São Paulo
+1911,Ana,2024-09-24,,Belo Horizonte
+1912,Daniel,2024-05-20,-440.48,Curitiba
+1913,Bruno,14/04/2024,832.41,Belo Horizonte
+1914,Gabriel,10/02/2024,58.62,Rio de Janeiro
+1915,Helena,2024/12/03,759.82,São Paulo
+1916,Helena,02/10/2024,-431.59,Rio de Janeiro
+1917,Daniel,2024/07/27,221.08,São Paulo
+1918,Daniel,2024-05-10,-476.87,São Paulo
+1919,Carla,2024-04-08,,Rio de Janeiro
+1920,Gabriel,2024-07-28,,Rio de Janeiro
+1921,Daniel,2024-12-26,318.66,Salvador
+1922,Ana,,,Belo Horizonte
+1923,Fernanda,28/02/2024,-487.58,Rio de Janeiro
+1924,Eduardo,2024-07-06,-229.54,
+1925,Ana,2024-12-20,,São Paulo
+1926,Bruno,2024/07/06,-33.16,São Paulo
+1927,Helena,,-115.13,Belo Horizonte
+1928,Ana,2024/12/03,,
+1929,Fernanda,2024/06/24,987.54,
+1930,Fernanda,2024/12/17,-112.65,Salvador
+1931,Gabriel,20/05/2024,-206.33,
+1932,Daniel,17/04/2024,743.84,Rio de Janeiro
+1933,Gabriel,,-494.36,Rio de Janeiro
+1934,Eduardo,2024-03-06,-318.7,Salvador
+1935,Eduardo,26/10/2024,-339.29,Curitiba
+1936,Gabriel,,,São Paulo
+1937,Bruno,,,Rio de Janeiro
+1938,Helena,,,Belo Horizonte
+1939,Gabriel,2024-04-26,,Rio de Janeiro
+1940,Carla,,-441.06,Belo Horizonte
+1941,Carla,2024-08-17,161.82,
+1942,Fernanda,09/05/2024,-370.64,Rio de Janeiro
+1943,Bruno,2024/12/24,-475.52,
+1944,Ana,17/02/2024,,
+1945,Carla,2024/09/03,,Salvador
+1946,Fernanda,2024-11-20,957.68,Belo Horizonte
+1947,Carla,20/09/2024,,São Paulo
+1948,Daniel,2024-08-01,,Salvador
+1949,Bruno,2024/12/27,,Salvador
+1950,Carla,2024/09/19,,Curitiba
+1951,Daniel,2024/03/03,335.82,Belo Horizonte
+1952,Gabriel,2024/09/09,749.31,Rio de Janeiro
+1953,Carla,,,Curitiba
+1954,Fernanda,22/12/2024,997.51,São Paulo
+1955,Daniel,2024/08/10,-66.5,Curitiba
+1956,Bruno,2024-06-30,,Rio de Janeiro
+1957,Fernanda,2024/03/12,,Curitiba
+1958,Gabriel,2024-02-16,,Salvador
+1959,Daniel,2024-07-13,,São Paulo
+1960,Bruno,2024-12-20,-291.58,Rio de Janeiro
+1961,Fernanda,,358.88,Rio de Janeiro
+1962,Daniel,2024/02/13,863.27,São Paulo
+1963,Fernanda,2024/09/28,796.92,São Paulo
+1964,Ana,05/04/2024,729.51,Salvador
+1965,Helena,19/05/2024,678.78,Salvador
+1966,Eduardo,,714.22,Curitiba
+1967,Gabriel,2024/02/14,863.98,Belo Horizonte
+1968,Gabriel,2024/07/06,,Belo Horizonte
+1969,Gabriel,,-191.65,Belo Horizonte
+1970,Daniel,,,São Paulo
+1971,Carla,14/06/2024,-357.29,Salvador
+1972,Eduardo,27/09/2024,,São Paulo
+1973,Gabriel,2024-04-24,,Belo Horizonte
+1974,Gabriel,2024-12-24,310.95,Belo Horizonte
+1975,Daniel,2024/08/08,237.3,São Paulo
+1976,Bruno,,-127.4,São Paulo
+1977,Carla,07/03/2024,,
+1978,Fernanda,2024/10/27,911.44,Belo Horizonte
+1979,Ana,,-267.94,São Paulo
+1980,Eduardo,2024/05/17,164.61,Belo Horizonte
+1981,Daniel,21/05/2024,619.37,Salvador
+1982,Bruno,30/06/2024,,
+1983,Ana,2024-12-27,206.73,Rio de Janeiro
+1984,Fernanda,2024/08/10,283.11,Rio de Janeiro
+1985,Daniel,2024/03/16,281.32,Belo Horizonte
+1986,Fernanda,2024-10-09,-231.21,Salvador
+1987,Eduardo,2024/12/19,-78.51,São Paulo
+1988,Eduardo,2024/12/30,-378.27,Rio de Janeiro
+1989,Fernanda,2024/05/13,,Curitiba
+1990,Carla,2024/03/03,-125.93,São Paulo
+1991,Ana,2024-10-21,-402.97,São Paulo
+1992,Daniel,2024/08/22,986.01,Rio de Janeiro
+1993,Fernanda,2024-08-20,-378.02,Belo Horizonte
+1994,Gabriel,,-179.82,
+1995,Daniel,,-239.67,São Paulo
+1996,Carla,07/06/2024,-19.75,
+1997,Daniel,,-335.73,Salvador
+1998,Fernanda,2024/02/04,143.85,Salvador
+1999,Helena,,540.95,Salvador
+2000,Fernanda,2024/10/19,761.58,Salvador
+2001,Eduardo,2024/10/08,,São Paulo
+2002,Daniel,2024/06/24,290.34,Belo Horizonte
+2003,Eduardo,,34.68,Curitiba
+2004,Eduardo,09/11/2024,-99.72,Belo Horizonte
+2005,Carla,2024-07-23,699.3,
+2006,Eduardo,,-461.22,
+2007,Ana,,13.34,Rio de Janeiro
+2008,Ana,16/01/2024,-255.5,São Paulo
+2009,Ana,08/03/2024,,Curitiba
+2010,Helena,,-428.38,
+2011,Fernanda,2024-05-27,,Salvador
+2012,Eduardo,03/04/2024,731.0,Salvador
+2013,Ana,27/06/2024,,Belo Horizonte
+2014,Ana,2024-03-09,,São Paulo
+2015,Ana,2024/01/23,,
+2016,Gabriel,2024-03-31,,Rio de Janeiro
+2017,Helena,,-349.5,Belo Horizonte
+2018,Daniel,2024/07/31,,
+2019,Ana,,242.64,
+2020,Eduardo,2024-09-21,883.9,São Paulo
+2021,Bruno,,-78.43,
+2022,Carla,2024-06-28,847.18,Belo Horizonte
+2023,Ana,2024/03/17,-475.43,
+2024,Daniel,,-492.11,Belo Horizonte
+2025,Bruno,20/06/2024,589.73,Belo Horizonte
+2026,Bruno,2024/09/27,795.73,Salvador
+2027,Gabriel,2024/03/14,-497.23,Belo Horizonte
+2028,Bruno,2024-07-11,-403.74,Salvador
+2029,Helena,,973.21,Salvador
+2030,Eduardo,2024/06/02,785.78,Belo Horizonte
+2031,Gabriel,,-415.02,São Paulo
+2032,Eduardo,07/05/2024,,
+2033,Bruno,2024/10/28,-488.92,Rio de Janeiro
+2034,Helena,2024/04/20,,São Paulo
+2035,Ana,,,São Paulo
+2036,Daniel,2024-07-08,,Belo Horizonte
+2037,Fernanda,,,Salvador
+2038,Gabriel,,684.14,Rio de Janeiro
+2039,Gabriel,,,São Paulo
+2040,Gabriel,2024-04-14,-134.75,Salvador
+2041,Carla,,-116.48,Salvador
+2042,Gabriel,,,Curitiba
+2043,Daniel,14/01/2024,-15.06,Curitiba
+2044,Daniel,2024-05-26,918.59,Belo Horizonte
+2045,Bruno,,,Salvador
+2046,Carla,2024-02-05,263.14,Rio de Janeiro
+2047,Carla,,670.31,Curitiba
+2048,Eduardo,07/10/2024,268.71,Rio de Janeiro
+2049,Eduardo,,-216.87,Rio de Janeiro
+2050,Gabriel,2024/05/25,664.96,Belo Horizonte
+2051,Helena,2024-04-14,-383.0,
+2052,Fernanda,2024-09-20,,São Paulo
+2053,Gabriel,,696.48,Belo Horizonte
+2054,Carla,09/06/2024,694.81,Rio de Janeiro
+2055,Carla,,,Belo Horizonte
+2056,Ana,30/10/2024,-118.66,Belo Horizonte
+2057,Bruno,,52.31,Belo Horizonte
+2058,Carla,2024/11/16,-198.39,São Paulo
+2059,Daniel,2024/08/05,-354.23,Rio de Janeiro
+2060,Fernanda,10/12/2024,-305.83,Salvador
+2061,Helena,2024/09/11,286.12,Belo Horizonte
+2062,Gabriel,21/01/2024,-302.8,Salvador
+2063,Fernanda,2024-02-25,378.62,
+2064,Eduardo,07/05/2024,,Rio de Janeiro
+2065,Daniel,,264.89,São Paulo
+2066,Bruno,04/01/2024,259.74,Rio de Janeiro
+2067,Ana,,,
+2068,Helena,2024/04/14,-72.47,Rio de Janeiro
+2069,Carla,2024-01-27,64.07,Belo Horizonte
+2070,Carla,,640.81,Curitiba
+2071,Ana,08/07/2024,-325.63,
+2072,Eduardo,,31.97,Rio de Janeiro
+2073,Eduardo,,482.5,Salvador
+2074,Daniel,2024/04/27,792.66,
+2075,Daniel,2024/02/13,,
+2076,Gabriel,,-377.1,Belo Horizonte
+2077,Fernanda,2024-08-11,,São Paulo
+2078,Eduardo,,,
+2079,Ana,2024/01/05,745.03,Salvador
+2080,Carla,2024-04-21,-342.91,Belo Horizonte
+2081,Bruno,2024/07/03,787.15,
+2082,Gabriel,,,Curitiba
+2083,Helena,,-246.27,Belo Horizonte
+2084,Ana,,,Belo Horizonte
+2085,Daniel,,,Rio de Janeiro
+2086,Ana,,,Rio de Janeiro
+2087,Daniel,12/03/2024,-348.24,Salvador
+2088,Carla,,76.8,Salvador
+2089,Ana,16/03/2024,541.58,São Paulo
+2090,Eduardo,,-307.66,São Paulo
+2091,Bruno,,-123.6,
+2092,Carla,,204.93,Curitiba
+2093,Daniel,,390.47,
+2094,Daniel,2024/07/05,430.51,São Paulo
+2095,Daniel,06/01/2024,392.52,Salvador
+2096,Fernanda,,-244.5,São Paulo
+2097,Helena,2024-10-17,,Rio de Janeiro
+2098,Ana,,129.26,Salvador
+2099,Eduardo,2024/11/25,587.99,Curitiba
+2100,Carla,30/06/2024,-274.4,Rio de Janeiro
+2101,Eduardo,,,Salvador
+2102,Bruno,2024/11/27,-103.05,Rio de Janeiro
+2103,Carla,2024-02-08,-410.46,São Paulo
+2104,Bruno,16/10/2024,-207.28,
+2105,Ana,2024/03/04,-49.26,Salvador
+2106,Helena,2024-02-28,950.24,Belo Horizonte
+2107,Gabriel,,,São Paulo
+2108,Ana,2024/10/05,68.94,São Paulo
+2109,Helena,2024/06/12,,Rio de Janeiro
+2110,Fernanda,2024-01-15,,Curitiba
+2111,Carla,19/05/2024,-56.37,Rio de Janeiro
+2112,Daniel,,,Curitiba
+2113,Ana,2024/01/26,82.81,Belo Horizonte
+2114,Fernanda,2024-12-16,349.5,São Paulo
+2115,Ana,2024-03-22,354.93,Salvador
+2116,Eduardo,,676.09,
+2117,Carla,,,Rio de Janeiro
+2118,Gabriel,,,
+2119,Gabriel,,-11.08,Belo Horizonte
+2120,Ana,13/12/2024,,Salvador
+2121,Eduardo,,-197.77,Belo Horizonte
+2122,Bruno,2024-11-17,-378.66,Salvador
+2123,Carla,2024/11/03,,Rio de Janeiro
+2124,Gabriel,17/02/2024,-54.46,Rio de Janeiro
+2125,Carla,,,Salvador
+2126,Fernanda,2024-06-29,,Salvador
+2127,Ana,2024-08-17,95.08,
+2128,Carla,2024-07-07,111.42,Belo Horizonte
+2129,Carla,,-424.38,
+2130,Ana,30/05/2024,,São Paulo
+2131,Eduardo,2024/10/02,217.0,Curitiba
+2132,Ana,18/05/2024,951.31,Belo Horizonte
+2133,Eduardo,,,São Paulo
+2134,Daniel,2024-01-26,-271.1,Curitiba
+2135,Eduardo,2024-05-21,77.94,
+2136,Bruno,24/03/2024,,São Paulo
+2137,Eduardo,2024/12/31,,Rio de Janeiro
+2138,Bruno,2024/06/10,-329.84,
+2139,Eduardo,2024/08/13,,Rio de Janeiro
+2140,Bruno,2024-06-04,452.38,Salvador
+2141,Eduardo,04/12/2024,,
+2142,Eduardo,2024/07/15,859.65,São Paulo
+2143,Fernanda,,405.73,Salvador
+2144,Gabriel,2024-08-06,-67.81,Salvador
+2145,Gabriel,26/08/2024,-330.52,Rio de Janeiro
+2146,Carla,2024/11/08,-49.39,São Paulo
+2147,Carla,2024-11-06,-252.8,Belo Horizonte
+2148,Eduardo,2024-06-12,471.45,Curitiba
+2149,Ana,,-458.42,Curitiba
+2150,Daniel,2024/09/22,420.79,São Paulo
+2151,Bruno,2024-01-23,-105.74,Salvador
+2152,Fernanda,,425.42,Curitiba
+2153,Ana,2024-02-12,154.11,São Paulo
+2154,Carla,2024-05-18,,Curitiba
+2155,Daniel,13/05/2024,,Curitiba
+2156,Helena,2024/12/28,671.47,São Paulo
+2157,Bruno,2024/08/09,-140.62,São Paulo
+2158,Fernanda,2024-12-13,206.49,Salvador
+2159,Daniel,2024/10/08,-93.66,Salvador
+2160,Bruno,2024/03/03,,Belo Horizonte
+2161,Eduardo,2024-12-31,501.97,Salvador
+2162,Daniel,2024/11/13,,Rio de Janeiro
+2163,Daniel,2024-12-19,-466.0,Salvador
+2164,Gabriel,2024-03-09,-17.6,
+2165,Carla,27/07/2024,175.23,Salvador
+2166,Bruno,2024/09/13,,Rio de Janeiro
+2167,Bruno,24/08/2024,-188.62,
+2168,Helena,25/09/2024,,Curitiba
+2169,Carla,,-309.81,Curitiba
+2170,Carla,2024-11-15,-77.19,Rio de Janeiro
+2171,Bruno,2024/08/03,,São Paulo
+2172,Eduardo,,,
+2173,Gabriel,2024-07-05,-494.38,Belo Horizonte
+2174,Eduardo,,-345.88,
+2175,Fernanda,12/10/2024,,Rio de Janeiro
+2176,Bruno,2024/06/19,916.98,São Paulo
+2177,Eduardo,2024/03/18,-140.56,Rio de Janeiro
+2178,Daniel,2024/03/20,-462.1,Salvador
+2179,Fernanda,,,
+2180,Carla,,,São Paulo
+2181,Helena,,230.47,Curitiba
+2182,Gabriel,2024/07/24,,São Paulo
+2183,Daniel,02/06/2024,151.19,Rio de Janeiro
+2184,Bruno,11/11/2024,-446.35,Rio de Janeiro
+2185,Ana,2024/12/28,,
+2186,Eduardo,2024-04-11,-289.58,Curitiba
+2187,Gabriel,2024/09/17,703.17,Rio de Janeiro
+2188,Fernanda,01/06/2024,,Rio de Janeiro
+2189,Bruno,2024/09/01,,São Paulo
+2190,Fernanda,,636.75,Belo Horizonte
+2191,Ana,,45.32,Belo Horizonte
+2192,Carla,,540.92,
+2193,Gabriel,12/12/2024,-37.66,Rio de Janeiro
+2194,Daniel,2024-01-20,-79.2,Salvador
+2195,Ana,2024-01-25,461.43,
+2196,Bruno,2024/08/14,813.49,Salvador
+2197,Daniel,30/09/2024,-240.85,Curitiba
+2198,Fernanda,2024-04-25,-279.29,Rio de Janeiro
+2199,Eduardo,,-88.18,Belo Horizonte
+2200,Bruno,,-467.98,São Paulo
+2201,Daniel,2024/01/28,,Rio de Janeiro
+2202,Fernanda,18/05/2024,,
+2203,Ana,20/11/2024,-52.28,Rio de Janeiro
+2204,Fernanda,,,Rio de Janeiro
+2205,Carla,2024-06-19,-329.77,Belo Horizonte
+2206,Ana,,822.78,Belo Horizonte
+2207,Carla,2024/04/12,,Salvador
+2208,Fernanda,07/06/2024,230.26,Salvador
+2209,Eduardo,2024/10/31,,Rio de Janeiro
+2210,Eduardo,,211.13,Rio de Janeiro
+2211,Carla,,,Curitiba
+2212,Gabriel,2024/07/07,-437.61,Salvador
+2213,Fernanda,2024-02-16,,Belo Horizonte
+2214,Gabriel,03/08/2024,113.22,São Paulo
+2215,Eduardo,2024-05-28,365.46,Curitiba
+2216,Gabriel,,-131.46,Curitiba
+2217,Fernanda,2024/11/27,,Curitiba
+2218,Ana,2024/04/19,265.42,
+2219,Bruno,30/09/2024,-328.87,Rio de Janeiro
+2220,Ana,2024-10-16,,Rio de Janeiro
+2221,Gabriel,2024/01/28,-109.44,Curitiba
+2222,Gabriel,08/12/2024,-42.53,São Paulo
+2223,Fernanda,29/07/2024,-244.96,Rio de Janeiro
+2224,Helena,,,São Paulo
+2225,Gabriel,20/11/2024,669.05,Salvador
+2226,Helena,2024-04-19,783.83,
+2227,Ana,2024/10/08,,Rio de Janeiro
+2228,Ana,2024/01/20,-347.85,Belo Horizonte
+2229,Fernanda,2024-07-17,-172.02,Curitiba
+2230,Carla,2024/02/22,-424.03,Curitiba
+2231,Helena,02/02/2024,-465.39,
+2232,Gabriel,2024/04/05,552.53,São Paulo
+2233,Eduardo,2024-05-07,-311.84,Salvador
+2234,Bruno,2024-12-31,,Curitiba
+2235,Gabriel,2024-08-17,,Rio de Janeiro
+2236,Carla,,34.67,Belo Horizonte
+2237,Bruno,,,Curitiba
+2238,Carla,01/01/2024,985.2,
+2239,Bruno,,228.41,
+2240,Bruno,2024/02/27,-190.95,Belo Horizonte
+2241,Fernanda,2024/02/13,566.11,Rio de Janeiro
+2242,Fernanda,,,Rio de Janeiro
+2243,Bruno,2024/08/09,919.03,Salvador
+2244,Helena,,628.4,Belo Horizonte
+2245,Ana,01/03/2024,,Curitiba
+2246,Fernanda,18/12/2024,-73.85,São Paulo
+2247,Eduardo,2024/09/25,313.06,Belo Horizonte
+2248,Bruno,,-495.75,Salvador
+2249,Fernanda,2024-08-15,809.08,Salvador
+2250,Bruno,25/09/2024,926.23,
+2251,Ana,2024/06/18,-300.62,São Paulo
+2252,Carla,2024/12/31,,
+2253,Carla,2024-03-15,,Curitiba
+2254,Gabriel,2024-06-27,-44.52,
+2255,Ana,2024/08/10,-190.05,Curitiba
+2256,Fernanda,2024/05/24,-318.36,Curitiba
+2257,Gabriel,,,Curitiba
+2258,Helena,03/03/2024,,São Paulo
+2259,Bruno,,-42.93,Salvador
+2260,Helena,2024-12-20,27.71,Salvador
+2261,Carla,2024-02-20,717.29,
+2262,Bruno,,-210.66,São Paulo
+2263,Ana,12/05/2024,-365.65,Salvador
+2264,Eduardo,2024-06-14,450.17,Rio de Janeiro
+2265,Fernanda,,279.3,Belo Horizonte
+2266,Eduardo,27/12/2024,-188.81,
+2267,Fernanda,2024-07-16,335.03,Curitiba
+2268,Fernanda,26/11/2024,973.49,
+2269,Eduardo,16/03/2024,139.94,São Paulo
+2270,Gabriel,20/10/2024,597.33,São Paulo
+2271,Carla,,,Belo Horizonte
+2272,Ana,2024-07-19,557.44,
+2273,Bruno,12/08/2024,,Belo Horizonte
+2274,Daniel,2024-10-20,,Belo Horizonte
+2275,Bruno,12/04/2024,199.26,
+2276,Carla,18/12/2024,-142.9,Curitiba
+2277,Gabriel,2024/06/10,,Salvador
+2278,Helena,12/12/2024,276.93,
+2279,Carla,,-98.7,
+2280,Bruno,2024/01/04,,
+2281,Daniel,2024-06-02,,Curitiba
+2282,Eduardo,,,
+2283,Ana,2024/11/08,,Rio de Janeiro
+2284,Helena,2024/04/20,,Rio de Janeiro
+2285,Bruno,,-288.36,Salvador
+2286,Helena,28/04/2024,,Belo Horizonte
+2287,Daniel,,,Belo Horizonte
+2288,Bruno,,593.36,Rio de Janeiro
+2289,Ana,2024-08-04,-309.9,Salvador
+2290,Bruno,,579.15,Curitiba
+2291,Carla,2024/02/02,,
+2292,Helena,2024-12-13,260.72,Salvador
+2293,Carla,2024/04/23,206.27,Curitiba
+2294,Eduardo,2024-03-25,,Rio de Janeiro
+2295,Bruno,23/04/2024,,Rio de Janeiro
+2296,Fernanda,2024-03-26,213.14,São Paulo
+2297,Bruno,2024-06-22,417.96,São Paulo
+2298,Eduardo,22/08/2024,,Curitiba
+2299,Carla,2024/05/10,-47.04,São Paulo
+2300,Helena,,-23.46,São Paulo
+2301,Carla,01/11/2024,,Salvador
+2302,Bruno,2024/07/30,285.42,Salvador
+2303,Daniel,,539.82,São Paulo
+2304,Helena,,,Rio de Janeiro
+2305,Ana,01/05/2024,-154.58,Salvador
+2306,Carla,2024-02-18,528.53,São Paulo
+2307,Carla,,,Salvador
+2308,Fernanda,2024/03/16,671.36,
+2309,Eduardo,,-473.77,Curitiba
+2310,Ana,2024-08-07,788.25,
+2311,Ana,04/05/2024,652.91,São Paulo
+2312,Bruno,26/06/2024,,Salvador
+2313,Eduardo,2024/01/02,,Rio de Janeiro
+2314,Gabriel,2024-08-14,507.97,Rio de Janeiro
+2315,Carla,2024/05/09,,Rio de Janeiro
+2316,Fernanda,2024/12/04,422.04,
+2317,Fernanda,2024-11-05,-474.11,Rio de Janeiro
+2318,Carla,2024/12/19,-279.3,Curitiba
+2319,Ana,,,São Paulo
+2320,Helena,17/06/2024,56.05,Rio de Janeiro
+2321,Fernanda,2024-05-28,-499.19,Salvador
+2322,Fernanda,21/09/2024,,Salvador
+2323,Fernanda,2024/10/22,,Curitiba
+2324,Bruno,,,Rio de Janeiro
+2325,Bruno,2024-10-29,,Belo Horizonte
+2326,Daniel,2024-06-16,-472.2,São Paulo
+2327,Daniel,27/06/2024,564.53,Curitiba
+2328,Fernanda,2024-06-30,-175.03,Belo Horizonte
+2329,Fernanda,2024/11/20,,Rio de Janeiro
+2330,Ana,25/03/2024,,Belo Horizonte
+2331,Gabriel,2024/02/08,-333.25,Rio de Janeiro
+2332,Carla,2024/02/22,,Belo Horizonte
+2333,Carla,2024-02-19,,Salvador
+2334,Helena,03/03/2024,857.79,Rio de Janeiro
+2335,Ana,2024-07-25,-137.49,Rio de Janeiro
+2336,Daniel,,-353.74,Rio de Janeiro
+2337,Eduardo,2024-08-26,,
+2338,Gabriel,08/04/2024,-208.15,Salvador
+2339,Daniel,2024/10/26,-404.56,
+2340,Ana,23/11/2024,-411.42,Curitiba
+2341,Helena,2024-03-13,,Belo Horizonte
+2342,Daniel,,,Curitiba
+2343,Helena,2024-09-20,-249.19,
+2344,Bruno,,-53.62,Salvador
+2345,Helena,2024/07/11,905.48,Belo Horizonte
+2346,Bruno,,329.66,São Paulo
+2347,Fernanda,,-223.89,Salvador
+2348,Fernanda,22/07/2024,-410.16,Belo Horizonte
+2349,Bruno,,-395.65,Curitiba
+2350,Gabriel,,,São Paulo
+2351,Helena,14/12/2024,,Salvador
+2352,Eduardo,08/02/2024,318.85,
+2353,Carla,2024-02-18,,Curitiba
+2354,Gabriel,,,Belo Horizonte
+2355,Ana,2024/01/21,,Belo Horizonte
+2356,Ana,09/11/2024,556.18,São Paulo
+2357,Fernanda,2024-01-09,,São Paulo
+2358,Gabriel,2024/05/17,,Rio de Janeiro
+2359,Eduardo,2024-06-21,,
+2360,Eduardo,2024/09/04,-348.24,São Paulo
+2361,Bruno,2024-06-30,770.85,São Paulo
+2362,Gabriel,,381.66,
+2363,Gabriel,09/09/2024,,Curitiba
+2364,Bruno,,879.08,Curitiba
+2365,Fernanda,30/01/2024,-165.87,Belo Horizonte
+2366,Daniel,2024/02/24,835.37,Rio de Janeiro
+2367,Carla,27/06/2024,-214.68,Salvador
+2368,Eduardo,2024-07-26,,Curitiba
+2369,Helena,2024-09-06,593.18,Curitiba
+2370,Carla,19/10/2024,858.49,Salvador
+2371,Fernanda,2024-05-25,-455.85,Curitiba
+2372,Eduardo,04/09/2024,,Rio de Janeiro
+2373,Eduardo,2024/01/13,,Salvador
+2374,Bruno,,-406.04,Curitiba
+2375,Eduardo,22/05/2024,821.96,Belo Horizonte
+2376,Helena,,,Salvador
+2377,Daniel,20/07/2024,-381.27,Salvador
+2378,Eduardo,,,
+2379,Gabriel,03/05/2024,671.65,
+2380,Ana,2024/03/18,-100.98,
+2381,Daniel,,-38.89,
+2382,Ana,2024-03-15,,Salvador
+2383,Fernanda,2024/10/20,-262.27,Salvador
+2384,Helena,15/06/2024,766.54,
+2385,Helena,2024/10/02,,Salvador
+2386,Helena,2024/09/06,,Rio de Janeiro
+2387,Daniel,,,São Paulo
+2388,Gabriel,2024/08/13,-284.1,Belo Horizonte
+2389,Helena,,47.45,Salvador
+2390,Fernanda,2024/01/10,256.43,Rio de Janeiro
+2391,Bruno,,,Rio de Janeiro
+2392,Helena,2024/02/29,435.22,
+2393,Fernanda,2024-05-04,887.93,Belo Horizonte
+2394,Daniel,,,Belo Horizonte
+2395,Bruno,,-299.46,Belo Horizonte
+2396,Bruno,,,Curitiba
+2397,Bruno,2024/03/26,-366.15,
+2398,Daniel,2024-02-15,-234.64,Belo Horizonte
+2399,Daniel,,,São Paulo
+2400,Carla,,,Rio de Janeiro
+2401,Bruno,,-192.16,São Paulo
+2402,Ana,14/12/2024,-424.29,Belo Horizonte
+2403,Helena,2024-11-16,300.0,Curitiba
+2404,Eduardo,12/07/2024,632.7,Curitiba
+2405,Fernanda,11/01/2024,163.31,Curitiba
+2406,Gabriel,2024-08-04,,
+2407,Fernanda,24/04/2024,,São Paulo
+2408,Ana,2024/10/31,-235.72,Belo Horizonte
+2409,Eduardo,,-56.67,São Paulo
+2410,Carla,24/01/2024,,
+2411,Fernanda,04/02/2024,-286.31,
+2412,Ana,,,
+2413,Eduardo,,804.73,Curitiba
+2414,Ana,25/03/2024,280.05,Curitiba
+2415,Daniel,,,Belo Horizonte
+2416,Ana,,707.39,Salvador
+2417,Bruno,03/02/2024,-261.63,Rio de Janeiro
+2418,Eduardo,2024/04/13,970.39,Curitiba
+2419,Carla,2024-05-23,,Curitiba
+2420,Daniel,2024/03/15,172.27,Salvador
+2421,Daniel,2024/07/14,861.44,Curitiba
+2422,Carla,29/12/2024,508.52,São Paulo
+2423,Gabriel,2024-09-22,512.4,
+2424,Eduardo,11/06/2024,,Belo Horizonte
+2425,Gabriel,2024/09/01,776.93,Curitiba
+2426,Daniel,2024-09-30,,
+2427,Carla,10/03/2024,249.62,Rio de Janeiro
+2428,Bruno,2024-10-19,27.81,Belo Horizonte
+2429,Gabriel,19/06/2024,-202.05,São Paulo
+2430,Daniel,2024/12/28,,São Paulo
+2431,Daniel,2024/01/06,-281.05,Rio de Janeiro
+2432,Eduardo,,,
+2433,Helena,,-418.79,Curitiba
+2434,Fernanda,2024-01-03,237.75,Salvador
+2435,Carla,2024-03-08,,
+2436,Ana,2024/05/04,834.17,
+2437,Carla,2024/05/12,599.66,
+2438,Daniel,2024-08-05,,
+2439,Helena,2024/10/21,-256.56,São Paulo
+2440,Eduardo,,-348.0,Rio de Janeiro
+2441,Bruno,03/01/2024,,
+2442,Eduardo,,53.25,São Paulo
+2443,Eduardo,20/10/2024,188.84,Belo Horizonte
+2444,Gabriel,,-38.76,São Paulo
+2445,Daniel,2024/02/07,137.78,Belo Horizonte
+2446,Helena,2024/09/18,521.2,São Paulo
+2447,Eduardo,11/07/2024,-338.06,Belo Horizonte
+2448,Daniel,26/07/2024,-100.89,Rio de Janeiro
+2449,Helena,,-124.99,
+2450,Helena,,,Rio de Janeiro
+2451,Daniel,2024-06-22,-61.44,Belo Horizonte
+2452,Gabriel,,-348.44,São Paulo
+2453,Fernanda,,-131.13,São Paulo
+2454,Bruno,2024-08-15,724.77,Rio de Janeiro
+2455,Gabriel,05/04/2024,-331.67,Belo Horizonte
+2456,Helena,25/11/2024,,
+2457,Helena,2024-02-15,,Curitiba
+2458,Carla,,536.21,Curitiba
+2459,Fernanda,12/08/2024,281.0,Curitiba
+2460,Bruno,2024/11/15,,Belo Horizonte
+2461,Eduardo,27/12/2024,-306.71,São Paulo
+2462,Bruno,2024-02-04,,Rio de Janeiro
+2463,Eduardo,2024-11-04,444.35,Salvador
+2464,Bruno,17/08/2024,-198.82,Salvador
+2465,Eduardo,2024-05-06,421.51,Rio de Janeiro
+2466,Gabriel,2024/02/16,,Belo Horizonte
+2467,Gabriel,04/07/2024,-232.82,Curitiba
+2468,Fernanda,2024-10-29,,Curitiba
+2469,Fernanda,,-247.75,
+2470,Bruno,,797.94,Salvador
+2471,Carla,,-398.26,Salvador
+2472,Ana,,-244.5,Belo Horizonte
+2473,Helena,2024/04/02,169.13,Salvador
+2474,Helena,,241.65,São Paulo
+2475,Carla,,837.32,
+2476,Gabriel,2024/01/01,,Belo Horizonte
+2477,Bruno,,,
+2478,Gabriel,2024/11/21,-106.88,Rio de Janeiro
+2479,Bruno,20/03/2024,966.69,Curitiba
+2480,Carla,,,Belo Horizonte
+2481,Daniel,03/11/2024,,São Paulo
+2482,Gabriel,,-88.55,São Paulo
+2483,Gabriel,2024/04/01,,Rio de Janeiro
+2484,Fernanda,2024-01-22,,Curitiba
+2485,Daniel,,113.77,Belo Horizonte
+2486,Daniel,,-276.93,Curitiba
+2487,Daniel,2024/11/01,997.26,Curitiba
+2488,Helena,2024-06-17,261.53,Salvador
+2489,Daniel,,-319.33,
+2490,Bruno,03/11/2024,-388.97,Curitiba
+2491,Fernanda,,,Curitiba
+2492,Helena,11/02/2024,145.35,Rio de Janeiro
+2493,Gabriel,,-50.86,Curitiba
+2494,Helena,05/11/2024,-469.55,Rio de Janeiro
+2495,Ana,2024/10/01,-150.26,São Paulo
+2496,Fernanda,,576.48,Salvador
+2497,Eduardo,,-106.68,Curitiba
+2498,Eduardo,2024-02-08,,Salvador
+2499,Daniel,2024-09-29,,Salvador
+2500,Daniel,,-265.77,
+2501,Gabriel,10/05/2024,,Belo Horizonte
+2502,Carla,21/05/2024,460.72,São Paulo
+2503,Gabriel,11/02/2024,-23.93,Curitiba
+2504,Gabriel,2024-05-05,-141.49,Salvador
+2505,Eduardo,2024-07-12,,Curitiba
+2506,Helena,2024/02/16,640.77,
+2507,Carla,2024-11-03,102.51,
+2508,Helena,25/01/2024,190.45,Salvador
+2509,Eduardo,2024/01/01,,Rio de Janeiro
+2510,Daniel,2024/07/27,-57.76,
+2511,Fernanda,,-135.54,Belo Horizonte
+2512,Carla,2024-10-09,-99.75,Curitiba
+2513,Daniel,2024/07/26,-235.63,São Paulo
+2514,Eduardo,2024-03-16,-133.51,Belo Horizonte
+2515,Ana,2024/10/07,-71.52,Curitiba
+2516,Bruno,2024-05-23,981.11,
+2517,Daniel,2024/10/07,,São Paulo
+2518,Gabriel,2024-07-23,79.5,
+2519,Fernanda,2024/08/05,,São Paulo
+2520,Bruno,2024/10/29,750.77,Rio de Janeiro
+2521,Bruno,,-182.9,
+2522,Fernanda,05/06/2024,-385.41,Curitiba
+2523,Carla,2024/01/09,,São Paulo
+2524,Daniel,2024/08/07,,Rio de Janeiro
+2525,Eduardo,2024/06/05,623.0,Belo Horizonte
+2526,Eduardo,27/08/2024,-408.86,Belo Horizonte
+2527,Helena,,-274.0,São Paulo
+2528,Fernanda,,,São Paulo
+2529,Bruno,2024/12/30,,
+2530,Carla,,,São Paulo
+2531,Gabriel,28/08/2024,-204.48,
+2532,Carla,20/03/2024,929.22,Rio de Janeiro
+2533,Bruno,,,Salvador
+2534,Ana,,82.0,Belo Horizonte
+2535,Daniel,2024/10/11,-343.16,São Paulo
+2536,Daniel,2024/07/30,874.63,São Paulo
+2537,Carla,,,Belo Horizonte
+2538,Bruno,27/02/2024,501.9,Rio de Janeiro
+2539,Ana,,,São Paulo
+2540,Helena,2024/09/09,,São Paulo
+2541,Daniel,01/12/2024,,
+2542,Carla,2024/01/30,,São Paulo
+2543,Daniel,2024/10/20,,São Paulo
+2544,Bruno,,914.7,Curitiba
+2545,Fernanda,2024/12/04,,São Paulo
+2546,Bruno,,27.99,São Paulo
+2547,Helena,2024-10-09,369.07,São Paulo
+2548,Bruno,2024-05-13,180.07,São Paulo
+2549,Bruno,2024/02/06,,Salvador
+2550,Daniel,09/12/2024,897.54,Rio de Janeiro
+2551,Carla,,,Salvador
+2552,Bruno,,312.92,Salvador
+2553,Fernanda,2024-10-09,419.77,Curitiba
+2554,Ana,,-363.56,Rio de Janeiro
+2555,Eduardo,2024/09/25,876.31,Belo Horizonte
+2556,Eduardo,13/05/2024,,Curitiba
+2557,Eduardo,2024/01/09,320.96,Rio de Janeiro
+2558,Gabriel,29/09/2024,,Curitiba
+2559,Helena,19/11/2024,-174.04,Rio de Janeiro
+2560,Daniel,2024-08-09,,Belo Horizonte
+2561,Daniel,26/07/2024,,Rio de Janeiro
+2562,Gabriel,,977.75,Curitiba
+2563,Helena,,736.28,Belo Horizonte
+2564,Gabriel,2024/05/12,,Rio de Janeiro
+2565,Fernanda,,,Belo Horizonte
+2566,Daniel,,,Curitiba
+2567,Daniel,25/01/2024,,Belo Horizonte
+2568,Helena,2024/10/22,-367.84,Curitiba
+2569,Gabriel,2024-03-18,,Rio de Janeiro
+2570,Gabriel,2024-10-11,298.89,Curitiba
+2571,Ana,,-456.36,
+2572,Fernanda,2024-06-18,-240.23,Curitiba
+2573,Gabriel,04/10/2024,,Rio de Janeiro
+2574,Carla,,,Rio de Janeiro
+2575,Carla,26/05/2024,,Belo Horizonte
+2576,Ana,2024/05/27,773.16,Curitiba
+2577,Gabriel,,-253.34,Curitiba
+2578,Helena,,142.1,Rio de Janeiro
+2579,Fernanda,11/10/2024,-468.04,São Paulo
+2580,Gabriel,2024-06-12,,Salvador
+2581,Daniel,12/02/2024,-471.63,
+2582,Fernanda,2024/12/02,-53.46,Salvador
+2583,Ana,,,Salvador
+2584,Carla,11/05/2024,,Rio de Janeiro
+2585,Gabriel,2024/05/14,-306.39,Curitiba
+2586,Gabriel,08/02/2024,,Salvador
+2587,Eduardo,10/02/2024,-293.49,Rio de Janeiro
+2588,Carla,17/01/2024,,Curitiba
+2589,Bruno,2024-02-24,,Salvador
+2590,Gabriel,26/09/2024,,Curitiba
+2591,Ana,,,
+2592,Bruno,2024-07-07,-167.95,
+2593,Helena,22/04/2024,,Salvador
+2594,Fernanda,,709.32,Salvador
+2595,Helena,16/05/2024,373.75,Belo Horizonte
+2596,Daniel,2024/11/18,-430.0,Curitiba
+2597,Eduardo,2024-09-01,242.75,Rio de Janeiro
+2598,Bruno,2024/07/12,692.3,Rio de Janeiro
+2599,Bruno,,-57.87,Salvador
+2600,Eduardo,2024-12-30,482.2,Curitiba
+2601,Ana,2024/12/27,,Salvador
+2602,Gabriel,,-353.76,Rio de Janeiro
+2603,Helena,2024/02/17,-88.31,Rio de Janeiro
+2604,Fernanda,,-326.59,Salvador
+2605,Helena,,-169.71,Rio de Janeiro
+2606,Gabriel,07/10/2024,,
+2607,Gabriel,,-392.79,Rio de Janeiro
+2608,Eduardo,2024/07/05,,Salvador
+2609,Bruno,2024-08-06,184.46,Belo Horizonte
+2610,Fernanda,2024-08-28,,Salvador
+2611,Helena,2024-08-15,-208.16,Rio de Janeiro
+2612,Gabriel,,-352.66,
+2613,Ana,2024/01/18,-54.62,Belo Horizonte
+2614,Helena,2024/11/05,505.91,São Paulo
+2615,Fernanda,,587.18,Curitiba
+2616,Eduardo,2024/04/20,418.1,Belo Horizonte
+2617,Gabriel,,-61.91,São Paulo
+2618,Fernanda,2024-10-09,427.64,Rio de Janeiro
+2619,Daniel,,518.35,Belo Horizonte
+2620,Daniel,21/07/2024,-191.74,Salvador
+2621,Eduardo,2024-05-11,-493.8,Rio de Janeiro
+2622,Gabriel,16/10/2024,916.14,São Paulo
+2623,Carla,17/07/2024,-412.11,Salvador
+2624,Eduardo,2024/05/12,-445.02,Rio de Janeiro
+2625,Ana,,955.62,Curitiba
+2626,Bruno,,408.57,Curitiba
+2627,Ana,,-163.17,Belo Horizonte
+2628,Gabriel,26/09/2024,67.77,Salvador
+2629,Ana,10/03/2024,,
+2630,Eduardo,2024-01-13,858.64,Belo Horizonte
+2631,Eduardo,2024-06-11,,Belo Horizonte
+2632,Gabriel,31/05/2024,82.13,Rio de Janeiro
+2633,Carla,29/05/2024,,Salvador
+2634,Bruno,2024/10/28,-246.74,Belo Horizonte
+2635,Fernanda,2024-04-23,-451.5,Curitiba
+2636,Daniel,12/02/2024,-342.37,Belo Horizonte
+2637,Bruno,20/03/2024,-429.29,Salvador
+2638,Helena,2024-02-10,-462.74,São Paulo
+2639,Eduardo,,-490.14,Curitiba
+2640,Fernanda,,,São Paulo
+2641,Ana,,,
+2642,Helena,2024/12/22,-50.82,Salvador
+2643,Eduardo,08/02/2024,-341.46,Rio de Janeiro
+2644,Carla,05/04/2024,,Belo Horizonte
+2645,Bruno,2024-12-13,-15.5,Salvador
+2646,Carla,,,Rio de Janeiro
+2647,Gabriel,,-429.51,Curitiba
+2648,Helena,2024-02-21,326.72,Rio de Janeiro
+2649,Eduardo,,,
+2650,Eduardo,2024-11-04,-146.4,São Paulo
+2651,Daniel,2024/04/03,,Belo Horizonte
+2652,Ana,29/03/2024,178.94,São Paulo
+2653,Fernanda,17/07/2024,-293.18,
+2654,Gabriel,,,Salvador
+2655,Daniel,2024-03-05,,
+2656,Daniel,2024-03-10,-45.32,
+2657,Eduardo,2024-04-07,-433.37,Salvador
+2658,Fernanda,,,Curitiba
+2659,Daniel,21/03/2024,194.1,Curitiba
+2660,Daniel,,716.39,
+2661,Bruno,2024/08/20,556.2,Rio de Janeiro
+2662,Helena,2024-02-08,,Rio de Janeiro
+2663,Ana,12/12/2024,,Salvador
+2664,Eduardo,,,Rio de Janeiro
+2665,Carla,2024/05/27,622.98,Rio de Janeiro
+2666,Ana,,-91.66,Belo Horizonte
+2667,Carla,2024/04/19,,Belo Horizonte
+2668,Bruno,2024/02/26,-96.09,Salvador
+2669,Carla,,869.17,Rio de Janeiro
+2670,Helena,2024/12/01,,São Paulo
+2671,Helena,22/10/2024,-349.46,Curitiba
+2672,Carla,2024-03-25,939.86,Rio de Janeiro
+2673,Fernanda,2024-09-04,447.3,Belo Horizonte
+2674,Bruno,2024/12/14,,
+2675,Carla,,,São Paulo
+2676,Helena,2024/11/17,-228.14,Salvador
+2677,Bruno,2024-08-13,144.56,Belo Horizonte
+2678,Ana,2024/03/03,402.6,Curitiba
+2679,Helena,14/07/2024,698.28,Curitiba
+2680,Ana,2024-11-03,911.29,Rio de Janeiro
+2681,Fernanda,,-248.73,Curitiba
+2682,Fernanda,2024/07/09,,Rio de Janeiro
+2683,Helena,,-78.29,São Paulo
+2684,Carla,2024/06/19,38.74,
+2685,Ana,,,São Paulo
+2686,Gabriel,2024-08-01,-332.72,São Paulo
+2687,Gabriel,,,Rio de Janeiro
+2688,Fernanda,2024-02-03,171.08,Salvador
+2689,Carla,2024-06-21,,Curitiba
+2690,Daniel,2024-03-07,146.32,Belo Horizonte
+2691,Daniel,,65.64,
+2692,Bruno,10/11/2024,-365.93,Curitiba
+2693,Carla,01/02/2024,368.22,Belo Horizonte
+2694,Carla,17/07/2024,,Salvador
+2695,Daniel,,766.69,
+2696,Ana,2024-02-28,,Belo Horizonte
+2697,Daniel,2024-03-04,-23.13,São Paulo
+2698,Ana,,,Curitiba
+2699,Bruno,2024/07/05,-62.98,Salvador
+2700,Gabriel,2024/09/26,-467.81,Curitiba
+2701,Eduardo,2024-11-16,-101.27,Rio de Janeiro
+2702,Carla,2024/12/06,,Rio de Janeiro
+2703,Daniel,15/07/2024,789.51,Salvador
+2704,Daniel,,,Salvador
+2705,Fernanda,31/01/2024,546.95,Salvador
+2706,Eduardo,2024/08/22,,Belo Horizonte
+2707,Ana,2024-10-10,,São Paulo
+2708,Bruno,,-201.12,
+2709,Ana,2024-09-28,47.44,
+2710,Carla,2024-05-16,963.54,Belo Horizonte
+2711,Daniel,,929.07,Belo Horizonte
+2712,Bruno,,-266.86,São Paulo
+2713,Bruno,2024-12-28,-134.38,
+2714,Carla,2024/11/13,-344.97,Rio de Janeiro
+2715,Helena,03/02/2024,,Rio de Janeiro
+2716,Helena,09/02/2024,87.63,Rio de Janeiro
+2717,Bruno,2024/02/15,-167.97,Curitiba
+2718,Bruno,25/04/2024,,Rio de Janeiro
+2719,Carla,,732.09,Salvador
+2720,Fernanda,2024/05/05,231.51,São Paulo
+2721,Ana,,-137.2,Rio de Janeiro
+2722,Carla,,-213.15,Belo Horizonte
+2723,Helena,2024/02/21,-109.99,Salvador
+2724,Gabriel,2024-01-27,-483.17,Rio de Janeiro
+2725,Helena,2024-11-09,33.79,Rio de Janeiro
+2726,Gabriel,,,Curitiba
+2727,Gabriel,2024-09-20,-218.09,São Paulo
+2728,Carla,14/06/2024,179.36,Salvador
+2729,Fernanda,2024/02/28,,Curitiba
+2730,Helena,2024/07/07,90.22,São Paulo
+2731,Carla,06/11/2024,396.42,Salvador
+2732,Carla,2024/05/15,,
+2733,Helena,2024/01/20,556.0,São Paulo
+2734,Helena,2024/01/18,256.96,Curitiba
+2735,Fernanda,,,São Paulo
+2736,Daniel,23/06/2024,-471.01,São Paulo
+2737,Gabriel,2024-10-07,810.29,Salvador
+2738,Fernanda,2024/12/05,385.88,São Paulo
+2739,Gabriel,,,
+2740,Daniel,2024-03-09,-232.81,São Paulo
+2741,Eduardo,2024-12-31,,São Paulo
+2742,Carla,2024/03/26,879.39,Curitiba
+2743,Carla,,,Rio de Janeiro
+2744,Bruno,2024/12/28,-228.01,Curitiba
+2745,Daniel,30/10/2024,998.28,
+2746,Carla,25/11/2024,,São Paulo
+2747,Helena,2024/05/13,,São Paulo
+2748,Ana,2024-07-19,,
+2749,Fernanda,2024-11-05,,Rio de Janeiro
+2750,Bruno,,,Curitiba
+2751,Eduardo,,725.12,São Paulo
+2752,Carla,2024/08/10,,São Paulo
+2753,Helena,2024-11-06,469.87,
+2754,Ana,2024/10/06,-325.95,Rio de Janeiro
+2755,Eduardo,2024-03-31,,
+2756,Ana,,-202.8,São Paulo
+2757,Gabriel,2024/03/24,,São Paulo
+2758,Fernanda,2024/08/18,-381.75,Belo Horizonte
+2759,Helena,,-196.82,Salvador
+2760,Gabriel,16/01/2024,264.06,Salvador
+2761,Fernanda,10/03/2024,,Salvador
+2762,Fernanda,,,Curitiba
+2763,Fernanda,23/04/2024,446.56,Curitiba
+2764,Eduardo,2024-08-27,,Curitiba
+2765,Fernanda,2024-10-28,-96.79,Curitiba
+2766,Eduardo,19/12/2024,,Rio de Janeiro
+2767,Ana,2024-07-29,,Curitiba
+2768,Fernanda,,-320.3,Curitiba
+2769,Ana,2024-07-14,,Salvador
+2770,Fernanda,24/02/2024,,Curitiba
+2771,Helena,2024-07-27,696.86,São Paulo
+2772,Eduardo,,255.94,Curitiba
+2773,Ana,25/04/2024,-489.94,Curitiba
+2774,Gabriel,2024/10/13,,Salvador
+2775,Daniel,17/05/2024,,Salvador
+2776,Bruno,2024-09-12,-285.93,Salvador
+2777,Daniel,2024/05/29,646.61,Belo Horizonte
+2778,Eduardo,,-51.09,Curitiba
+2779,Ana,2024/11/03,,
+2780,Gabriel,20/08/2024,368.54,Curitiba
+2781,Gabriel,30/01/2024,,Belo Horizonte
+2782,Ana,,,São Paulo
+2783,Daniel,,,São Paulo
+2784,Bruno,04/07/2024,,São Paulo
+2785,Helena,2024-10-19,845.59,Rio de Janeiro
+2786,Bruno,24/10/2024,240.23,Salvador
+2787,Carla,19/12/2024,-455.17,Salvador
+2788,Bruno,13/06/2024,-135.68,
+2789,Carla,,,Rio de Janeiro
+2790,Gabriel,,496.28,Salvador
+2791,Daniel,03/05/2024,,Rio de Janeiro
+2792,Bruno,07/06/2024,-318.7,São Paulo
+2793,Daniel,,155.44,São Paulo
+2794,Helena,2024-12-03,965.67,Curitiba
+2795,Fernanda,,-70.43,Salvador
+2796,Carla,26/06/2024,,São Paulo
+2797,Eduardo,,,Salvador
+2798,Eduardo,18/01/2024,-117.65,São Paulo
+2799,Gabriel,2024/02/16,-380.43,Belo Horizonte
+2800,Daniel,2024/06/23,-186.28,Belo Horizonte
+2801,Daniel,2024-05-09,,
+2802,Bruno,2024/04/20,,São Paulo
+2803,Carla,08/03/2024,-343.39,
+2804,Bruno,11/08/2024,-28.99,Belo Horizonte
+2805,Fernanda,,,Rio de Janeiro
+2806,Carla,19/01/2024,-191.97,
+2807,Bruno,2024-11-16,,São Paulo
+2808,Fernanda,20/08/2024,,São Paulo
+2809,Helena,2024/03/10,-386.46,Rio de Janeiro
+2810,Bruno,,,Curitiba
+2811,Ana,27/02/2024,,Belo Horizonte
+2812,Bruno,09/02/2024,,Rio de Janeiro
+2813,Gabriel,2024-07-16,,Salvador
+2814,Gabriel,2024/09/03,-10.59,Curitiba
+2815,Bruno,12/08/2024,255.94,
+2816,Bruno,2024-06-24,-266.48,Curitiba
+2817,Daniel,,-434.98,Rio de Janeiro
+2818,Daniel,2024/09/24,,
+2819,Bruno,2024/05/24,-137.38,Salvador
+2820,Bruno,,,São Paulo
+2821,Daniel,2024-03-19,469.64,São Paulo
+2822,Helena,,-20.07,Salvador
+2823,Fernanda,2024-10-25,-397.39,Curitiba
+2824,Fernanda,2024/02/17,825.78,Rio de Janeiro
+2825,Fernanda,30/06/2024,,São Paulo
+2826,Daniel,2024-05-09,,Belo Horizonte
+2827,Ana,27/12/2024,416.51,Belo Horizonte
+2828,Ana,,,São Paulo
+2829,Fernanda,2024-11-24,,Belo Horizonte
+2830,Daniel,,-101.84,Curitiba
+2831,Ana,17/12/2024,-256.39,Rio de Janeiro
+2832,Daniel,2024-09-04,,Belo Horizonte
+2833,Ana,2024-08-08,-319.4,São Paulo
+2834,Fernanda,2024-06-25,-159.85,
+2835,Ana,2024-08-20,-492.31,Curitiba
+2836,Helena,16/07/2024,508.41,
+2837,Ana,2024/12/24,701.93,São Paulo
+2838,Helena,19/06/2024,-35.01,Salvador
+2839,Eduardo,14/04/2024,-74.77,Belo Horizonte
+2840,Daniel,2024-06-27,,São Paulo
+2841,Helena,2024-05-31,16.43,Salvador
+2842,Helena,2024/05/10,84.39,São Paulo
+2843,Fernanda,,,Curitiba
+2844,Carla,,-32.62,
+2845,Eduardo,,,Salvador
+2846,Helena,16/12/2024,,Belo Horizonte
+2847,Gabriel,24/12/2024,-424.72,Rio de Janeiro
+2848,Bruno,2024/09/15,-25.71,São Paulo
+2849,Gabriel,2024-12-03,-285.18,Belo Horizonte
+2850,Gabriel,2024-11-19,756.78,Curitiba
+2851,Ana,03/10/2024,-114.17,Salvador
+2852,Carla,2024/02/22,214.68,
+2853,Gabriel,,245.49,
+2854,Daniel,2024-08-14,,Rio de Janeiro
+2855,Gabriel,23/12/2024,-205.81,Salvador
+2856,Bruno,17/01/2024,998.08,
+2857,Helena,28/05/2024,287.92,Salvador
+2858,Bruno,2024/01/28,-421.19,
+2859,Eduardo,2024-06-24,-304.19,São Paulo
+2860,Bruno,,,Curitiba
+2861,Fernanda,,,Curitiba
+2862,Daniel,15/07/2024,,
+2863,Bruno,,,Rio de Janeiro
+2864,Ana,13/09/2024,339.02,Curitiba
+2865,Fernanda,,-398.87,São Paulo
+2866,Helena,29/08/2024,-394.97,Curitiba
+2867,Ana,18/09/2024,-33.91,São Paulo
+2868,Daniel,01/04/2024,-250.35,Curitiba
+2869,Bruno,11/02/2024,-170.72,São Paulo
+2870,Gabriel,2024-10-05,-452.41,
+2871,Fernanda,2024/10/26,-496.12,Rio de Janeiro
+2872,Eduardo,,874.49,
+2873,Daniel,02/05/2024,-231.68,
+2874,Daniel,,,Belo Horizonte
+2875,Daniel,,,
+2876,Fernanda,,-63.79,Rio de Janeiro
+2877,Gabriel,2024-11-27,-345.85,Rio de Janeiro
+2878,Carla,25/05/2024,337.68,Curitiba
+2879,Eduardo,,42.71,Salvador
+2880,Daniel,2024/05/19,,Belo Horizonte
+2881,Eduardo,,-78.72,Belo Horizonte
+2882,Gabriel,23/03/2024,,São Paulo
+2883,Bruno,13/01/2024,58.82,Curitiba
+2884,Ana,2024/09/15,872.71,Curitiba
+2885,Fernanda,11/02/2024,331.58,Belo Horizonte
+2886,Fernanda,2024-07-31,-347.28,Belo Horizonte
+2887,Eduardo,2024/09/25,622.62,Belo Horizonte
+2888,Gabriel,16/07/2024,91.92,Salvador
+2889,Gabriel,12/08/2024,-284.07,
+2890,Ana,2024/01/24,-275.3,Belo Horizonte
+2891,Bruno,15/12/2024,,Salvador
+2892,Carla,,,Curitiba
+2893,Daniel,31/12/2024,-294.47,
+2894,Fernanda,2024/05/27,,Belo Horizonte
+2895,Fernanda,2024/08/31,,São Paulo
+2896,Helena,14/10/2024,-282.45,Belo Horizonte
+2897,Gabriel,,715.57,Curitiba
+2898,Bruno,19/06/2024,919.73,Salvador
+2899,Carla,04/08/2024,968.03,
+2900,Daniel,12/12/2024,342.45,Rio de Janeiro
+2901,Fernanda,2024/07/16,263.3,Rio de Janeiro
+2902,Gabriel,,-270.02,Salvador
+2903,Gabriel,08/07/2024,698.71,Curitiba
+2904,Fernanda,14/09/2024,,Rio de Janeiro
+2905,Fernanda,,-414.32,
+2906,Carla,2024/12/20,53.52,São Paulo
+2907,Carla,15/02/2024,,Curitiba
+2908,Helena,,,Salvador
+2909,Gabriel,,-223.74,Salvador
+2910,Gabriel,2024-12-06,307.04,Curitiba
+2911,Helena,2024/08/22,-286.26,Belo Horizonte
+2912,Ana,2024-03-19,-451.23,Curitiba
+2913,Fernanda,2024/08/08,833.93,Salvador
+2914,Eduardo,13/08/2024,,Salvador
+2915,Eduardo,2024/05/24,-171.38,São Paulo
+2916,Helena,,415.33,Curitiba
+2917,Eduardo,2024/09/06,,Curitiba
+2918,Fernanda,,-356.49,Curitiba
+2919,Carla,,-419.79,Curitiba
+2920,Gabriel,14/11/2024,421.79,Rio de Janeiro
+2921,Helena,,-320.64,Salvador
+2922,Ana,2024/09/05,,Rio de Janeiro
+2923,Ana,13/09/2024,137.66,Rio de Janeiro
+2924,Gabriel,2024/11/08,,Belo Horizonte
+2925,Gabriel,08/05/2024,814.26,Salvador
+2926,Eduardo,2024/06/23,336.71,Salvador
+2927,Gabriel,2024/11/28,-134.99,São Paulo
+2928,Carla,2024/02/11,846.87,
+2929,Fernanda,09/04/2024,,São Paulo
+2930,Carla,2024/10/18,,
+2931,Carla,15/12/2024,,Rio de Janeiro
+2932,Helena,27/10/2024,,Belo Horizonte
+2933,Gabriel,2024-04-04,,Belo Horizonte
+2934,Daniel,2024-03-16,742.8,
+2935,Eduardo,,-332.95,Curitiba
+2936,Helena,2024/03/05,,Rio de Janeiro
+2937,Carla,20/06/2024,296.43,São Paulo
+2938,Daniel,2024/12/04,-167.66,Rio de Janeiro
+2939,Bruno,,635.76,Belo Horizonte
+2940,Eduardo,,207.87,
+2941,Helena,27/10/2024,-183.55,Belo Horizonte
+2942,Gabriel,2024/07/10,,São Paulo
+2943,Carla,2024/02/18,,Salvador
+2944,Gabriel,2024/09/13,78.89,Belo Horizonte
+2945,Helena,06/04/2024,-237.24,Belo Horizonte
+2946,Ana,2024-07-05,,Rio de Janeiro
+2947,Fernanda,,,Belo Horizonte
+2948,Bruno,21/05/2024,-491.11,São Paulo
+2949,Gabriel,2024-02-15,-13.74,Curitiba
+2950,Helena,,-431.56,São Paulo
+2951,Fernanda,14/01/2024,-30.94,
+2952,Bruno,2024-05-31,,Curitiba
+2953,Daniel,2024-07-17,748.78,São Paulo
+2954,Ana,,-18.62,Rio de Janeiro
+2955,Eduardo,2024-01-01,,
+2956,Bruno,01/06/2024,-392.25,
+2957,Daniel,,,São Paulo
+2958,Ana,2024/08/09,-492.41,Belo Horizonte
+2959,Eduardo,11/10/2024,,Belo Horizonte
+2960,Helena,2024-06-19,76.91,Rio de Janeiro
+2961,Fernanda,2024/11/20,959.04,Belo Horizonte
+2962,Carla,,311.11,Belo Horizonte
+2963,Carla,07/06/2024,,Salvador
+2964,Helena,10/09/2024,203.17,Curitiba
+2965,Helena,2024/06/27,406.96,São Paulo
+2966,Daniel,2024/05/11,,Belo Horizonte
+2967,Daniel,2024/11/04,,São Paulo
+2968,Gabriel,,,Curitiba
+2969,Carla,09/04/2024,931.73,São Paulo
+2970,Carla,21/07/2024,-430.68,Rio de Janeiro
+2971,Daniel,07/02/2024,875.73,
+2972,Fernanda,2024/12/22,674.67,Curitiba
+2973,Carla,2024-02-25,,Curitiba
+2974,Fernanda,,-264.04,Rio de Janeiro
+2975,Ana,2024/03/17,620.15,Curitiba
+2976,Bruno,2024/09/20,697.35,São Paulo
+2977,Gabriel,2024/01/16,,São Paulo
+2978,Fernanda,02/04/2024,-318.02,São Paulo
+2979,Gabriel,2024/08/01,520.69,Belo Horizonte
+2980,Fernanda,,,São Paulo
+2981,Fernanda,16/04/2024,,Rio de Janeiro
+2982,Bruno,,-272.17,Belo Horizonte
+2983,Helena,2024/12/27,856.65,Curitiba
+2984,Carla,01/11/2024,,Rio de Janeiro
+2985,Carla,2024-10-29,-381.31,Rio de Janeiro
+2986,Eduardo,2024/04/11,,
+2987,Helena,,,
+2988,Fernanda,2024/12/18,348.75,Salvador
+2989,Carla,2024-04-20,,São Paulo
+2990,Eduardo,2024-01-26,-71.43,Salvador
+2991,Gabriel,,148.3,Belo Horizonte
+2992,Helena,2024/08/27,-141.94,Belo Horizonte
+2993,Daniel,2024/03/11,-55.27,Curitiba
+2994,Daniel,08/09/2024,712.43,Salvador
+2995,Gabriel,,-195.13,Rio de Janeiro
+2996,Eduardo,11/04/2024,781.41,Salvador
+2997,Eduardo,16/02/2024,-430.61,Salvador
+2998,Carla,,-354.47,Salvador
+2999,Gabriel,2024/08/18,,Curitiba
+3000,Carla,,,
+3001,Helena,19/07/2024,994.3,São Paulo
+3002,Bruno,2024/08/14,,Belo Horizonte
+3003,Ana,,,
+3004,Ana,2024-12-08,-99.54,Rio de Janeiro
+3005,Carla,2024-09-10,725.76,São Paulo
+3006,Gabriel,,,Rio de Janeiro
+3007,Bruno,2024/10/23,710.13,Salvador
+3008,Eduardo,2024/12/26,778.74,Rio de Janeiro
+3009,Carla,,-81.27,Curitiba
+3010,Fernanda,26/08/2024,,Rio de Janeiro
+3011,Daniel,01/02/2024,331.7,
+3012,Gabriel,2024/03/10,-386.71,São Paulo
+3013,Daniel,2024/08/15,-250.15,
+3014,Gabriel,27/07/2024,-442.14,
+3015,Helena,,959.3,Salvador
+3016,Ana,2024-01-29,587.68,Belo Horizonte
+3017,Gabriel,2024-04-02,321.57,Curitiba
+3018,Helena,05/06/2024,-154.5,Belo Horizonte
+3019,Bruno,25/10/2024,,Curitiba
+3020,Eduardo,2024-10-31,,
+3021,Eduardo,2024/07/02,724.22,Curitiba
+3022,Daniel,14/09/2024,-100.65,Belo Horizonte
+3023,Eduardo,2024-11-16,-100.97,Curitiba
+3024,Ana,2024-12-15,-467.72,São Paulo
+3025,Daniel,2024/06/23,,São Paulo
+3026,Ana,,,Rio de Janeiro
+3027,Helena,2024/04/29,-232.31,
+3028,Gabriel,,,Rio de Janeiro
+3029,Eduardo,2024-10-23,885.03,Salvador
+3030,Daniel,,,São Paulo
+3031,Helena,,572.51,
+3032,Bruno,2024-12-28,-443.58,Rio de Janeiro
+3033,Fernanda,2024/01/07,871.1,Belo Horizonte
+3034,Fernanda,,990.51,Curitiba
+3035,Helena,2024/11/02,47.91,Belo Horizonte
+3036,Bruno,2024-02-21,-443.89,Rio de Janeiro
+3037,Fernanda,01/01/2024,,
+3038,Eduardo,03/08/2024,-359.82,Rio de Janeiro
+3039,Fernanda,2024-06-18,,Curitiba
+3040,Daniel,2024-01-07,-383.95,Rio de Janeiro
+3041,Fernanda,2024/10/11,607.77,Belo Horizonte
+3042,Gabriel,2024-03-12,-216.68,Salvador
+3043,Helena,2024/06/04,263.48,Curitiba
+3044,Eduardo,,,Belo Horizonte
+3045,Daniel,2024/02/21,,Salvador
+3046,Daniel,,397.96,Rio de Janeiro
+3047,Daniel,,,São Paulo
+3048,Bruno,2024-03-10,723.86,Belo Horizonte
+3049,Ana,2024/07/07,108.84,Rio de Janeiro
+3050,Helena,2024-03-01,,São Paulo
+3051,Eduardo,15/11/2024,124.47,Rio de Janeiro
+3052,Fernanda,2024-04-07,762.24,Belo Horizonte
+3053,Gabriel,2024/03/31,661.82,Salvador
+3054,Helena,2024-02-11,,
+3055,Bruno,2024-07-11,16.26,São Paulo
+3056,Helena,,-255.6,Salvador
+3057,Ana,2024/01/28,740.75,São Paulo
+3058,Helena,2024-04-19,-78.79,
+3059,Fernanda,2024-04-13,384.19,
+3060,Fernanda,12/03/2024,,Curitiba
+3061,Daniel,,142.05,Rio de Janeiro
+3062,Daniel,2024/12/22,-82.86,Salvador
+3063,Bruno,04/12/2024,,Curitiba
+3064,Carla,12/08/2024,,Curitiba
+3065,Fernanda,25/09/2024,,Curitiba
+3066,Fernanda,2024/10/03,804.45,Rio de Janeiro
+3067,Gabriel,06/04/2024,,
+3068,Fernanda,,-158.5,Salvador
+3069,Ana,2024-04-16,,
+3070,Ana,2024/10/03,-174.74,Salvador
+3071,Ana,,620.55,Belo Horizonte
+3072,Bruno,2024-01-17,901.58,Rio de Janeiro
+3073,Gabriel,02/04/2024,-93.96,
+3074,Fernanda,2024/04/11,96.82,São Paulo
+3075,Fernanda,,348.89,
+3076,Ana,,887.6,Salvador
+3077,Carla,26/07/2024,148.32,
+3078,Daniel,2024/10/20,-36.64,Curitiba
+3079,Daniel,2024-04-25,195.66,
+3080,Ana,,,Salvador
+3081,Carla,2024/07/03,-182.31,Curitiba
+3082,Eduardo,2024-03-26,,São Paulo
+3083,Ana,21/03/2024,,Curitiba
+3084,Eduardo,,729.99,
+3085,Bruno,2024/04/06,,São Paulo
+3086,Fernanda,04/12/2024,,
+3087,Bruno,2024-05-21,,Curitiba
+3088,Eduardo,2024-03-09,,Curitiba
+3089,Bruno,,-357.21,São Paulo
+3090,Bruno,,-498.28,Belo Horizonte
+3091,Eduardo,2024-01-22,339.14,Salvador
+3092,Helena,2024/04/24,-119.65,Salvador
+3093,Fernanda,,-401.71,Belo Horizonte
+3094,Helena,,,
+3095,Eduardo,2024/03/02,-319.46,São Paulo
+3096,Eduardo,2024-08-21,-133.56,Salvador
+3097,Helena,2024-10-29,-37.53,Rio de Janeiro
+3098,Carla,,,Curitiba
+3099,Carla,10/02/2024,921.41,Curitiba
+3100,Fernanda,2024-01-30,506.43,
+3101,Eduardo,2024-06-24,,
+3102,Gabriel,2024-09-29,,Belo Horizonte
+3103,Gabriel,2024-09-16,,Rio de Janeiro
+3104,Bruno,2024-03-28,,Salvador
+3105,Ana,,867.19,Rio de Janeiro
+3106,Ana,2024/07/31,,
+3107,Eduardo,2024/10/04,901.17,Salvador
+3108,Fernanda,2024-03-10,331.97,Belo Horizonte
+3109,Daniel,2024/11/30,725.07,Salvador
+3110,Bruno,2024-05-08,-285.89,Rio de Janeiro
+3111,Ana,2024-06-14,385.83,Rio de Janeiro
+3112,Ana,11/06/2024,991.29,Salvador
+3113,Gabriel,06/04/2024,93.73,Rio de Janeiro
+3114,Ana,,554.32,Belo Horizonte
+3115,Gabriel,2024/09/23,811.66,Rio de Janeiro
+3116,Gabriel,2024-11-24,-293.78,Rio de Janeiro
+3117,Ana,2024-09-13,,Salvador
+3118,Carla,2024/02/07,572.05,São Paulo
+3119,Eduardo,,715.15,
+3120,Ana,2024-07-31,,Salvador
+3121,Carla,2024/04/07,,Curitiba
+3122,Eduardo,2024/11/03,722.09,
+3123,Carla,,-386.61,Curitiba
+3124,Ana,,796.66,São Paulo
+3125,Carla,2024/01/20,-418.11,Curitiba
+3126,Eduardo,,,Salvador
+3127,Bruno,,,Rio de Janeiro
+3128,Fernanda,2024-02-20,-399.24,São Paulo
+3129,Bruno,2024/05/07,-298.51,Rio de Janeiro
+3130,Ana,07/04/2024,,Curitiba
+3131,Helena,2024-02-04,,Curitiba
+3132,Helena,2024/06/26,565.37,Salvador
+3133,Carla,2024-05-15,-70.86,Belo Horizonte
+3134,Carla,04/04/2024,780.46,São Paulo
+3135,Daniel,26/10/2024,748.69,São Paulo
+3136,Bruno,2024-05-02,-219.95,São Paulo
+3137,Carla,06/03/2024,,Salvador
+3138,Bruno,2024/05/20,,Belo Horizonte
+3139,Bruno,,650.4,São Paulo
+3140,Carla,2024-11-10,-399.01,Salvador
+3141,Carla,2024-08-03,,Rio de Janeiro
+3142,Helena,,-323.7,Curitiba
+3143,Ana,2024-10-05,-43.27,Rio de Janeiro
+3144,Carla,2024/07/19,,Belo Horizonte
+3145,Bruno,26/04/2024,424.08,
+3146,Ana,,45.35,Curitiba
+3147,Ana,,,
+3148,Ana,11/12/2024,,Curitiba
+3149,Ana,2024-03-01,452.95,Curitiba
+3150,Eduardo,2024-02-21,-430.27,Salvador
+3151,Ana,2024/03/02,,Rio de Janeiro
+3152,Daniel,2024-04-04,-30.85,
+3153,Helena,2024-09-04,,São Paulo
+3154,Eduardo,,,Rio de Janeiro
+3155,Daniel,19/05/2024,-102.88,Curitiba
+3156,Fernanda,2024/04/09,-282.72,Curitiba
+3157,Eduardo,2024-04-13,,Salvador
+3158,Helena,2024/05/02,235.18,Salvador
+3159,Eduardo,26/11/2024,456.26,Curitiba
+3160,Fernanda,,801.05,Curitiba
+3161,Eduardo,28/09/2024,,Curitiba
+3162,Daniel,2024/11/07,-209.86,São Paulo
+3163,Carla,2024/03/27,-394.44,
+3164,Fernanda,2024/06/28,739.3,Curitiba
+3165,Bruno,2024/11/18,718.28,Curitiba
+3166,Helena,,,
+3167,Carla,15/02/2024,291.98,Salvador
+3168,Ana,2024-08-22,,Rio de Janeiro
+3169,Eduardo,2024-10-04,672.81,São Paulo
+3170,Bruno,21/07/2024,-155.63,Salvador
+3171,Daniel,21/12/2024,294.19,Rio de Janeiro
+3172,Ana,2024/09/30,,Belo Horizonte
+3173,Ana,2024/06/17,630.41,Belo Horizonte
+3174,Bruno,,,Curitiba
+3175,Eduardo,10/11/2024,838.93,São Paulo
+3176,Fernanda,2024/11/05,-466.95,Curitiba
+3177,Helena,,,São Paulo
+3178,Fernanda,05/12/2024,130.22,
+3179,Carla,2024/04/17,-262.69,
+3180,Daniel,,,Salvador
+3181,Bruno,,954.4,Curitiba
+3182,Fernanda,2024/11/12,928.07,São Paulo
+3183,Helena,31/10/2024,,Belo Horizonte
+3184,Gabriel,2024-07-03,-451.64,São Paulo
+3185,Ana,2024/06/05,508.81,São Paulo
+3186,Gabriel,,182.71,
+3187,Helena,2024-05-30,,Belo Horizonte
+3188,Eduardo,13/11/2024,-52.35,
+3189,Daniel,,11.4,
+3190,Ana,05/11/2024,-349.34,São Paulo
+3191,Helena,2024-05-16,,Rio de Janeiro
+3192,Carla,,-359.09,São Paulo
+3193,Fernanda,22/06/2024,-344.46,Salvador
+3194,Eduardo,2024-12-30,-61.1,Salvador
+3195,Ana,06/10/2024,-452.76,Rio de Janeiro
+3196,Helena,2024-01-17,-127.74,
+3197,Ana,2024/12/30,-102.88,Belo Horizonte
+3198,Gabriel,16/11/2024,478.47,Salvador
+3199,Gabriel,19/06/2024,,São Paulo
+3200,Ana,2024-09-14,339.39,Rio de Janeiro
+3201,Ana,2024-01-28,600.54,Rio de Janeiro
+3202,Daniel,01/01/2024,,Curitiba
+3203,Ana,2024/04/21,823.78,São Paulo
+3204,Helena,2024/12/04,,Salvador
+3205,Daniel,2024-02-01,236.58,Curitiba
+3206,Fernanda,22/12/2024,-219.21,Curitiba
+3207,Gabriel,2024-12-20,928.62,São Paulo
+3208,Fernanda,,754.32,Curitiba
+3209,Carla,2024-03-26,-224.08,São Paulo
+3210,Carla,2024/10/10,857.21,Curitiba
+3211,Helena,,66.45,Curitiba
+3212,Fernanda,,719.36,Belo Horizonte
+3213,Eduardo,2024/08/09,670.99,Belo Horizonte
+3214,Gabriel,2024-12-08,880.5,Rio de Janeiro
+3215,Helena,2024/12/05,,Rio de Janeiro
+3216,Carla,2024-01-29,-453.65,
+3217,Fernanda,2024/11/13,,Curitiba
+3218,Daniel,2024/12/09,,
+3219,Ana,2024/12/07,344.46,
+3220,Fernanda,2024-12-27,338.64,São Paulo
+3221,Gabriel,,-149.25,
+3222,Fernanda,2024/06/23,-471.59,São Paulo
+3223,Gabriel,,728.23,Belo Horizonte
+3224,Daniel,06/03/2024,-328.04,Belo Horizonte
+3225,Bruno,31/07/2024,-424.93,São Paulo
+3226,Eduardo,11/09/2024,-124.58,Rio de Janeiro
+3227,Gabriel,2024-12-24,,São Paulo
+3228,Eduardo,,-173.68,Rio de Janeiro
+3229,Daniel,2024/10/22,632.45,Rio de Janeiro
+3230,Carla,2024-05-01,366.24,Belo Horizonte
+3231,Carla,31/10/2024,458.76,Salvador
+3232,Gabriel,2024-07-08,,Salvador
+3233,Daniel,22/08/2024,,São Paulo
+3234,Bruno,2024-02-13,-247.26,
+3235,Eduardo,,344.14,
+3236,Daniel,2024/09/27,,Belo Horizonte
+3237,Fernanda,20/08/2024,,Belo Horizonte
+3238,Helena,2024-04-06,,Curitiba
+3239,Fernanda,2024-06-30,,São Paulo
+3240,Eduardo,2024-05-09,,Belo Horizonte
+3241,Ana,09/04/2024,-414.1,
+3242,Ana,2024/05/30,,São Paulo
+3243,Bruno,,-15.33,Rio de Janeiro
+3244,Daniel,,-449.46,Curitiba
+3245,Fernanda,28/03/2024,635.49,Belo Horizonte
+3246,Ana,03/03/2024,360.53,Rio de Janeiro
+3247,Bruno,2024/12/06,54.53,Belo Horizonte
+3248,Ana,2024-07-31,,
+3249,Fernanda,24/09/2024,,Rio de Janeiro
+3250,Daniel,2024-03-29,-146.64,Rio de Janeiro
+3251,Bruno,05/04/2024,-162.58,Rio de Janeiro
+3252,Daniel,2024-06-11,-233.76,Rio de Janeiro
+3253,Carla,2024/06/25,,Belo Horizonte
+3254,Bruno,2024/04/14,658.11,Belo Horizonte
+3255,Fernanda,23/04/2024,-67.07,São Paulo
+3256,Gabriel,30/01/2024,862.78,Rio de Janeiro
+3257,Eduardo,2024-12-13,,Salvador
+3258,Gabriel,2024-05-04,-497.44,Belo Horizonte
+3259,Ana,2024-04-04,,Curitiba
+3260,Carla,,900.53,
+3261,Bruno,25/07/2024,,São Paulo
+3262,Bruno,2024/12/20,-262.44,Rio de Janeiro
+3263,Gabriel,30/04/2024,-130.52,Salvador
+3264,Gabriel,,,Curitiba
+3265,Daniel,,-132.2,
+3266,Helena,2024/03/17,,São Paulo
+3267,Helena,2024/09/20,803.38,Belo Horizonte
+3268,Bruno,2024/11/23,-255.17,Curitiba
+3269,Daniel,06/05/2024,-15.15,Curitiba
+3270,Carla,07/08/2024,812.66,
+3271,Gabriel,2024-12-10,115.81,Belo Horizonte
+3272,Eduardo,12/12/2024,-33.06,São Paulo
+3273,Carla,21/09/2024,-183.12,Salvador
+3274,Helena,2024/11/01,-480.37,Salvador
+3275,Helena,,,Curitiba
+3276,Fernanda,2024-10-14,,
+3277,Helena,,733.88,Curitiba
+3278,Bruno,2024-03-29,,São Paulo
+3279,Ana,2024-06-02,-59.95,Rio de Janeiro
+3280,Fernanda,,-473.37,Salvador
+3281,Helena,2024/04/17,,São Paulo
+3282,Helena,,-42.28,São Paulo
+3283,Bruno,2024/03/24,,Rio de Janeiro
+3284,Carla,09/09/2024,-354.92,Rio de Janeiro
+3285,Daniel,21/01/2024,940.04,Curitiba
+3286,Helena,,,Belo Horizonte
+3287,Daniel,2024-08-08,921.04,Salvador
+3288,Eduardo,2024-09-02,,Curitiba
+3289,Helena,25/09/2024,267.13,Salvador
+3290,Daniel,20/01/2024,-146.05,Rio de Janeiro
+3291,Bruno,,,Belo Horizonte
+3292,Helena,2024/08/06,99.58,
+3293,Ana,2024-10-04,-217.38,Rio de Janeiro
+3294,Fernanda,18/02/2024,98.31,São Paulo
+3295,Daniel,2024/06/12,-310.25,Curitiba
+3296,Helena,2024-11-20,-387.43,Salvador
+3297,Carla,2024-02-14,634.36,Curitiba
+3298,Helena,2024-07-05,,Curitiba
+3299,Daniel,20/07/2024,130.94,Curitiba
+3300,Gabriel,2024/02/17,-332.73,Rio de Janeiro
+3301,Carla,,944.68,Curitiba
+3302,Helena,,-327.4,Belo Horizonte
+3303,Daniel,2024-09-12,,São Paulo
+3304,Helena,07/10/2024,-355.29,
+3305,Bruno,,-440.31,Salvador
+3306,Carla,,89.33,Curitiba
+3307,Bruno,05/05/2024,,Curitiba
+3308,Fernanda,2024/12/05,794.11,
+3309,Gabriel,2024/04/05,-10.72,São Paulo
+3310,Fernanda,,965.84,Salvador
+3311,Daniel,,93.52,Curitiba
+3312,Carla,,986.86,São Paulo
+3313,Bruno,10/06/2024,950.15,Salvador
+3314,Fernanda,2024-08-25,-404.16,
+3315,Helena,,26.72,Belo Horizonte
+3316,Carla,2024/10/16,,São Paulo
+3317,Fernanda,2024-08-12,722.57,
+3318,Carla,,575.68,Curitiba
+3319,Eduardo,2024-03-23,,
+3320,Bruno,2024-11-03,,Curitiba
+3321,Daniel,2024/05/04,,Salvador
+3322,Gabriel,,,Curitiba
+3323,Ana,29/03/2024,-343.95,Salvador
+3324,Ana,,-47.34,Rio de Janeiro
+3325,Daniel,12/10/2024,-226.51,Curitiba
+3326,Fernanda,,-206.88,Belo Horizonte
+3327,Fernanda,,,Rio de Janeiro
+3328,Bruno,02/06/2024,,Rio de Janeiro
+3329,Fernanda,,,Curitiba
+3330,Helena,12/12/2024,,Salvador
+3331,Fernanda,17/09/2024,-363.64,São Paulo
+3332,Carla,2024-10-30,327.86,São Paulo
+3333,Eduardo,2024/06/21,,Curitiba
+3334,Helena,,,
+3335,Daniel,,-458.86,
+3336,Daniel,2024-06-13,164.15,Belo Horizonte
+3337,Gabriel,,,
+3338,Eduardo,,444.49,Belo Horizonte
+3339,Carla,2024-10-08,-271.72,
+3340,Carla,2024-10-30,496.18,Rio de Janeiro
+3341,Carla,,,Belo Horizonte
+3342,Daniel,2024/07/12,823.74,
+3343,Daniel,2024-11-10,314.02,Curitiba
+3344,Gabriel,,-380.06,Curitiba
+3345,Ana,2024-08-18,,São Paulo
+3346,Ana,18/09/2024,107.5,Belo Horizonte
+3347,Daniel,2024/11/10,-290.2,Belo Horizonte
+3348,Helena,2024-06-03,,São Paulo
+3349,Daniel,,260.28,Salvador
+3350,Helena,2024-08-28,-277.29,Salvador
+3351,Daniel,,357.96,Salvador
+3352,Ana,02/07/2024,-243.13,Rio de Janeiro
+3353,Fernanda,2024/05/28,277.43,
+3354,Helena,2024-03-27,614.98,São Paulo
+3355,Daniel,2024-01-16,-25.01,Belo Horizonte
+3356,Bruno,2024-06-09,,
+3357,Gabriel,13/07/2024,252.68,Salvador
+3358,Daniel,2024/03/27,-110.75,São Paulo
+3359,Carla,06/09/2024,-80.03,Belo Horizonte
+3360,Fernanda,2024-06-23,-455.07,Salvador
+3361,Bruno,,-38.5,Curitiba
+3362,Daniel,01/07/2024,,Belo Horizonte
+3363,Daniel,,103.21,São Paulo
+3364,Helena,2024-06-08,-476.87,Salvador
+3365,Daniel,2024-02-02,898.94,Belo Horizonte
+3366,Eduardo,,533.56,Rio de Janeiro
+3367,Bruno,2024/02/17,809.68,
+3368,Ana,2024/10/11,-176.26,São Paulo
+3369,Helena,2024/12/01,253.1,Rio de Janeiro
+3370,Ana,2024/07/15,,São Paulo
+3371,Helena,,,Salvador
+3372,Daniel,,,São Paulo
+3373,Eduardo,2024/08/16,-204.66,Curitiba
+3374,Helena,05/09/2024,-212.79,São Paulo
+3375,Fernanda,,,Curitiba
+3376,Helena,,11.38,Curitiba
+3377,Eduardo,2024/02/06,,Rio de Janeiro
+3378,Daniel,2024-01-02,-419.78,Curitiba
+3379,Daniel,,534.09,Curitiba
+3380,Gabriel,2024-01-31,,Salvador
+3381,Daniel,,,Curitiba
+3382,Carla,29/05/2024,962.08,
+3383,Bruno,,-163.27,Belo Horizonte
+3384,Fernanda,2024-06-09,-144.19,Salvador
+3385,Bruno,2024/07/09,,São Paulo
+3386,Helena,2024/04/20,846.58,Rio de Janeiro
+3387,Ana,2024/05/04,585.23,Salvador
+3388,Carla,2024-04-24,-364.54,São Paulo
+3389,Eduardo,2024/01/04,,Salvador
+3390,Helena,16/11/2024,-120.66,Belo Horizonte
+3391,Bruno,2024/02/23,21.25,Belo Horizonte
+3392,Ana,,-217.47,Curitiba
+3393,Ana,2024/12/28,-276.31,Curitiba
+3394,Bruno,,,Rio de Janeiro
+3395,Carla,,953.76,Salvador
+3396,Ana,2024-04-26,,Rio de Janeiro
+3397,Daniel,20/03/2024,749.04,Belo Horizonte
+3398,Eduardo,,634.55,Curitiba
+3399,Gabriel,,,São Paulo
+3400,Carla,,-183.79,
+3401,Gabriel,14/04/2024,88.05,Belo Horizonte
+3402,Bruno,2024/02/11,358.15,São Paulo
+3403,Bruno,2024/08/12,687.14,Belo Horizonte
+3404,Eduardo,2024-04-09,-226.11,Rio de Janeiro
+3405,Gabriel,2024-06-12,,Belo Horizonte
+3406,Fernanda,2024-04-30,-256.41,
+3407,Ana,2024/09/17,261.73,Rio de Janeiro
+3408,Ana,2024/02/27,,
+3409,Bruno,2024-06-13,877.48,Curitiba
+3410,Eduardo,18/11/2024,817.08,Belo Horizonte
+3411,Gabriel,23/11/2024,-205.2,Curitiba
+3412,Ana,2024-02-06,197.07,Curitiba
+3413,Gabriel,2024/10/23,,São Paulo
+3414,Bruno,30/06/2024,-458.0,Belo Horizonte
+3415,Carla,2024-11-09,,Curitiba
+3416,Ana,15/04/2024,-188.49,
+3417,Bruno,2024/09/27,-390.48,Curitiba
+3418,Bruno,,778.56,Curitiba
+3419,Daniel,25/05/2024,-15.05,
+3420,Gabriel,15/04/2024,-89.8,Belo Horizonte
+3421,Carla,2024/03/07,632.88,Belo Horizonte
+3422,Daniel,,,Rio de Janeiro
+3423,Daniel,2024-09-09,391.72,
+3424,Fernanda,,-347.64,Salvador
+3425,Daniel,,,
+3426,Ana,2024-04-06,-324.99,Curitiba
+3427,Carla,18/03/2024,,Rio de Janeiro
+3428,Gabriel,2024-10-31,,Curitiba
+3429,Fernanda,2024-11-23,311.27,Curitiba
+3430,Eduardo,26/04/2024,440.39,Rio de Janeiro
+3431,Fernanda,2024/01/22,-371.93,Rio de Janeiro
+3432,Gabriel,17/04/2024,-310.5,Curitiba
+3433,Ana,2024-03-07,168.36,Belo Horizonte
+3434,Daniel,2024-05-23,,Belo Horizonte
+3435,Fernanda,,,Salvador
+3436,Eduardo,,629.45,
+3437,Gabriel,2024-09-02,,Rio de Janeiro
+3438,Bruno,2024/11/01,882.24,
+3439,Daniel,2024/04/21,,Rio de Janeiro
+3440,Carla,,-496.83,
+3441,Carla,,,Curitiba
+3442,Bruno,,-444.14,Curitiba
+3443,Carla,2024/09/24,-419.04,Belo Horizonte
+3444,Daniel,2024-02-05,711.99,São Paulo
+3445,Carla,,,Belo Horizonte
+3446,Bruno,,,
+3447,Bruno,2024/08/27,60.85,Salvador
+3448,Bruno,2024-06-15,124.97,Belo Horizonte
+3449,Bruno,2024-08-09,-339.36,Rio de Janeiro
+3450,Bruno,30/06/2024,,São Paulo
+3451,Carla,21/01/2024,-237.16,Rio de Janeiro
+3452,Fernanda,2024/01/09,-194.53,Rio de Janeiro
+3453,Ana,17/02/2024,142.47,Curitiba
+3454,Helena,2024-01-29,,Rio de Janeiro
+3455,Eduardo,2024/12/22,-466.46,Salvador
+3456,Helena,2024-05-15,952.24,São Paulo
+3457,Gabriel,21/08/2024,,
+3458,Daniel,,,Salvador
+3459,Bruno,14/04/2024,-168.78,Curitiba
+3460,Ana,2024-05-16,,Salvador
+3461,Gabriel,2024/10/28,,Belo Horizonte
+3462,Eduardo,17/07/2024,,
+3463,Carla,2024/11/07,266.34,São Paulo
+3464,Bruno,,,Belo Horizonte
+3465,Gabriel,,-356.64,São Paulo
+3466,Gabriel,2024-05-12,,Salvador
+3467,Daniel,,550.06,Curitiba
+3468,Gabriel,2024/09/03,828.06,Belo Horizonte
+3469,Ana,28/02/2024,455.9,São Paulo
+3470,Fernanda,,507.3,
+3471,Fernanda,28/10/2024,,Belo Horizonte
+3472,Ana,,,Belo Horizonte
+3473,Fernanda,2024/05/05,,Belo Horizonte
+3474,Daniel,2024/12/22,-349.73,Rio de Janeiro
+3475,Bruno,,544.93,São Paulo
+3476,Daniel,,,Curitiba
+3477,Daniel,2024-10-19,,Salvador
+3478,Gabriel,,-416.87,Belo Horizonte
+3479,Ana,,-393.77,Salvador
+3480,Helena,2024-03-10,119.48,
+3481,Bruno,2024/08/29,,São Paulo
+3482,Fernanda,2024/11/18,339.74,
+3483,Ana,2024-09-18,,Salvador
+3484,Carla,2024-07-07,,Rio de Janeiro
+3485,Carla,2024-01-17,,Belo Horizonte
+3486,Carla,2024/02/24,-460.5,São Paulo
+3487,Daniel,2024/10/28,-42.55,Rio de Janeiro
+3488,Gabriel,29/07/2024,-148.12,Belo Horizonte
+3489,Helena,19/06/2024,205.09,Salvador
+3490,Gabriel,,,São Paulo
+3491,Bruno,2024/10/10,-192.07,Curitiba
+3492,Bruno,,892.66,
+3493,Daniel,,-42.66,Salvador
+3494,Fernanda,2024/09/11,,Belo Horizonte
+3495,Fernanda,2024/01/27,-75.37,
+3496,Fernanda,2024-10-06,-161.63,Curitiba
+3497,Ana,20/07/2024,317.2,Salvador
+3498,Daniel,2024-04-06,38.23,
+3499,Fernanda,,122.5,Salvador
+3500,Gabriel,2024/09/11,-52.8,Curitiba
+3501,Gabriel,25/03/2024,239.65,Salvador
+3502,Daniel,2024-04-18,999.41,
+3503,Bruno,2024-02-28,,São Paulo
+3504,Carla,2024/04/23,687.64,Belo Horizonte
+3505,Eduardo,13/10/2024,370.61,Salvador
+3506,Helena,2024-07-06,-401.4,São Paulo
+3507,Helena,,,Curitiba
+3508,Eduardo,,37.76,São Paulo
+3509,Fernanda,30/12/2024,,São Paulo
+3510,Bruno,2024/04/04,-349.76,
+3511,Daniel,2024-04-20,,Belo Horizonte
+3512,Bruno,,-310.49,Rio de Janeiro
+3513,Bruno,2024/02/12,,Curitiba
+3514,Helena,2024/07/21,,Rio de Janeiro
+3515,Eduardo,2024/02/27,595.61,Belo Horizonte
+3516,Bruno,20/03/2024,,Rio de Janeiro
+3517,Daniel,06/10/2024,523.19,Curitiba
+3518,Fernanda,2024-09-05,479.69,Salvador
+3519,Eduardo,15/08/2024,,Salvador
+3520,Carla,2024/04/20,707.98,
+3521,Helena,2024/07/04,364.69,Rio de Janeiro
+3522,Ana,,332.42,São Paulo
+3523,Ana,2024/09/04,-293.06,Belo Horizonte
+3524,Ana,25/01/2024,-442.55,São Paulo
+3525,Bruno,,,Belo Horizonte
+3526,Ana,11/10/2024,,Rio de Janeiro
+3527,Helena,04/03/2024,,São Paulo
+3528,Bruno,2024/05/09,-181.42,Salvador
+3529,Helena,,660.33,
+3530,Eduardo,2024-02-21,,São Paulo
+3531,Bruno,2024-03-13,-395.46,Salvador
+3532,Ana,,-228.68,Belo Horizonte
+3533,Eduardo,2024-03-08,694.69,Rio de Janeiro
+3534,Carla,2024/01/13,,Curitiba
+3535,Bruno,,233.43,São Paulo
+3536,Carla,2024/10/30,-113.42,Curitiba
+3537,Carla,,-93.84,Belo Horizonte
+3538,Carla,,,Rio de Janeiro
+3539,Eduardo,2024/07/24,,Salvador
+3540,Carla,02/01/2024,,
+3541,Ana,2024-06-16,609.3,Rio de Janeiro
+3542,Bruno,2024/02/14,137.65,Curitiba
+3543,Fernanda,2024/04/30,-26.67,Belo Horizonte
+3544,Daniel,,-68.69,São Paulo
+3545,Daniel,14/11/2024,,Belo Horizonte
+3546,Daniel,2024/08/15,-100.89,Salvador
+3547,Daniel,09/05/2024,,
+3548,Bruno,2024/09/19,,Rio de Janeiro
+3549,Carla,2024/10/10,340.38,Salvador
+3550,Eduardo,2024/09/14,,
+3551,Ana,2024/04/18,,
+3552,Gabriel,2024-02-26,31.99,Belo Horizonte
+3553,Daniel,16/07/2024,-400.56,Rio de Janeiro
+3554,Daniel,19/09/2024,227.54,Rio de Janeiro
+3555,Bruno,03/07/2024,,Curitiba
+3556,Helena,,-435.91,
+3557,Fernanda,2024-09-05,-193.44,
+3558,Helena,10/11/2024,,Salvador
+3559,Fernanda,2024/12/02,528.61,Rio de Janeiro
+3560,Ana,2024-05-25,,Curitiba
+3561,Fernanda,03/08/2024,,Belo Horizonte
+3562,Gabriel,,-142.28,Curitiba
+3563,Gabriel,,802.87,Belo Horizonte
+3564,Eduardo,,-470.15,São Paulo
+3565,Eduardo,19/03/2024,,
+3566,Helena,03/02/2024,-81.03,Curitiba
+3567,Daniel,2024/04/01,,Belo Horizonte
+3568,Daniel,13/09/2024,181.9,São Paulo
+3569,Bruno,,538.31,Curitiba
+3570,Helena,2024/11/19,-385.89,Salvador
+3571,Carla,,-109.24,Belo Horizonte
+3572,Helena,03/12/2024,-328.46,Salvador
+3573,Carla,09/03/2024,,Belo Horizonte
+3574,Bruno,08/08/2024,376.22,Curitiba
+3575,Ana,2024/07/10,657.05,
+3576,Gabriel,,,São Paulo
+3577,Bruno,2024/01/20,,Curitiba
+3578,Daniel,2024-12-04,,São Paulo
+3579,Carla,2024-05-04,-68.64,
+3580,Eduardo,2024-08-25,141.19,
+3581,Bruno,2024/07/05,-354.01,Curitiba
+3582,Bruno,18/10/2024,192.93,
+3583,Bruno,2024-08-21,-253.97,São Paulo
+3584,Bruno,2024/01/14,,Rio de Janeiro
+3585,Helena,,450.47,São Paulo
+3586,Daniel,2024/02/17,,Salvador
+3587,Daniel,2024/05/24,-157.82,Salvador
+3588,Daniel,2024-07-22,,
+3589,Daniel,2024-03-04,-361.02,Belo Horizonte
+3590,Ana,2024-08-04,,Salvador
+3591,Fernanda,2024-08-10,-189.11,São Paulo
+3592,Eduardo,2024-09-06,512.18,Salvador
+3593,Daniel,20/07/2024,934.07,Belo Horizonte
+3594,Fernanda,21/08/2024,865.55,
+3595,Gabriel,2024/10/15,,São Paulo
+3596,Carla,01/11/2024,,
+3597,Bruno,,,
+3598,Eduardo,,,Rio de Janeiro
+3599,Carla,,220.6,Belo Horizonte
+3600,Helena,,-115.88,Curitiba
+3601,Helena,05/03/2024,346.66,Belo Horizonte
+3602,Fernanda,2024/04/23,572.53,Salvador
+3603,Eduardo,13/05/2024,388.19,Curitiba
+3604,Ana,2024-10-11,,Salvador
+3605,Helena,2024/10/20,325.01,Salvador
+3606,Carla,2024-07-31,,Belo Horizonte
+3607,Helena,2024/10/23,245.63,Salvador
+3608,Carla,2024/11/04,,Curitiba
+3609,Daniel,16/10/2024,764.86,Curitiba
+3610,Daniel,29/03/2024,-413.87,
+3611,Carla,,-168.37,Belo Horizonte
+3612,Bruno,18/01/2024,70.56,Curitiba
+3613,Fernanda,2024/12/13,243.19,Belo Horizonte
+3614,Eduardo,2024-12-03,,Salvador
+3615,Carla,,-356.68,São Paulo
+3616,Fernanda,,,
+3617,Fernanda,29/09/2024,-497.06,São Paulo
+3618,Carla,,,Salvador
+3619,Daniel,2024/04/03,-439.48,Belo Horizonte
+3620,Carla,21/01/2024,,Rio de Janeiro
+3621,Bruno,2024-09-19,,
+3622,Helena,2024/06/11,,Curitiba
+3623,Bruno,2024-03-13,613.32,Curitiba
+3624,Helena,12/11/2024,-414.36,São Paulo
+3625,Bruno,,,Curitiba
+3626,Gabriel,,-195.07,Belo Horizonte
+3627,Carla,,,Curitiba
+3628,Fernanda,09/09/2024,-168.51,Curitiba
+3629,Helena,,,Rio de Janeiro
+3630,Ana,2024/04/25,,Rio de Janeiro
+3631,Fernanda,2024/04/12,856.29,Belo Horizonte
+3632,Carla,2024-02-05,-448.59,Belo Horizonte
+3633,Eduardo,2024-04-27,-46.5,Rio de Janeiro
+3634,Eduardo,16/04/2024,832.15,Salvador
+3635,Eduardo,06/06/2024,-342.3,Salvador
+3636,Bruno,2024/07/03,282.86,
+3637,Gabriel,2024/10/22,799.53,
+3638,Ana,,,
+3639,Helena,23/12/2024,-60.78,
+3640,Daniel,,,
+3641,Daniel,2024-03-28,,
+3642,Eduardo,2024/06/15,,Rio de Janeiro
+3643,Eduardo,,,Salvador
+3644,Eduardo,,355.05,Rio de Janeiro
+3645,Carla,,201.5,Curitiba
+3646,Gabriel,,-451.91,Salvador
+3647,Gabriel,,,
+3648,Bruno,,326.15,
+3649,Bruno,06/11/2024,,Rio de Janeiro
+3650,Eduardo,12/07/2024,,Belo Horizonte
+3651,Eduardo,2024-11-01,18.81,Belo Horizonte
+3652,Ana,2024/06/22,,Rio de Janeiro
+3653,Helena,,82.14,Rio de Janeiro
+3654,Bruno,12/09/2024,,Curitiba
+3655,Ana,09/02/2024,228.83,Curitiba
+3656,Daniel,2024/10/21,24.87,Salvador
+3657,Daniel,2024-04-17,,Belo Horizonte
+3658,Eduardo,11/09/2024,-488.38,
+3659,Bruno,,-244.91,
+3660,Eduardo,2024-12-18,464.71,São Paulo
+3661,Fernanda,2024-05-29,-156.14,Rio de Janeiro
+3662,Carla,2024-09-07,-131.61,Salvador
+3663,Helena,,-203.3,Salvador
+3664,Gabriel,,,Rio de Janeiro
+3665,Daniel,2024-05-27,-388.61,São Paulo
+3666,Fernanda,03/08/2024,-455.78,São Paulo
+3667,Gabriel,2024/04/13,176.25,Salvador
+3668,Helena,,58.43,Salvador
+3669,Eduardo,,-40.93,Salvador
+3670,Carla,2024-04-09,,Rio de Janeiro
+3671,Bruno,,-397.13,Curitiba
+3672,Daniel,2024/10/08,,São Paulo
+3673,Helena,20/04/2024,-163.05,Curitiba
+3674,Ana,2024/11/18,-222.31,Curitiba
+3675,Daniel,,,Curitiba
+3676,Eduardo,28/10/2024,,São Paulo
+3677,Carla,2024/03/25,225.48,Belo Horizonte
+3678,Carla,06/08/2024,58.98,São Paulo
+3679,Fernanda,,,Curitiba
+3680,Fernanda,2024-08-13,-398.73,
+3681,Gabriel,06/02/2024,,Belo Horizonte
+3682,Carla,2024-08-17,-84.82,São Paulo
+3683,Bruno,2024/08/20,-99.22,
+3684,Gabriel,2024-07-23,146.31,Rio de Janeiro
+3685,Carla,,,Belo Horizonte
+3686,Ana,21/11/2024,,Rio de Janeiro
+3687,Helena,16/03/2024,723.71,Rio de Janeiro
+3688,Gabriel,2024/01/31,,Curitiba
+3689,Eduardo,2024-06-18,-111.94,Belo Horizonte
+3690,Fernanda,02/05/2024,,Belo Horizonte
+3691,Helena,,,Rio de Janeiro
+3692,Eduardo,2024-03-13,168.58,Curitiba
+3693,Ana,2024/09/24,-112.27,Belo Horizonte
+3694,Helena,08/05/2024,-86.51,Curitiba
+3695,Carla,2024/06/19,,São Paulo
+3696,Gabriel,,501.65,São Paulo
+3697,Eduardo,09/10/2024,379.0,
+3698,Bruno,2024/08/30,,Rio de Janeiro
+3699,Helena,09/11/2024,570.45,Curitiba
+3700,Bruno,,,São Paulo
+3701,Daniel,2024-11-17,-205.62,Salvador
+3702,Daniel,2024/01/14,530.78,São Paulo
+3703,Helena,2024/05/20,584.83,Salvador
+3704,Ana,2024-03-22,,
+3705,Daniel,2024-03-06,-304.58,Salvador
+3706,Gabriel,26/09/2024,,Salvador
+3707,Carla,02/08/2024,,
+3708,Bruno,2024-02-14,,Salvador
+3709,Daniel,2024-05-27,,São Paulo
+3710,Daniel,2024-11-25,94.4,Belo Horizonte
+3711,Gabriel,2024-12-14,,Rio de Janeiro
+3712,Fernanda,2024-10-24,,Curitiba
+3713,Fernanda,2024-08-21,,Belo Horizonte
+3714,Eduardo,05/10/2024,,Rio de Janeiro
+3715,Bruno,2024/01/27,712.32,
+3716,Gabriel,,-70.63,São Paulo
+3717,Eduardo,07/07/2024,-476.24,
+3718,Carla,2024-04-21,71.04,Salvador
+3719,Fernanda,2024/07/13,-282.5,Salvador
+3720,Daniel,04/05/2024,645.31,Rio de Janeiro
+3721,Eduardo,2024/10/02,-379.78,São Paulo
+3722,Eduardo,2024-08-06,,Salvador
+3723,Daniel,,-299.34,Curitiba
+3724,Eduardo,2024/06/29,,Salvador
+3725,Ana,,-442.56,Rio de Janeiro
+3726,Daniel,08/11/2024,871.66,Belo Horizonte
+3727,Daniel,2024-01-21,-242.27,Belo Horizonte
+3728,Bruno,2024-11-08,466.71,Salvador
+3729,Ana,2024-04-20,,Salvador
+3730,Carla,2024-06-22,-262.9,
+3731,Eduardo,,123.52,São Paulo
+3732,Gabriel,2024/02/06,,
+3733,Gabriel,2024/04/13,-79.73,Rio de Janeiro
+3734,Gabriel,,-139.88,São Paulo
+3735,Ana,26/05/2024,-494.33,Curitiba
+3736,Bruno,2024/05/01,524.04,Belo Horizonte
+3737,Gabriel,2024/12/11,-327.47,
+3738,Ana,2024/04/13,-403.69,
+3739,Gabriel,2024/09/19,,São Paulo
+3740,Daniel,,,
+3741,Gabriel,18/05/2024,,Rio de Janeiro
+3742,Ana,2024/07/09,,São Paulo
+3743,Daniel,2024-01-20,942.71,Salvador
+3744,Gabriel,,-18.74,Belo Horizonte
+3745,Carla,2024/07/26,677.53,Rio de Janeiro
+3746,Helena,05/02/2024,159.84,
+3747,Fernanda,2024/09/14,652.94,Rio de Janeiro
+3748,Gabriel,,62.11,Salvador
+3749,Daniel,2024-04-28,,Belo Horizonte
+3750,Helena,2024/06/28,829.57,São Paulo
+3751,Bruno,04/04/2024,-18.08,Curitiba
+3752,Eduardo,2024-07-29,572.5,São Paulo
+3753,Daniel,,123.38,Rio de Janeiro
+3754,Eduardo,26/02/2024,521.79,Rio de Janeiro
+3755,Carla,2024-02-01,,São Paulo
+3756,Helena,,-33.82,Rio de Janeiro
+3757,Gabriel,24/04/2024,835.47,Curitiba
+3758,Helena,16/02/2024,-123.25,Belo Horizonte
+3759,Carla,16/07/2024,-146.53,Belo Horizonte
+3760,Eduardo,2024/10/25,255.87,Belo Horizonte
+3761,Carla,2024/12/03,-154.66,Salvador
+3762,Ana,22/11/2024,309.89,São Paulo
+3763,Helena,2024/05/31,,Belo Horizonte
+3764,Helena,,,Curitiba
+3765,Bruno,2024-06-18,-483.48,
+3766,Daniel,,-232.75,Curitiba
+3767,Eduardo,02/08/2024,,
+3768,Eduardo,02/09/2024,,
+3769,Eduardo,,596.8,Belo Horizonte
+3770,Bruno,,-196.67,Belo Horizonte
+3771,Daniel,,-454.55,
+3772,Eduardo,2024-03-30,635.17,São Paulo
+3773,Bruno,26/09/2024,-456.36,São Paulo
+3774,Ana,05/11/2024,792.19,Rio de Janeiro
+3775,Ana,,-40.79,Belo Horizonte
+3776,Bruno,2024/12/26,,São Paulo
+3777,Eduardo,2024-09-09,362.69,São Paulo
+3778,Bruno,2024/09/29,72.21,São Paulo
+3779,Helena,2024/09/27,-216.18,Belo Horizonte
+3780,Daniel,2024-04-07,580.19,Belo Horizonte
+3781,Gabriel,,-360.16,São Paulo
+3782,Helena,2024-12-04,-494.49,Rio de Janeiro
+3783,Eduardo,,626.49,Rio de Janeiro
+3784,Fernanda,2024-02-21,,Rio de Janeiro
+3785,Eduardo,21/05/2024,,São Paulo
+3786,Fernanda,2024/12/14,-103.52,São Paulo
+3787,Ana,2024-05-21,,São Paulo
+3788,Daniel,02/05/2024,-12.67,Rio de Janeiro
+3789,Fernanda,17/03/2024,-377.09,Salvador
+3790,Fernanda,2024-10-10,-436.63,São Paulo
+3791,Carla,2024/12/25,,Salvador
+3792,Carla,2024-08-06,491.76,São Paulo
+3793,Gabriel,,145.35,Curitiba
+3794,Helena,12/09/2024,-472.2,Salvador
+3795,Eduardo,28/07/2024,,Rio de Janeiro
+3796,Carla,2024/06/11,-37.62,São Paulo
+3797,Gabriel,,,São Paulo
+3798,Eduardo,,,
+3799,Gabriel,2024-10-29,-263.2,Belo Horizonte
+3800,Bruno,,-186.82,Salvador
+3801,Carla,2024/03/27,,
+3802,Helena,2024/08/24,,São Paulo
+3803,Eduardo,2024/10/05,,São Paulo
+3804,Eduardo,,-290.54,Salvador
+3805,Helena,28/01/2024,-102.32,Salvador
+3806,Fernanda,31/05/2024,960.35,Rio de Janeiro
+3807,Bruno,2024-07-18,-267.59,Belo Horizonte
+3808,Daniel,,-494.88,Curitiba
+3809,Helena,2024/12/13,659.23,Rio de Janeiro
+3810,Gabriel,2024/12/21,-162.3,Belo Horizonte
+3811,Eduardo,,272.06,Rio de Janeiro
+3812,Eduardo,2024-08-18,53.22,
+3813,Carla,2024/07/12,,Belo Horizonte
+3814,Fernanda,25/06/2024,521.48,São Paulo
+3815,Bruno,2024/09/25,-253.59,Salvador
+3816,Gabriel,,-418.63,Rio de Janeiro
+3817,Fernanda,,-280.49,Rio de Janeiro
+3818,Helena,,112.24,São Paulo
+3819,Daniel,2024-05-03,823.09,Belo Horizonte
+3820,Gabriel,17/08/2024,,Curitiba
+3821,Ana,23/05/2024,,Salvador
+3822,Daniel,2024-12-27,,Curitiba
+3823,Fernanda,,-496.19,Curitiba
+3824,Helena,09/06/2024,639.55,Rio de Janeiro
+3825,Helena,08/05/2024,-142.37,Curitiba
+3826,Carla,2024/11/24,,São Paulo
+3827,Carla,14/12/2024,540.46,Salvador
+3828,Bruno,23/01/2024,450.85,Belo Horizonte
+3829,Ana,2024/01/16,-462.63,Salvador
+3830,Eduardo,17/03/2024,,Rio de Janeiro
+3831,Bruno,02/01/2024,-10.39,Curitiba
+3832,Helena,2024/12/02,250.34,Curitiba
+3833,Bruno,03/12/2024,397.69,Belo Horizonte
+3834,Daniel,19/10/2024,798.26,São Paulo
+3835,Fernanda,03/08/2024,,Salvador
+3836,Fernanda,2024/02/16,,Curitiba
+3837,Helena,,437.67,Rio de Janeiro
+3838,Gabriel,2024-04-09,921.46,São Paulo
+3839,Carla,2024-11-06,-43.76,Curitiba
+3840,Ana,2024/12/08,,Belo Horizonte
+3841,Carla,2024-05-20,-489.3,Belo Horizonte
+3842,Gabriel,2024/09/25,673.09,Curitiba
+3843,Fernanda,2024-06-02,576.39,Belo Horizonte
+3844,Gabriel,,,Salvador
+3845,Helena,2024/10/05,-360.95,
+3846,Gabriel,23/04/2024,-310.72,São Paulo
+3847,Helena,21/08/2024,,Rio de Janeiro
+3848,Daniel,2024-03-31,896.37,Rio de Janeiro
+3849,Ana,2024/04/11,179.2,Belo Horizonte
+3850,Helena,15/01/2024,,
+3851,Daniel,,-497.35,Rio de Janeiro
+3852,Carla,2024/08/19,,
+3853,Ana,,838.35,Belo Horizonte
+3854,Helena,2024-06-21,-162.96,
+3855,Daniel,2024-12-24,-287.08,Salvador
+3856,Carla,2024/05/20,,Belo Horizonte
+3857,Bruno,2024/08/03,,
+3858,Helena,2024-12-16,638.98,Rio de Janeiro
+3859,Ana,09/09/2024,-335.77,Salvador
+3860,Ana,,,São Paulo
+3861,Gabriel,2024-12-16,-177.05,Salvador
+3862,Daniel,,-68.0,Curitiba
+3863,Gabriel,2024-08-08,-87.93,
+3864,Helena,15/11/2024,734.82,Rio de Janeiro
+3865,Gabriel,2024/08/16,565.46,São Paulo
+3866,Daniel,2024-11-12,556.71,Rio de Janeiro
+3867,Ana,2024-09-25,,
+3868,Ana,19/09/2024,,Rio de Janeiro
+3869,Helena,2024/08/01,,Belo Horizonte
+3870,Fernanda,05/04/2024,346.22,São Paulo
+3871,Carla,,435.72,
+3872,Carla,13/07/2024,711.72,Rio de Janeiro
+3873,Daniel,,-175.1,
+3874,Fernanda,2024-01-19,-466.5,
+3875,Gabriel,2024/04/05,-451.58,São Paulo
+3876,Bruno,24/01/2024,,Belo Horizonte
+3877,Helena,2024/12/17,,São Paulo
+3878,Fernanda,2024/11/10,,Rio de Janeiro
+3879,Ana,,,Curitiba
+3880,Carla,2024/01/24,-96.8,
+3881,Bruno,02/11/2024,,Belo Horizonte
+3882,Carla,14/02/2024,-466.36,Salvador
+3883,Daniel,,684.42,Rio de Janeiro
+3884,Carla,2024-08-01,-395.04,Rio de Janeiro
+3885,Eduardo,14/09/2024,,Rio de Janeiro
+3886,Daniel,2024-02-05,586.0,São Paulo
+3887,Eduardo,2024-01-12,,São Paulo
+3888,Eduardo,2024/01/17,408.87,Belo Horizonte
+3889,Daniel,,,
+3890,Bruno,02/05/2024,-460.37,Salvador
+3891,Eduardo,,-81.85,São Paulo
+3892,Helena,15/03/2024,,São Paulo
+3893,Helena,2024/11/19,-216.83,Rio de Janeiro
+3894,Ana,2024-09-06,-190.99,Belo Horizonte
+3895,Gabriel,2024/04/05,914.24,Rio de Janeiro
+3896,Eduardo,2024/06/17,247.44,
+3897,Eduardo,06/09/2024,464.58,Salvador
+3898,Ana,19/11/2024,-272.98,Belo Horizonte
+3899,Bruno,2024-10-20,,Salvador
+3900,Eduardo,25/03/2024,-170.33,São Paulo
+3901,Daniel,,148.09,São Paulo
+3902,Carla,07/02/2024,578.37,
+3903,Bruno,01/04/2024,355.31,Curitiba
+3904,Bruno,04/07/2024,748.7,Salvador
+3905,Helena,,-15.06,Salvador
+3906,Fernanda,2024/11/13,-80.5,Curitiba
+3907,Daniel,09/09/2024,,Belo Horizonte
+3908,Helena,05/12/2024,-95.91,São Paulo
+3909,Daniel,2024-12-30,160.2,Curitiba
+3910,Carla,2024/05/31,,
+3911,Eduardo,2024-07-29,577.13,
+3912,Bruno,2024-07-13,,Curitiba
+3913,Fernanda,,204.47,Belo Horizonte
+3914,Gabriel,,-226.96,Curitiba
+3915,Fernanda,2024/01/30,,Rio de Janeiro
+3916,Eduardo,05/07/2024,161.02,Salvador
+3917,Daniel,,-334.94,São Paulo
+3918,Fernanda,21/04/2024,-155.49,Rio de Janeiro
+3919,Ana,18/02/2024,674.14,
+3920,Bruno,22/05/2024,-456.0,Rio de Janeiro
+3921,Helena,2024-07-28,-63.34,Salvador
+3922,Fernanda,,,
+3923,Carla,2024/04/14,-153.76,Salvador
+3924,Gabriel,2024-09-08,,São Paulo
+3925,Gabriel,2024/04/19,432.04,Curitiba
+3926,Eduardo,2024/10/13,56.09,Curitiba
+3927,Ana,,,São Paulo
+3928,Ana,2024/08/30,,Belo Horizonte
+3929,Daniel,,,São Paulo
+3930,Bruno,,-370.9,Salvador
+3931,Ana,2024/02/06,-210.29,
+3932,Ana,09/02/2024,-317.23,Belo Horizonte
+3933,Helena,2024/11/06,-146.59,Salvador
+3934,Eduardo,2024/07/13,-420.56,Rio de Janeiro
+3935,Fernanda,,271.72,Belo Horizonte
+3936,Ana,2024-07-16,-475.99,Rio de Janeiro
+3937,Fernanda,2024/10/17,,São Paulo
+3938,Fernanda,2024/12/30,931.87,Salvador
+3939,Eduardo,2024/01/12,,
+3940,Carla,2024-03-28,392.81,
+3941,Ana,19/04/2024,-357.43,
+3942,Eduardo,,275.06,
+3943,Ana,03/10/2024,886.34,Salvador
+3944,Bruno,,,
+3945,Gabriel,,,
+3946,Carla,2024/08/17,948.52,Curitiba
+3947,Fernanda,,815.73,Salvador
+3948,Gabriel,2024-11-13,20.6,Curitiba
+3949,Bruno,23/07/2024,878.38,Belo Horizonte
+3950,Gabriel,2024-08-16,,Curitiba
+3951,Fernanda,2024-09-10,74.72,Curitiba
+3952,Daniel,,677.39,São Paulo
+3953,Daniel,2024/11/19,-81.18,
+3954,Daniel,,617.9,Salvador
+3955,Fernanda,21/04/2024,623.62,Salvador
+3956,Eduardo,15/11/2024,,Salvador
+3957,Gabriel,2024/08/29,,
+3958,Helena,2024-07-06,-54.69,Salvador
+3959,Eduardo,2024/05/08,642.96,Rio de Janeiro
+3960,Daniel,2024/12/17,889.32,Salvador
+3961,Ana,,614.75,Salvador
+3962,Eduardo,2024/07/26,889.76,
+3963,Ana,04/10/2024,-318.58,São Paulo
+3964,Fernanda,2024/09/02,,Belo Horizonte
+3965,Eduardo,2024/11/16,807.17,São Paulo
+3966,Carla,09/04/2024,,
+3967,Eduardo,,-447.08,Salvador
+3968,Carla,2024/08/02,,Salvador
+3969,Ana,06/09/2024,-82.52,Salvador
+3970,Eduardo,18/10/2024,684.97,Curitiba
+3971,Fernanda,2024-02-14,46.15,
+3972,Eduardo,2024-12-14,892.0,
+3973,Fernanda,2024/01/26,-85.72,Rio de Janeiro
+3974,Eduardo,2024-01-30,542.42,Belo Horizonte
+3975,Bruno,30/09/2024,-162.01,Curitiba
+3976,Ana,2024/09/14,252.78,Rio de Janeiro
+3977,Eduardo,2024-12-03,,Rio de Janeiro
+3978,Bruno,05/05/2024,17.99,
+3979,Carla,2024/02/24,-46.72,São Paulo
+3980,Helena,27/09/2024,939.13,São Paulo
+3981,Daniel,2024-08-01,-387.21,Belo Horizonte
+3982,Gabriel,20/12/2024,37.23,Rio de Janeiro
+3983,Gabriel,2024/03/13,-144.72,Curitiba
+3984,Helena,2024-02-12,,Belo Horizonte
+3985,Helena,2024/03/20,192.93,
+3986,Gabriel,31/03/2024,377.53,Curitiba
+3987,Helena,2024-08-06,-43.66,Belo Horizonte
+3988,Carla,2024-09-25,156.6,Belo Horizonte
+3989,Ana,,,São Paulo
+3990,Carla,2024-03-25,,São Paulo
+3991,Carla,30/07/2024,,
+3992,Daniel,,681.65,São Paulo
+3993,Daniel,19/04/2024,-329.93,
+3994,Helena,,782.14,São Paulo
+3995,Daniel,2024-12-07,,Curitiba
+3996,Carla,29/04/2024,-192.62,Rio de Janeiro
+3997,Helena,,-438.06,Rio de Janeiro
+3998,Fernanda,09/06/2024,104.74,Salvador
+3999,Fernanda,,82.25,Curitiba
+4000,Daniel,2024/11/23,,Rio de Janeiro
+4001,Eduardo,2024/04/13,-155.32,
+4002,Daniel,2024/09/21,532.44,Rio de Janeiro
+4003,Gabriel,2024-01-23,525.33,São Paulo
+4004,Gabriel,2024/01/17,761.35,Salvador
+4005,Fernanda,2024-09-22,722.88,Curitiba
+4006,Gabriel,2024-05-15,-454.05,Curitiba
+4007,Eduardo,19/10/2024,205.08,
+4008,Helena,2024-03-15,-454.73,Rio de Janeiro
+4009,Helena,,-352.97,Rio de Janeiro
+4010,Eduardo,2024-06-16,366.9,Belo Horizonte
+4011,Carla,2024-03-27,741.3,
+4012,Helena,2024/03/29,-235.99,Salvador
+4013,Ana,02/11/2024,50.18,
+4014,Helena,31/03/2024,212.24,Belo Horizonte
+4015,Carla,2024/01/23,568.25,Salvador
+4016,Helena,2024-11-24,-411.66,Rio de Janeiro
+4017,Bruno,2024/01/02,-399.83,São Paulo
+4018,Carla,20/12/2024,,
+4019,Ana,,,Curitiba
+4020,Eduardo,2024-12-11,,São Paulo
+4021,Fernanda,,-285.98,Salvador
+4022,Bruno,,812.46,Rio de Janeiro
+4023,Carla,13/11/2024,,Rio de Janeiro
+4024,Helena,2024/03/25,,Salvador
+4025,Fernanda,22/01/2024,167.5,São Paulo
+4026,Carla,,,Salvador
+4027,Carla,2024/03/28,,Salvador
+4028,Gabriel,2024/09/10,-65.62,Belo Horizonte
+4029,Daniel,,,Curitiba
+4030,Daniel,16/07/2024,574.6,Curitiba
+4031,Eduardo,2024-10-13,-282.02,Rio de Janeiro
+4032,Eduardo,2024-02-20,,Belo Horizonte
+4033,Daniel,,793.71,Belo Horizonte
+4034,Daniel,,,Belo Horizonte
+4035,Daniel,04/05/2024,614.12,São Paulo
+4036,Eduardo,10/12/2024,,Curitiba
+4037,Bruno,2024-08-01,513.36,Salvador
+4038,Fernanda,2024/02/19,,
+4039,Carla,2024-11-21,-471.12,Belo Horizonte
+4040,Ana,2024/04/16,-443.97,
+4041,Helena,17/03/2024,,Rio de Janeiro
+4042,Helena,,551.1,São Paulo
+4043,Carla,13/03/2024,-148.23,Belo Horizonte
+4044,Gabriel,2024/11/05,,
+4045,Ana,2024/08/04,,São Paulo
+4046,Ana,,211.78,Curitiba
+4047,Fernanda,,,Belo Horizonte
+4048,Ana,2024/11/22,,São Paulo
+4049,Ana,2024/03/08,,São Paulo
+4050,Helena,,-447.08,São Paulo
+4051,Daniel,2024-06-10,182.6,Salvador
+4052,Fernanda,2024/06/24,,São Paulo
+4053,Daniel,2024-10-01,100.76,Rio de Janeiro
+4054,Eduardo,,253.92,Salvador
+4055,Ana,02/05/2024,881.72,Belo Horizonte
+4056,Gabriel,,,Curitiba
+4057,Daniel,2024-04-10,223.88,Curitiba
+4058,Carla,,-385.04,Belo Horizonte
+4059,Eduardo,25/12/2024,373.34,Belo Horizonte
+4060,Fernanda,16/10/2024,-320.14,São Paulo
+4061,Fernanda,,,Salvador
+4062,Gabriel,,-132.37,
+4063,Fernanda,10/08/2024,-293.73,Belo Horizonte
+4064,Ana,2024-12-05,,Curitiba
+4065,Helena,2024/10/23,527.48,Salvador
+4066,Carla,2024/01/01,379.2,Salvador
+4067,Bruno,20/05/2024,614.98,Belo Horizonte
+4068,Gabriel,2024-04-25,-388.41,
+4069,Carla,05/07/2024,,Belo Horizonte
+4070,Fernanda,2024/02/26,-161.06,
+4071,Fernanda,2024/01/11,467.14,
+4072,Bruno,21/09/2024,,Belo Horizonte
+4073,Helena,2024-06-19,850.94,São Paulo
+4074,Ana,2024-04-13,825.6,
+4075,Gabriel,03/05/2024,-29.43,Curitiba
+4076,Eduardo,2024-08-02,,Rio de Janeiro
+4077,Daniel,,,Rio de Janeiro
+4078,Bruno,2024-07-26,298.49,São Paulo
+4079,Carla,06/09/2024,,Rio de Janeiro
+4080,Fernanda,23/01/2024,-222.24,São Paulo
+4081,Fernanda,08/07/2024,182.8,Belo Horizonte
+4082,Carla,2024/08/31,-357.95,Salvador
+4083,Fernanda,14/03/2024,-154.41,Salvador
+4084,Eduardo,23/12/2024,648.71,Curitiba
+4085,Gabriel,2024-07-24,-312.63,Belo Horizonte
+4086,Bruno,,-73.46,Salvador
+4087,Daniel,21/10/2024,465.78,Belo Horizonte
+4088,Ana,20/10/2024,-185.3,São Paulo
+4089,Daniel,07/01/2024,-185.33,São Paulo
+4090,Fernanda,03/08/2024,676.88,Curitiba
+4091,Bruno,2024/10/10,-243.39,São Paulo
+4092,Eduardo,2024/04/11,434.66,Salvador
+4093,Ana,2024/04/04,301.88,Curitiba
+4094,Daniel,23/01/2024,,São Paulo
+4095,Bruno,06/10/2024,552.98,São Paulo
+4096,Gabriel,,-297.35,Belo Horizonte
+4097,Helena,2024/03/28,-173.01,São Paulo
+4098,Daniel,14/03/2024,288.75,
+4099,Ana,2024-12-13,-351.42,Salvador
+4100,Ana,,-240.11,Belo Horizonte
+4101,Daniel,2024-12-03,,Curitiba
+4102,Fernanda,,337.38,Curitiba
+4103,Carla,2024/12/13,,Rio de Janeiro
+4104,Bruno,2024/10/07,,Curitiba
+4105,Bruno,2024-05-19,,
+4106,Ana,06/07/2024,31.37,Rio de Janeiro
+4107,Fernanda,2024/06/19,-107.64,Salvador
+4108,Eduardo,2024/01/04,657.43,
+4109,Daniel,2024/07/22,,Curitiba
+4110,Carla,2024/05/30,209.55,Curitiba
+4111,Ana,2024-11-16,,Belo Horizonte
+4112,Helena,03/12/2024,914.04,São Paulo
+4113,Carla,20/06/2024,,Salvador
+4114,Helena,2024/02/22,925.45,Belo Horizonte
+4115,Bruno,,467.51,Rio de Janeiro
+4116,Carla,,,São Paulo
+4117,Fernanda,2024/07/16,-225.78,São Paulo
+4118,Fernanda,,857.83,Salvador
+4119,Gabriel,2024/02/17,728.73,Rio de Janeiro
+4120,Helena,2024-05-05,688.28,Salvador
+4121,Fernanda,2024-05-12,841.39,Rio de Janeiro
+4122,Gabriel,04/12/2024,-400.23,Rio de Janeiro
+4123,Ana,2024-10-09,-13.23,São Paulo
+4124,Bruno,2024/02/08,,Curitiba
+4125,Bruno,,-435.77,Curitiba
+4126,Eduardo,2024-12-31,,Curitiba
+4127,Ana,2024/08/14,,Rio de Janeiro
+4128,Fernanda,2024/09/17,-80.04,
+4129,Helena,,491.29,Salvador
+4130,Bruno,,-18.03,São Paulo
+4131,Carla,2024/05/07,,Belo Horizonte
+4132,Daniel,,990.16,Salvador
+4133,Fernanda,,-154.13,
+4134,Fernanda,2024/02/19,-435.72,São Paulo
+4135,Helena,,142.55,
+4136,Fernanda,2024/06/26,,
+4137,Fernanda,2024/05/12,,Curitiba
+4138,Fernanda,25/11/2024,-19.08,Rio de Janeiro
+4139,Ana,2024-06-06,624.69,Rio de Janeiro
+4140,Carla,2024/04/01,-403.28,Curitiba
+4141,Bruno,,750.82,
+4142,Ana,20/01/2024,,Belo Horizonte
+4143,Gabriel,28/03/2024,-88.02,Belo Horizonte
+4144,Daniel,,250.43,Curitiba
+4145,Helena,2024/11/19,178.28,Salvador
+4146,Helena,2024-07-13,,São Paulo
+4147,Bruno,2024/01/03,811.61,Salvador
+4148,Fernanda,,,Curitiba
+4149,Gabriel,,927.13,Rio de Janeiro
+4150,Daniel,2024/05/30,-75.56,São Paulo
+4151,Ana,2024/06/10,616.15,Belo Horizonte
+4152,Eduardo,,-382.55,Rio de Janeiro
+4153,Carla,2024-03-24,571.64,
+4154,Ana,2024/10/24,-297.43,Belo Horizonte
+4155,Carla,,,Rio de Janeiro
+4156,Daniel,2024/05/02,,
+4157,Helena,2024-12-18,-109.91,Rio de Janeiro
+4158,Fernanda,2024-01-20,683.37,Rio de Janeiro
+4159,Fernanda,2024/07/08,-225.85,Rio de Janeiro
+4160,Carla,2024-06-04,,São Paulo
+4161,Carla,,-206.61,Salvador
+4162,Eduardo,17/06/2024,247.6,Rio de Janeiro
+4163,Daniel,06/01/2024,483.43,Curitiba
+4164,Bruno,2024/05/26,,Rio de Janeiro
+4165,Carla,2024-12-21,284.82,Salvador
+4166,Fernanda,2024-09-07,-219.84,São Paulo
+4167,Carla,2024/11/21,-95.25,Curitiba
+4168,Gabriel,2024/10/02,,Salvador
+4169,Daniel,15/05/2024,,
+4170,Carla,2024-05-29,-266.63,Rio de Janeiro
+4171,Carla,16/11/2024,89.9,Belo Horizonte
+4172,Eduardo,19/08/2024,521.73,Curitiba
+4173,Eduardo,2024/05/12,-171.97,Rio de Janeiro
+4174,Eduardo,,876.01,
+4175,Carla,2024/02/24,596.83,Belo Horizonte
+4176,Carla,,,São Paulo
+4177,Fernanda,2024-04-03,205.5,São Paulo
+4178,Fernanda,01/05/2024,-293.37,
+4179,Bruno,2024/02/09,913.42,Curitiba
+4180,Daniel,2024/08/12,-367.83,Rio de Janeiro
+4181,Daniel,07/07/2024,774.18,Belo Horizonte
+4182,Gabriel,06/07/2024,950.31,
+4183,Ana,2024/04/08,659.25,Salvador
+4184,Eduardo,17/02/2024,603.59,Belo Horizonte
+4185,Fernanda,2024/08/30,-63.14,Belo Horizonte
+4186,Gabriel,,,Curitiba
+4187,Daniel,29/03/2024,,São Paulo
+4188,Carla,05/01/2024,,São Paulo
+4189,Fernanda,16/06/2024,,Rio de Janeiro
+4190,Daniel,2024/06/07,110.81,São Paulo
+4191,Gabriel,2024-10-17,532.75,Rio de Janeiro
+4192,Carla,,634.07,
+4193,Daniel,,952.1,Curitiba
+4194,Helena,,,São Paulo
+4195,Gabriel,2024-12-23,-425.18,Curitiba
+4196,Bruno,25/03/2024,,Belo Horizonte
+4197,Bruno,2024/06/29,-99.34,São Paulo
+4198,Carla,,,Rio de Janeiro
+4199,Daniel,2024-02-23,189.19,Curitiba
+4200,Fernanda,2024-02-28,601.4,São Paulo
+4201,Eduardo,14/06/2024,413.76,Belo Horizonte
+4202,Gabriel,2024/05/16,,Curitiba
+4203,Bruno,2024-10-11,70.12,Curitiba
+4204,Fernanda,2024-09-24,,Rio de Janeiro
+4205,Carla,09/07/2024,690.74,
+4206,Carla,,744.43,Curitiba
+4207,Helena,09/08/2024,,Belo Horizonte
+4208,Eduardo,19/07/2024,,Salvador
+4209,Carla,,,Salvador
+4210,Fernanda,04/11/2024,-414.66,
+4211,Carla,,559.49,Curitiba
+4212,Gabriel,,301.91,Curitiba
+4213,Eduardo,2024-11-02,857.9,Curitiba
+4214,Bruno,2024-05-30,,Belo Horizonte
+4215,Carla,,906.6,São Paulo
+4216,Bruno,17/12/2024,-96.19,Salvador
+4217,Daniel,2024-09-15,,Belo Horizonte
+4218,Daniel,07/06/2024,,Rio de Janeiro
+4219,Eduardo,2024/10/18,-405.06,Salvador
+4220,Carla,06/06/2024,-216.11,Belo Horizonte
+4221,Gabriel,,,
+4222,Carla,2024/06/16,,Rio de Janeiro
+4223,Gabriel,2024-09-08,757.87,Belo Horizonte
+4224,Daniel,07/06/2024,337.16,Salvador
+4225,Daniel,2024-03-10,-241.41,
+4226,Gabriel,,-313.0,Belo Horizonte
+4227,Gabriel,02/07/2024,,Rio de Janeiro
+4228,Bruno,2024/07/29,,Belo Horizonte
+4229,Daniel,,,São Paulo
+4230,Helena,2024/03/17,364.09,São Paulo
+4231,Daniel,2024/12/06,,São Paulo
+4232,Carla,2024-09-21,,Salvador
+4233,Gabriel,2024-05-01,58.47,Rio de Janeiro
+4234,Eduardo,2024/04/14,-153.55,Belo Horizonte
+4235,Eduardo,2024/01/10,-230.31,Belo Horizonte
+4236,Fernanda,2024-05-08,,Curitiba
+4237,Gabriel,2024/10/01,,Rio de Janeiro
+4238,Helena,2024-09-15,,Salvador
+4239,Fernanda,2024-05-23,-384.84,Salvador
+4240,Ana,,388.3,São Paulo
+4241,Eduardo,26/09/2024,-451.46,Rio de Janeiro
+4242,Bruno,,,Curitiba
+4243,Daniel,05/12/2024,382.27,Curitiba
+4244,Helena,2024/06/11,-83.23,
+4245,Eduardo,2024-07-18,532.33,São Paulo
+4246,Ana,2024/07/02,77.33,Belo Horizonte
+4247,Ana,15/11/2024,,São Paulo
+4248,Carla,2024/06/07,215.46,
+4249,Helena,,-108.87,Rio de Janeiro
+4250,Gabriel,,-362.4,Salvador
+4251,Gabriel,2024/01/09,-51.87,São Paulo
+4252,Carla,09/02/2024,,São Paulo
+4253,Ana,2024/11/04,174.86,Belo Horizonte
+4254,Ana,,26.63,Belo Horizonte
+4255,Ana,05/02/2024,767.5,Salvador
+4256,Ana,01/01/2024,250.99,Belo Horizonte
+4257,Daniel,,,São Paulo
+4258,Carla,,495.77,
+4259,Fernanda,2024-07-09,,Curitiba
+4260,Fernanda,2024/07/14,-186.88,São Paulo
+4261,Bruno,2024-01-29,712.98,São Paulo
+4262,Ana,2024/10/25,,Curitiba
+4263,Gabriel,2024-09-25,,Rio de Janeiro
+4264,Bruno,04/09/2024,,Curitiba
+4265,Daniel,13/04/2024,-341.37,Belo Horizonte
+4266,Helena,2024-02-28,,São Paulo
+4267,Gabriel,2024-11-10,,Rio de Janeiro
+4268,Daniel,19/01/2024,,Belo Horizonte
+4269,Bruno,,,Curitiba
+4270,Daniel,24/03/2024,322.75,Rio de Janeiro
+4271,Ana,,30.65,São Paulo
+4272,Ana,2024-02-02,-428.25,Salvador
+4273,Ana,21/10/2024,134.87,Salvador
+4274,Helena,15/01/2024,503.44,Salvador
+4275,Fernanda,2024/11/11,883.33,Rio de Janeiro
+4276,Ana,,487.97,São Paulo
+4277,Gabriel,2024-10-15,128.3,São Paulo
+4278,Ana,2024/02/03,-37.45,São Paulo
+4279,Fernanda,13/01/2024,-109.94,Belo Horizonte
+4280,Ana,2024/03/29,-330.76,Curitiba
+4281,Helena,,414.43,Belo Horizonte
+4282,Fernanda,01/05/2024,360.28,Belo Horizonte
+4283,Ana,2024/11/11,,
+4284,Ana,,-403.59,Belo Horizonte
+4285,Daniel,29/02/2024,,Belo Horizonte
+4286,Gabriel,,-174.14,Rio de Janeiro
+4287,Fernanda,23/07/2024,-355.31,Salvador
+4288,Fernanda,,,
+4289,Daniel,2024-03-13,,São Paulo
+4290,Fernanda,12/01/2024,-352.42,
+4291,Helena,,-46.69,Rio de Janeiro
+4292,Daniel,2024/12/10,198.26,São Paulo
+4293,Ana,25/02/2024,,Curitiba
+4294,Gabriel,,,
+4295,Helena,2024/05/06,,São Paulo
+4296,Carla,2024/08/12,,Belo Horizonte
+4297,Gabriel,,192.47,Belo Horizonte
+4298,Helena,2024-11-18,-373.03,Salvador
+4299,Daniel,2024/09/21,,Curitiba
+4300,Gabriel,2024/04/07,-56.22,
+4301,Helena,,-19.38,Salvador
+4302,Fernanda,2024-06-29,-349.23,Salvador
+4303,Eduardo,2024-06-13,,Curitiba
+4304,Helena,2024-07-13,-89.81,
+4305,Eduardo,2024-10-07,,Curitiba
+4306,Ana,18/05/2024,,Curitiba
+4307,Daniel,2024-12-16,,Rio de Janeiro
+4308,Carla,2024-05-04,,Belo Horizonte
+4309,Helena,2024/04/08,117.29,
+4310,Helena,,508.35,Rio de Janeiro
+4311,Ana,24/02/2024,-428.75,Salvador
+4312,Bruno,,-319.68,Salvador
+4313,Fernanda,2024/06/30,322.5,Curitiba
+4314,Gabriel,26/02/2024,239.79,
+4315,Carla,2024/12/30,,Belo Horizonte
+4316,Helena,20/09/2024,,Salvador
+4317,Daniel,,-408.92,Curitiba
+4318,Daniel,,-300.4,Rio de Janeiro
+4319,Daniel,2024-10-24,,Belo Horizonte
+4320,Carla,2024-09-02,251.49,Curitiba
+4321,Carla,01/07/2024,,
+4322,Gabriel,,-197.95,São Paulo
+4323,Ana,2024-01-24,,Belo Horizonte
+4324,Carla,2024-10-07,-104.07,Curitiba
+4325,Eduardo,2024/01/16,-117.38,Rio de Janeiro
+4326,Bruno,2024/10/17,616.28,Belo Horizonte
+4327,Helena,2024/10/31,570.84,Belo Horizonte
+4328,Helena,2024-11-30,-53.49,Rio de Janeiro
+4329,Eduardo,2024-09-30,,São Paulo
+4330,Daniel,19/04/2024,856.17,Belo Horizonte
+4331,Gabriel,,-412.33,Salvador
+4332,Bruno,,-352.83,Belo Horizonte
+4333,Bruno,2024/02/10,304.0,São Paulo
+4334,Gabriel,2024-05-20,-256.58,
+4335,Eduardo,12/09/2024,-462.53,Rio de Janeiro
+4336,Ana,2024-10-22,-310.34,Salvador
+4337,Helena,04/04/2024,-441.44,Rio de Janeiro
+4338,Daniel,27/07/2024,-20.32,Curitiba
+4339,Daniel,2024-10-20,-363.05,Belo Horizonte
+4340,Carla,19/05/2024,99.52,Salvador
+4341,Helena,,446.25,São Paulo
+4342,Carla,03/10/2024,-66.43,Rio de Janeiro
+4343,Daniel,14/01/2024,349.1,Salvador
+4344,Fernanda,2024/07/04,,Curitiba
+4345,Gabriel,,-251.29,Rio de Janeiro
+4346,Carla,2024/11/15,109.62,Rio de Janeiro
+4347,Bruno,,-446.45,Rio de Janeiro
+4348,Daniel,2024/11/25,348.54,São Paulo
+4349,Eduardo,2024-12-22,,Belo Horizonte
+4350,Fernanda,,-146.4,Salvador
+4351,Eduardo,2024/08/31,-167.17,Curitiba
+4352,Daniel,2024/11/17,-233.17,Salvador
+4353,Ana,2024-02-03,312.27,Rio de Janeiro
+4354,Daniel,2024-12-09,,São Paulo
+4355,Bruno,05/11/2024,901.58,Belo Horizonte
+4356,Ana,27/08/2024,-430.7,Curitiba
+4357,Ana,17/06/2024,856.41,
+4358,Bruno,23/06/2024,444.76,
+4359,Ana,12/06/2024,-53.83,
+4360,Gabriel,,384.91,Curitiba
+4361,Eduardo,03/05/2024,-233.22,Salvador
+4362,Carla,15/05/2024,368.23,Curitiba
+4363,Eduardo,,,Salvador
+4364,Eduardo,2024/11/23,721.03,Belo Horizonte
+4365,Bruno,2024/02/28,,
+4366,Helena,2024-04-30,769.53,Belo Horizonte
+4367,Carla,01/08/2024,,Salvador
+4368,Helena,2024-11-26,121.92,Belo Horizonte
+4369,Eduardo,2024-10-23,,Rio de Janeiro
+4370,Fernanda,2024-11-15,-163.6,Belo Horizonte
+4371,Eduardo,2024-02-18,,
+4372,Eduardo,,-190.6,Salvador
+4373,Eduardo,20/06/2024,391.09,Salvador
+4374,Ana,,-124.88,Belo Horizonte
+4375,Bruno,08/10/2024,,Belo Horizonte
+4376,Ana,2024-05-02,180.9,São Paulo
+4377,Gabriel,07/04/2024,-11.16,Belo Horizonte
+4378,Bruno,2024-02-23,-349.41,Rio de Janeiro
+4379,Helena,2024-03-16,744.99,Curitiba
+4380,Fernanda,,,Curitiba
+4381,Carla,,-174.64,São Paulo
+4382,Ana,2024-06-12,874.97,São Paulo
+4383,Bruno,2024/10/17,-276.86,
+4384,Gabriel,,,Belo Horizonte
+4385,Fernanda,2024/05/12,,Salvador
+4386,Ana,,-63.45,Curitiba
+4387,Ana,2024/04/02,-133.62,Salvador
+4388,Helena,27/06/2024,-266.81,Belo Horizonte
+4389,Bruno,2024/09/27,,Rio de Janeiro
+4390,Ana,2024/05/03,-213.45,Curitiba
+4391,Eduardo,2024-12-04,899.64,Belo Horizonte
+4392,Gabriel,2024-10-24,-360.83,Salvador
+4393,Ana,,236.83,Rio de Janeiro
+4394,Ana,2024-03-03,44.33,Rio de Janeiro
+4395,Carla,2024-05-26,-374.3,Rio de Janeiro
+4396,Helena,,266.58,Belo Horizonte
+4397,Ana,05/05/2024,905.65,Belo Horizonte
+4398,Daniel,2024/03/06,,Salvador
+4399,Bruno,2024/05/11,-24.15,Belo Horizonte
+4400,Eduardo,,190.85,Curitiba
+4401,Fernanda,2024-08-15,-427.84,Rio de Janeiro
+4402,Ana,2024/09/23,732.67,Curitiba
+4403,Gabriel,2024/04/26,-299.28,São Paulo
+4404,Helena,2024-07-21,398.89,São Paulo
+4405,Bruno,2024/07/26,,Belo Horizonte
+4406,Gabriel,,,Curitiba
+4407,Bruno,,-104.03,São Paulo
+4408,Bruno,23/03/2024,,Curitiba
+4409,Daniel,2024/03/16,,São Paulo
+4410,Gabriel,03/02/2024,,Curitiba
+4411,Gabriel,,-334.02,São Paulo
+4412,Helena,,,Belo Horizonte
+4413,Gabriel,,-52.64,São Paulo
+4414,Helena,2024/09/07,-172.12,
+4415,Helena,,324.67,Rio de Janeiro
+4416,Helena,,539.57,Belo Horizonte
+4417,Ana,2024/10/22,,Curitiba
+4418,Bruno,,,Rio de Janeiro
+4419,Gabriel,,,Belo Horizonte
+4420,Carla,2024/12/25,-453.79,Curitiba
+4421,Eduardo,2024-03-03,,
+4422,Ana,27/05/2024,-313.27,Belo Horizonte
+4423,Daniel,2024-01-23,454.41,Curitiba
+4424,Daniel,,151.89,Belo Horizonte
+4425,Gabriel,,-195.62,
+4426,Gabriel,2024-08-31,924.72,
+4427,Daniel,15/05/2024,579.93,Belo Horizonte
+4428,Gabriel,,307.97,Belo Horizonte
+4429,Eduardo,2024-02-21,-85.48,
+4430,Helena,2024/06/02,83.26,
+4431,Helena,22/09/2024,-222.96,Rio de Janeiro
+4432,Helena,2024-12-23,-420.19,São Paulo
+4433,Bruno,04/05/2024,,Salvador
+4434,Helena,21/03/2024,-213.1,Curitiba
+4435,Daniel,08/01/2024,,São Paulo
+4436,Carla,2024-02-14,-259.78,Salvador
+4437,Daniel,,-200.2,Curitiba
+4438,Helena,09/08/2024,389.35,Curitiba
+4439,Eduardo,2024-03-28,,Belo Horizonte
+4440,Daniel,25/04/2024,-314.72,Salvador
+4441,Fernanda,,,São Paulo
+4442,Daniel,,715.51,
+4443,Eduardo,2024-09-28,-408.35,Curitiba
+4444,Gabriel,2024/07/21,47.32,
+4445,Ana,2024/02/03,355.2,Curitiba
+4446,Carla,,-338.95,Belo Horizonte
+4447,Eduardo,,498.57,Salvador
+4448,Bruno,31/05/2024,-251.9,Belo Horizonte
+4449,Helena,15/12/2024,638.8,
+4450,Carla,2024/10/14,-275.27,Salvador
+4451,Ana,2024-08-28,,Salvador
+4452,Gabriel,2024-10-10,834.49,Rio de Janeiro
+4453,Eduardo,07/01/2024,-14.39,Salvador
+4454,Ana,2024/01/18,,Rio de Janeiro
+4455,Daniel,2024/08/21,659.08,São Paulo
+4456,Gabriel,20/11/2024,924.92,Curitiba
+4457,Helena,2024-03-25,883.18,Rio de Janeiro
+4458,Fernanda,2024-05-29,-133.99,São Paulo
+4459,Carla,14/04/2024,,São Paulo
+4460,Fernanda,21/06/2024,-297.16,Curitiba
+4461,Gabriel,,222.39,São Paulo
+4462,Ana,,,Curitiba
+4463,Ana,21/12/2024,354.18,Curitiba
+4464,Helena,,,Curitiba
+4465,Eduardo,2024/06/15,-101.38,Curitiba
+4466,Gabriel,2024/12/12,,Curitiba
+4467,Eduardo,2024/02/12,844.48,São Paulo
+4468,Carla,2024/09/15,-150.28,Rio de Janeiro
+4469,Gabriel,2024/08/04,-136.32,Salvador
+4470,Gabriel,2024-02-16,914.78,São Paulo
+4471,Helena,,-245.06,Rio de Janeiro
+4472,Helena,2024/06/17,,Belo Horizonte
+4473,Ana,2024-07-10,-154.35,São Paulo
+4474,Carla,07/03/2024,,Curitiba
+4475,Daniel,,743.61,São Paulo
+4476,Helena,2024/03/09,-81.26,Curitiba
+4477,Carla,22/01/2024,602.75,Salvador
+4478,Gabriel,02/01/2024,,Curitiba
+4479,Bruno,,-187.49,Rio de Janeiro
+4480,Bruno,2024-09-30,,São Paulo
+4481,Gabriel,2024/08/03,134.38,
+4482,Helena,2024-05-17,,São Paulo
+4483,Fernanda,2024/12/10,-391.27,Belo Horizonte
+4484,Ana,2024-01-13,317.23,Curitiba
+4485,Eduardo,2024-09-04,734.04,Rio de Janeiro
+4486,Ana,,-182.84,Salvador
+4487,Carla,2024-11-19,659.82,Belo Horizonte
+4488,Ana,21/06/2024,-486.72,Curitiba
+4489,Ana,,,Curitiba
+4490,Ana,,,Rio de Janeiro
+4491,Daniel,2024/04/12,-357.33,Belo Horizonte
+4492,Helena,,,Curitiba
+4493,Helena,2024-11-24,,Belo Horizonte
+4494,Gabriel,02/07/2024,,Salvador
+4495,Fernanda,17/03/2024,-36.2,São Paulo
+4496,Daniel,,,
+4497,Helena,2024-06-07,-10.82,Rio de Janeiro
+4498,Helena,,,Rio de Janeiro
+4499,Carla,07/09/2024,,
+4500,Carla,11/08/2024,762.06,Salvador
+4501,Daniel,,-133.41,
+4502,Eduardo,02/12/2024,-50.22,Curitiba
+4503,Bruno,13/02/2024,408.89,São Paulo
+4504,Carla,2024-04-17,417.85,Curitiba
+4505,Gabriel,07/05/2024,,Curitiba
+4506,Ana,2024/02/16,,Salvador
+4507,Gabriel,2024-05-08,,São Paulo
+4508,Bruno,,265.2,Curitiba
+4509,Eduardo,2024-02-15,,Salvador
+4510,Bruno,,,Curitiba
+4511,Helena,2024-04-15,,Curitiba
+4512,Helena,2024-12-04,,
+4513,Ana,,225.09,São Paulo
+4514,Helena,,901.29,Belo Horizonte
+4515,Carla,12/11/2024,,São Paulo
+4516,Carla,2024/02/13,-446.17,São Paulo
+4517,Helena,,974.45,Belo Horizonte
+4518,Bruno,2024-08-24,445.55,Salvador
+4519,Bruno,,,Salvador
+4520,Bruno,,473.22,
+4521,Gabriel,,293.49,Curitiba
+4522,Fernanda,,176.44,Curitiba
+4523,Eduardo,,343.34,
+4524,Eduardo,20/09/2024,,Belo Horizonte
+4525,Gabriel,2024-04-04,-277.48,Curitiba
+4526,Ana,2024/06/25,-335.87,
+4527,Bruno,2024/02/04,,Curitiba
+4528,Carla,,,Belo Horizonte
+4529,Fernanda,,929.25,São Paulo
+4530,Bruno,2024/10/05,-231.25,Curitiba
+4531,Bruno,11/02/2024,-203.92,Rio de Janeiro
+4532,Fernanda,2024-03-05,,São Paulo
+4533,Fernanda,2024/12/22,370.08,São Paulo
+4534,Fernanda,,,Rio de Janeiro
+4535,Helena,,-48.58,Belo Horizonte
+4536,Eduardo,2024/03/14,387.09,Salvador
+4537,Bruno,07/02/2024,-267.49,São Paulo
+4538,Daniel,2024/10/09,-404.07,Rio de Janeiro
+4539,Helena,2024/09/19,,Salvador
+4540,Helena,2024-09-07,-19.17,Curitiba
+4541,Ana,2024-07-17,,Curitiba
+4542,Fernanda,02/01/2024,-477.03,Salvador
+4543,Gabriel,01/02/2024,,
+4544,Carla,2024/08/17,-226.49,Curitiba
+4545,Eduardo,2024/12/01,-117.14,
+4546,Eduardo,,729.18,
+4547,Ana,2024-03-30,,Rio de Janeiro
+4548,Ana,2024-06-20,-160.0,Salvador
+4549,Helena,,923.98,Salvador
+4550,Gabriel,2024-11-23,,
+4551,Carla,2024-10-07,,Rio de Janeiro
+4552,Bruno,2024/03/20,-220.5,
+4553,Eduardo,,-223.63,Curitiba
+4554,Bruno,2024/12/08,-54.35,São Paulo
+4555,Eduardo,2024-01-10,384.77,São Paulo
+4556,Helena,2024-03-17,241.18,Rio de Janeiro
+4557,Daniel,21/03/2024,-175.88,Belo Horizonte
+4558,Gabriel,2024/11/01,,Rio de Janeiro
+4559,Helena,,45.54,Salvador
+4560,Daniel,26/01/2024,,Curitiba
+4561,Daniel,2024/04/09,-175.64,
+4562,Ana,14/09/2024,406.46,Curitiba
+4563,Bruno,2024-07-27,,
+4564,Gabriel,22/12/2024,,São Paulo
+4565,Gabriel,2024-07-26,,Curitiba
+4566,Eduardo,2024/08/27,,Belo Horizonte
+4567,Helena,24/10/2024,-121.13,Belo Horizonte
+4568,Ana,,,Curitiba
+4569,Gabriel,2024/06/04,,Rio de Janeiro
+4570,Helena,22/08/2024,,Salvador
+4571,Ana,,328.1,Salvador
+4572,Helena,30/11/2024,,
+4573,Eduardo,03/10/2024,-251.87,Belo Horizonte
+4574,Helena,2024/04/04,594.52,São Paulo
+4575,Ana,04/01/2024,-358.66,Belo Horizonte
+4576,Eduardo,,-51.32,
+4577,Helena,2024-10-09,147.57,Rio de Janeiro
+4578,Ana,2024/05/28,588.34,Belo Horizonte
+4579,Eduardo,,969.07,Rio de Janeiro
+4580,Helena,2024/06/19,448.2,Salvador
+4581,Carla,2024/12/23,746.03,São Paulo
+4582,Ana,07/11/2024,320.67,São Paulo
+4583,Gabriel,05/10/2024,,São Paulo
+4584,Daniel,,,
+4585,Carla,,-217.18,Curitiba
+4586,Eduardo,,,Rio de Janeiro
+4587,Gabriel,,135.02,Rio de Janeiro
+4588,Eduardo,2024/04/01,-241.52,Curitiba
+4589,Daniel,,-75.37,Rio de Janeiro
+4590,Gabriel,,827.59,Salvador
+4591,Ana,2024/10/29,-405.51,Rio de Janeiro
+4592,Ana,,138.53,Salvador
+4593,Daniel,2024-03-15,,
+4594,Bruno,03/11/2024,-94.07,
+4595,Gabriel,,477.15,Rio de Janeiro
+4596,Carla,29/05/2024,,
+4597,Bruno,,-318.66,Rio de Janeiro
+4598,Daniel,2024/12/07,971.56,Curitiba
+4599,Daniel,31/05/2024,,Belo Horizonte
+4600,Helena,2024-07-13,698.68,
+4601,Helena,,,Curitiba
+4602,Helena,2024-08-03,-156.9,
+4603,Gabriel,2024-02-29,-289.7,
+4604,Fernanda,,-358.76,Salvador
+4605,Carla,,,Belo Horizonte
+4606,Bruno,2024/08/20,600.99,São Paulo
+4607,Carla,08/12/2024,54.39,
+4608,Daniel,,128.49,Rio de Janeiro
+4609,Ana,2024-11-23,-387.37,
+4610,Ana,2024/04/28,-362.19,Rio de Janeiro
+4611,Bruno,,-246.28,Belo Horizonte
+4612,Carla,03/10/2024,129.94,São Paulo
+4613,Daniel,,,Belo Horizonte
+4614,Helena,2024-07-10,145.38,Rio de Janeiro
+4615,Fernanda,2024/03/09,,Belo Horizonte
+4616,Gabriel,2024-06-29,,Rio de Janeiro
+4617,Carla,2024-11-05,-252.21,
+4618,Ana,26/10/2024,863.04,Belo Horizonte
+4619,Carla,2024/04/12,,São Paulo
+4620,Carla,,-81.71,Rio de Janeiro
+4621,Fernanda,2024/05/05,-346.95,Curitiba
+4622,Gabriel,2024-03-17,-187.07,Belo Horizonte
+4623,Ana,2024/05/20,403.43,São Paulo
+4624,Gabriel,2024/07/05,17.66,
+4625,Daniel,08/09/2024,795.71,
+4626,Helena,,,Salvador
+4627,Daniel,2024/06/12,735.85,Rio de Janeiro
+4628,Carla,2024-11-26,-215.81,Belo Horizonte
+4629,Bruno,,,Rio de Janeiro
+4630,Helena,2024-03-29,-106.37,Belo Horizonte
+4631,Eduardo,,349.91,
+4632,Bruno,07/07/2024,,Salvador
+4633,Fernanda,2024-07-19,,Belo Horizonte
+4634,Carla,10/07/2024,-46.7,Curitiba
+4635,Gabriel,2024-03-17,990.49,
+4636,Daniel,2024-10-06,171.02,
+4637,Helena,14/01/2024,-497.35,Belo Horizonte
+4638,Helena,,,Belo Horizonte
+4639,Carla,15/09/2024,,Rio de Janeiro
+4640,Helena,2024/03/05,,Rio de Janeiro
+4641,Fernanda,,,Rio de Janeiro
+4642,Gabriel,2024/01/22,,Belo Horizonte
+4643,Carla,2024-11-21,,Salvador
+4644,Gabriel,10/01/2024,987.33,São Paulo
+4645,Ana,29/08/2024,,São Paulo
+4646,Bruno,2024/03/06,184.22,Belo Horizonte
+4647,Daniel,,,Belo Horizonte
+4648,Eduardo,10/10/2024,-269.69,Belo Horizonte
+4649,Carla,2024/03/07,,Belo Horizonte
+4650,Eduardo,,-265.38,Rio de Janeiro
+4651,Carla,04/05/2024,,Curitiba
+4652,Helena,18/04/2024,768.01,São Paulo
+4653,Fernanda,14/02/2024,194.35,Salvador
+4654,Carla,16/07/2024,816.04,Belo Horizonte
+4655,Daniel,29/09/2024,,Salvador
+4656,Carla,03/01/2024,,Belo Horizonte
+4657,Fernanda,,918.92,Curitiba
+4658,Bruno,2024/06/12,-74.05,São Paulo
+4659,Fernanda,27/08/2024,,Rio de Janeiro
+4660,Ana,,-415.34,São Paulo
+4661,Ana,2024-08-20,-468.14,São Paulo
+4662,Ana,2024/06/30,980.75,Rio de Janeiro
+4663,Fernanda,2024-09-22,311.13,Rio de Janeiro
+4664,Daniel,,-15.57,Salvador
+4665,Bruno,2024/06/18,265.19,Curitiba
+4666,Eduardo,2024/10/14,893.48,
+4667,Daniel,2024-09-05,835.4,Salvador
+4668,Ana,2024-02-20,,
+4669,Gabriel,2024/03/22,-73.49,Curitiba
+4670,Carla,2024-07-15,570.51,Rio de Janeiro
+4671,Helena,,-447.19,Belo Horizonte
+4672,Gabriel,2024/04/04,-375.28,Rio de Janeiro
+4673,Ana,2024/07/03,-224.85,São Paulo
+4674,Daniel,,-132.41,Salvador
+4675,Gabriel,2024-06-13,164.91,Salvador
+4676,Ana,2024-12-12,-438.35,Belo Horizonte
+4677,Ana,2024-10-07,-234.48,Curitiba
+4678,Daniel,2024-11-23,,Rio de Janeiro
+4679,Daniel,,,Rio de Janeiro
+4680,Fernanda,2024/12/23,830.96,Belo Horizonte
+4681,Helena,26/12/2024,-395.2,São Paulo
+4682,Ana,2024/07/24,-47.89,Curitiba
+4683,Bruno,2024/02/05,834.69,São Paulo
+4684,Bruno,2024-04-27,,São Paulo
+4685,Carla,2024-09-19,711.53,Salvador
+4686,Eduardo,,-402.38,
+4687,Carla,2024/01/18,,Belo Horizonte
+4688,Ana,2024/08/26,-194.82,Rio de Janeiro
+4689,Ana,2024-10-22,-448.26,Rio de Janeiro
+4690,Bruno,2024-09-07,,Salvador
+4691,Eduardo,04/07/2024,-229.52,Curitiba
+4692,Fernanda,26/04/2024,-138.23,Rio de Janeiro
+4693,Fernanda,2024/05/26,-54.55,
+4694,Gabriel,2024-07-26,89.36,Rio de Janeiro
+4695,Helena,,53.94,Salvador
+4696,Bruno,,,Belo Horizonte
+4697,Eduardo,,,Salvador
+4698,Carla,2024/03/23,778.43,São Paulo
+4699,Ana,2024/03/04,,Curitiba
+4700,Ana,2024/04/07,335.5,Rio de Janeiro
+4701,Carla,25/07/2024,847.41,São Paulo
+4702,Ana,2024/09/28,462.63,Rio de Janeiro
+4703,Helena,,-275.87,Belo Horizonte
+4704,Gabriel,,,Salvador
+4705,Bruno,,,São Paulo
+4706,Eduardo,2024-02-07,-89.04,Salvador
+4707,Gabriel,,,Curitiba
+4708,Eduardo,,751.13,Rio de Janeiro
+4709,Eduardo,26/01/2024,626.75,Salvador
+4710,Ana,2024/11/25,215.95,Salvador
+4711,Daniel,03/03/2024,,Curitiba
+4712,Carla,16/08/2024,-498.11,Curitiba
+4713,Ana,02/04/2024,382.97,Rio de Janeiro
+4714,Ana,2024-11-25,513.26,Rio de Janeiro
+4715,Fernanda,,-343.43,Salvador
+4716,Daniel,13/09/2024,-12.24,Rio de Janeiro
+4717,Ana,2024-04-06,-141.36,Salvador
+4718,Daniel,,891.22,Salvador
+4719,Bruno,12/02/2024,967.05,Belo Horizonte
+4720,Fernanda,2024/11/07,,São Paulo
+4721,Eduardo,,311.39,Curitiba
+4722,Fernanda,2024/03/20,,Salvador
+4723,Bruno,28/10/2024,593.82,São Paulo
+4724,Fernanda,,-121.22,Rio de Janeiro
+4725,Carla,,-253.95,Curitiba
+4726,Eduardo,2024-08-31,-127.44,Curitiba
+4727,Gabriel,06/02/2024,103.32,Salvador
+4728,Ana,,-214.58,Salvador
+4729,Carla,2024/03/24,,São Paulo
+4730,Gabriel,2024-11-21,-160.82,Curitiba
+4731,Eduardo,,,Curitiba
+4732,Bruno,,934.66,São Paulo
+4733,Gabriel,2024/03/17,193.35,Salvador
+4734,Daniel,10/07/2024,-316.11,Salvador
+4735,Eduardo,2024-02-03,,Rio de Janeiro
+4736,Fernanda,26/07/2024,-352.51,Curitiba
+4737,Ana,2024-02-17,,São Paulo
+4738,Ana,2024-07-20,318.64,
+4739,Fernanda,2024-08-22,153.12,Rio de Janeiro
+4740,Carla,,930.76,Salvador
+4741,Fernanda,,-347.97,Curitiba
+4742,Ana,08/05/2024,845.73,São Paulo
+4743,Gabriel,,-261.27,São Paulo
+4744,Bruno,,-297.72,Salvador
+4745,Bruno,2024/06/01,217.14,
+4746,Eduardo,22/12/2024,-236.25,São Paulo
+4747,Daniel,2024/01/13,,São Paulo
+4748,Gabriel,,-339.25,São Paulo
+4749,Carla,04/06/2024,-382.4,Belo Horizonte
+4750,Bruno,2024-08-17,-109.81,Salvador
+4751,Gabriel,28/03/2024,-447.21,Salvador
+4752,Ana,2024/04/27,379.42,Curitiba
+4753,Eduardo,2024-03-20,,Salvador
+4754,Fernanda,,24.58,Curitiba
+4755,Fernanda,2024/03/16,,
+4756,Gabriel,2024-01-26,151.7,Rio de Janeiro
+4757,Gabriel,2024-08-11,818.37,Curitiba
+4758,Eduardo,2024-08-03,64.53,Salvador
+4759,Bruno,05/10/2024,-444.63,São Paulo
+4760,Bruno,17/05/2024,-145.59,Rio de Janeiro
+4761,Carla,,11.31,São Paulo
+4762,Bruno,08/12/2024,-429.43,
+4763,Ana,,808.77,Rio de Janeiro
+4764,Gabriel,2024/05/09,49.97,São Paulo
+4765,Fernanda,,969.85,Rio de Janeiro
+4766,Bruno,2024-02-23,,Curitiba
+4767,Daniel,11/08/2024,-364.54,Belo Horizonte
+4768,Bruno,2024/07/20,,Salvador
+4769,Daniel,2024/04/05,,
+4770,Eduardo,,666.3,Curitiba
+4771,Daniel,,455.17,Belo Horizonte
+4772,Eduardo,2024-02-21,-431.25,Salvador
+4773,Fernanda,,-316.83,Salvador
+4774,Gabriel,2024/02/20,-211.61,Rio de Janeiro
+4775,Fernanda,26/06/2024,-129.78,Rio de Janeiro
+4776,Helena,2024/08/08,,
+4777,Ana,,-443.9,Belo Horizonte
+4778,Fernanda,05/12/2024,585.23,Rio de Janeiro
+4779,Eduardo,30/12/2024,-183.43,Curitiba
+4780,Fernanda,13/08/2024,976.66,
+4781,Fernanda,2024-12-01,,Curitiba
+4782,Gabriel,2024-08-30,-51.17,
+4783,Helena,2024/03/09,-461.96,Salvador
+4784,Fernanda,,,
+4785,Daniel,2024-04-26,-165.23,São Paulo
+4786,Bruno,21/05/2024,220.88,
+4787,Fernanda,,886.52,Salvador
+4788,Fernanda,2024/10/08,,
+4789,Ana,13/11/2024,757.91,
+4790,Fernanda,2024/12/08,-446.99,Curitiba
+4791,Daniel,2024-12-14,813.34,Salvador
+4792,Bruno,2024/07/29,-485.67,Salvador
+4793,Fernanda,2024/11/11,846.44,Rio de Janeiro
+4794,Helena,2024/05/29,,Curitiba
+4795,Gabriel,2024/03/02,985.31,São Paulo
+4796,Ana,2024-05-07,-459.36,Curitiba
+4797,Eduardo,2024/07/23,431.27,Rio de Janeiro
+4798,Ana,08/01/2024,,São Paulo
+4799,Helena,18/10/2024,-115.12,Belo Horizonte
+4800,Eduardo,2024/11/01,941.67,Salvador
+4801,Carla,20/11/2024,75.46,
+4802,Carla,2024/04/03,-465.95,Curitiba
+4803,Eduardo,2024/01/30,-142.8,São Paulo
+4804,Daniel,,824.68,Belo Horizonte
+4805,Carla,,,Belo Horizonte
+4806,Carla,04/11/2024,,Rio de Janeiro
+4807,Helena,2024/10/11,-312.83,Curitiba
+4808,Helena,2024/06/10,479.37,Salvador
+4809,Ana,03/10/2024,342.66,Rio de Janeiro
+4810,Carla,2024/04/23,905.59,Belo Horizonte
+4811,Helena,06/09/2024,61.98,São Paulo
+4812,Carla,26/10/2024,,
+4813,Bruno,2024-10-15,-331.02,Curitiba
+4814,Carla,13/07/2024,928.75,
+4815,Carla,,572.8,Salvador
+4816,Helena,2024/10/26,-477.57,
+4817,Daniel,2024/02/23,,Salvador
+4818,Fernanda,27/08/2024,,Rio de Janeiro
+4819,Fernanda,,,São Paulo
+4820,Eduardo,2024/11/13,,
+4821,Bruno,2024/02/06,,Salvador
+4822,Ana,2024/10/30,-296.93,Curitiba
+4823,Carla,2024/03/07,740.52,Curitiba
+4824,Daniel,2024-07-05,-487.27,Rio de Janeiro
+4825,Eduardo,,,
+4826,Gabriel,25/04/2024,262.77,Curitiba
+4827,Fernanda,2024-04-03,,Curitiba
+4828,Eduardo,,,São Paulo
+4829,Fernanda,03/02/2024,-485.45,São Paulo
+4830,Helena,2024-10-30,-265.51,Belo Horizonte
+4831,Helena,,,Belo Horizonte
+4832,Ana,,,São Paulo
+4833,Carla,,,
+4834,Daniel,03/11/2024,,Salvador
+4835,Carla,2024-01-04,-336.15,São Paulo
+4836,Eduardo,2024-10-18,,Rio de Janeiro
+4837,Daniel,2024-05-23,,Curitiba
+4838,Bruno,2024-09-19,550.58,Salvador
+4839,Fernanda,,,Rio de Janeiro
+4840,Gabriel,10/01/2024,,Salvador
+4841,Ana,2024-03-25,-204.96,Curitiba
+4842,Helena,2024/08/04,-434.4,Curitiba
+4843,Eduardo,24/09/2024,233.97,
+4844,Ana,,-432.53,Salvador
+4845,Gabriel,,987.26,São Paulo
+4846,Carla,,-21.49,Rio de Janeiro
+4847,Eduardo,16/07/2024,,Curitiba
+4848,Eduardo,,,Salvador
+4849,Bruno,2024/06/26,,Rio de Janeiro
+4850,Eduardo,2024-06-06,777.33,Belo Horizonte
+4851,Ana,2024/03/09,,Belo Horizonte
+4852,Eduardo,30/03/2024,-93.39,
+4853,Gabriel,2024-12-06,-464.33,Salvador
+4854,Fernanda,2024/03/18,956.22,Belo Horizonte
+4855,Fernanda,2024/01/27,-361.52,
+4856,Daniel,2024-10-24,-77.85,São Paulo
+4857,Helena,2024/02/24,758.81,Belo Horizonte
+4858,Helena,2024-02-18,983.32,São Paulo
+4859,Ana,17/09/2024,842.69,São Paulo
+4860,Ana,,,Belo Horizonte
+4861,Helena,2024/06/20,271.34,São Paulo
+4862,Daniel,,876.6,Belo Horizonte
+4863,Bruno,2024/03/05,,Belo Horizonte
+4864,Ana,06/04/2024,-243.93,São Paulo
+4865,Fernanda,23/02/2024,,São Paulo
+4866,Daniel,,-249.17,Curitiba
+4867,Carla,08/06/2024,926.74,
+4868,Helena,31/03/2024,-384.9,
+4869,Bruno,2024/03/11,-341.76,São Paulo
+4870,Bruno,,407.6,
+4871,Carla,2024-11-05,-47.44,
+4872,Bruno,2024/05/22,821.24,Belo Horizonte
+4873,Gabriel,2024/05/15,-474.62,São Paulo
+4874,Eduardo,08/11/2024,,Rio de Janeiro
+4875,Gabriel,19/04/2024,-304.68,São Paulo
+4876,Gabriel,,-169.19,Belo Horizonte
+4877,Eduardo,2024/09/05,-81.37,Salvador
+4878,Helena,09/02/2024,-195.98,Rio de Janeiro
+4879,Ana,2024/04/08,297.14,
+4880,Eduardo,2024-11-14,274.5,Salvador
+4881,Helena,29/09/2024,,
+4882,Helena,2024/07/13,,Salvador
+4883,Ana,,,São Paulo
+4884,Daniel,,-387.09,Salvador
+4885,Bruno,11/09/2024,481.71,
+4886,Gabriel,,836.4,Salvador
+4887,Helena,,820.16,Salvador
+4888,Helena,2024/07/13,,Curitiba
+4889,Helena,2024/04/07,757.46,São Paulo
+4890,Ana,,-26.72,Curitiba
+4891,Ana,29/04/2024,,Curitiba
+4892,Daniel,2024/03/29,-53.67,
+4893,Bruno,21/02/2024,567.79,Salvador
+4894,Carla,09/04/2024,288.92,Belo Horizonte
+4895,Carla,2024/01/16,890.0,São Paulo
+4896,Daniel,2024-05-07,953.78,Salvador
+4897,Gabriel,,-146.72,Rio de Janeiro
+4898,Ana,2024/11/02,359.26,Salvador
+4899,Eduardo,,-339.44,Rio de Janeiro
+4900,Carla,2024-04-14,-393.29,
+4901,Ana,2024/09/02,-393.23,Rio de Janeiro
+4902,Carla,2024/03/06,751.75,Rio de Janeiro
+4903,Helena,16/12/2024,-130.77,Salvador
+4904,Ana,2024-09-05,,Rio de Janeiro
+4905,Eduardo,,844.66,Rio de Janeiro
+4906,Gabriel,2024-08-23,662.21,Rio de Janeiro
+4907,Fernanda,,991.38,Curitiba
+4908,Eduardo,2024-11-03,820.7,Curitiba
+4909,Bruno,,-381.93,Belo Horizonte
+4910,Fernanda,06/10/2024,444.75,Belo Horizonte
+4911,Gabriel,,140.09,São Paulo
+4912,Fernanda,2024-01-26,,Salvador
+4913,Gabriel,2024-02-25,,Rio de Janeiro
+4914,Ana,21/03/2024,883.2,São Paulo
+4915,Fernanda,23/09/2024,847.41,São Paulo
+4916,Carla,2024-02-10,925.11,Belo Horizonte
+4917,Bruno,2024-11-02,-84.2,Belo Horizonte
+4918,Fernanda,12/05/2024,,Rio de Janeiro
+4919,Helena,,-26.41,Belo Horizonte
+4920,Daniel,2024/09/10,,Rio de Janeiro
+4921,Fernanda,2024/09/29,27.52,Curitiba
+4922,Carla,2024/01/25,,Belo Horizonte
+4923,Helena,26/03/2024,93.58,São Paulo
+4924,Fernanda,21/04/2024,,
+4925,Bruno,2024-08-18,66.47,Salvador
+4926,Daniel,2024/01/14,-41.17,Salvador
+4927,Carla,2024-01-12,733.9,Salvador
+4928,Daniel,,-239.13,Salvador
+4929,Eduardo,2024-12-14,-209.21,Salvador
+4930,Gabriel,,,Curitiba
+4931,Bruno,10/11/2024,985.45,Curitiba
+4932,Bruno,23/01/2024,-401.32,São Paulo
+4933,Gabriel,2024/03/20,328.97,Curitiba
+4934,Bruno,,-321.37,Belo Horizonte
+4935,Fernanda,2024/03/09,393.96,Salvador
+4936,Helena,2024-09-10,-147.52,Curitiba
+4937,Fernanda,,477.12,Salvador
+4938,Daniel,,,Rio de Janeiro
+4939,Helena,05/06/2024,-354.78,Rio de Janeiro
+4940,Gabriel,11/05/2024,465.81,Rio de Janeiro
+4941,Daniel,2024/03/10,-324.79,Belo Horizonte
+4942,Daniel,,-31.64,Curitiba
+4943,Carla,,,Curitiba
+4944,Carla,2024-07-14,199.69,Rio de Janeiro
+4945,Ana,,239.07,São Paulo
+4946,Carla,,-146.81,Belo Horizonte
+4947,Helena,2024-04-15,-225.22,Curitiba
+4948,Helena,2024-06-11,-41.75,Belo Horizonte
+4949,Eduardo,2024-10-16,,São Paulo
+4950,Carla,2024/01/13,-247.27,Curitiba
+4951,Gabriel,2024-01-28,,Curitiba
+4952,Carla,2024/11/02,,Belo Horizonte
+4953,Gabriel,2024/02/12,-189.8,São Paulo
+4954,Ana,2024/03/13,458.95,Salvador
+4955,Gabriel,,334.19,São Paulo
+4956,Gabriel,30/10/2024,-72.99,São Paulo
+4957,Helena,2024-07-23,,São Paulo
+4958,Bruno,2024/01/29,,
+4959,Helena,27/04/2024,508.44,
+4960,Bruno,,950.55,
+4961,Daniel,,,Salvador
+4962,Carla,2024-05-29,,Rio de Janeiro
+4963,Fernanda,23/10/2024,,
+4964,Gabriel,,-385.84,Rio de Janeiro
+4965,Helena,27/06/2024,-168.48,Curitiba
+4966,Gabriel,2024-07-30,,Belo Horizonte
+4967,Eduardo,2024/05/12,,Rio de Janeiro
+4968,Carla,2024/03/14,484.07,Curitiba
+4969,Eduardo,,727.67,Rio de Janeiro
+4970,Ana,24/12/2024,,Rio de Janeiro
+4971,Helena,2024/12/02,-237.47,Curitiba
+4972,Fernanda,,78.09,Salvador
+4973,Daniel,,,
+4974,Daniel,,602.73,Rio de Janeiro
+4975,Eduardo,2024/06/14,-227.13,Rio de Janeiro
+4976,Bruno,2024-06-15,-229.36,Curitiba
+4977,Fernanda,2024/10/22,-310.07,Curitiba
+4978,Bruno,2024-02-11,-130.8,Salvador
+4979,Fernanda,22/01/2024,-106.8,
+4980,Fernanda,2024-08-10,,Belo Horizonte
+4981,Eduardo,2024/03/30,,Rio de Janeiro
+4982,Eduardo,2024-05-27,-45.49,São Paulo
+4983,Bruno,13/08/2024,-47.02,São Paulo
+4984,Carla,2024/02/02,-496.41,São Paulo
+4985,Helena,,-169.37,Curitiba
+4986,Bruno,,101.6,
+4987,Eduardo,30/08/2024,,Belo Horizonte
+4988,Gabriel,2024/08/16,,Rio de Janeiro
+4989,Helena,,,Salvador
+4990,Helena,2024/10/01,-52.19,Curitiba
+4991,Bruno,2024/06/10,,Rio de Janeiro
+4992,Helena,2024/05/06,-127.48,Rio de Janeiro
+4993,Eduardo,,871.49,Curitiba
+4994,Daniel,2024/08/21,182.74,Salvador
+4995,Daniel,06/11/2024,-469.22,
+4996,Carla,10/11/2024,,Belo Horizonte
+4997,Bruno,2024-07-22,-343.23,Belo Horizonte
+4998,Bruno,2024/11/14,-321.43,Rio de Janeiro
+4999,Daniel,2024-11-02,507.34,
+5000,Eduardo,20/05/2024,-103.97,Rio de Janeiro
